@@ -82,6 +82,8 @@
 {"commits":8,"id":"2026-11-23","project":"grenudi/ideal-agent"}
 {"commits":1,"id":"2026-11-24","project":"grenudi/ideal-agent"}
 {"commits":2,"id":"2026-11-28","project":"grenudi/ideal-agent"}
+{"commits":5,"id":"2026-11-29","project":"grenudi/ideal-agent"}
+{"commits":2,"id":"2026-11-30","project":"grenudi/ideal-agent"}
 {"commits":41,"id":"2026-11-17","project":"grenudi/ideal-knowledge-base"}
 {"commits":18,"id":"2026-11-18","project":"grenudi/ideal-knowledge-base"}
 {"commits":5,"id":"2026-11-19","project":"grenudi/ideal-knowledge-base"}
@@ -101,11 +103,6 @@
 {"commits":2,"id":"2026-11-23","project":"linux-phone-oco/device-template"}
 {"commits":2,"id":"2026-11-24","project":"linux-phone-oco/device-template"}
 {"commits":1,"id":"2026-11-25","project":"linux-phone-oco/device-template"}
-{"commits":26,"id":"2026-11-10","project":"linux-phone-oco/docs"}
-{"commits":18,"id":"2026-11-11","project":"linux-phone-oco/docs"}
-{"commits":5,"id":"2026-11-12","project":"linux-phone-oco/docs"}
-{"commits":1,"id":"2026-11-14","project":"linux-phone-oco/docs"}
-{"commits":6,"id":"2026-11-16","project":"linux-phone-oco/docs"}
 {"commits":283,"id":"2026-11-17","project":"linux-phone-oco/docs"}
 {"commits":173,"id":"2026-11-18","project":"linux-phone-oco/docs"}
 {"commits":159,"id":"2026-11-19","project":"linux-phone-oco/docs"}
@@ -118,8 +115,9 @@
 {"commits":19,"id":"2026-11-26","project":"linux-phone-oco/docs"}
 {"commits":17,"id":"2026-11-27","project":"linux-phone-oco/docs"}
 {"commits":70,"id":"2026-11-28","project":"linux-phone-oco/docs"}
-{"commits":2,"id":"2026-11-29","project":"linux-phone-oco/docs"}
-{"commits":182,"id":"2026-11-19","project":"linux-phone-oco/google-walleye-lab"}
+{"commits":32,"id":"2026-11-29","project":"linux-phone-oco/docs"}
+{"commits":28,"id":"2026-11-30","project":"linux-phone-oco/docs"}
+{"commits":66,"id":"2026-11-19","project":"linux-phone-oco/google-walleye-lab"}
 {"commits":42,"id":"2026-11-20","project":"linux-phone-oco/google-walleye-lab"}
 {"commits":15,"id":"2026-11-21","project":"linux-phone-oco/google-walleye-lab"}
 {"commits":35,"id":"2026-11-22","project":"linux-phone-oco/google-walleye-lab"}
@@ -129,7 +127,8 @@
 {"commits":99,"id":"2026-11-26","project":"linux-phone-oco/google-walleye-lab"}
 {"commits":99,"id":"2026-11-27","project":"linux-phone-oco/google-walleye-lab"}
 {"commits":130,"id":"2026-11-28","project":"linux-phone-oco/google-walleye-lab"}
-{"commits":4,"id":"2026-11-29","project":"linux-phone-oco/google-walleye-lab"}
+{"commits":41,"id":"2026-11-29","project":"linux-phone-oco/google-walleye-lab"}
+{"commits":79,"id":"2026-11-30","project":"linux-phone-oco/google-walleye-lab"}
 {"commits":19,"id":"2026-11-10","project":"linux-phone-oco/lab-tools"}
 {"commits":8,"id":"2026-11-11","project":"linux-phone-oco/lab-tools"}
 {"commits":6,"id":"2026-11-16","project":"linux-phone-oco/lab-tools"}
@@ -144,6 +143,8 @@
 {"commits":9,"id":"2026-11-26","project":"linux-phone-oco/lab-tools"}
 {"commits":4,"id":"2026-11-27","project":"linux-phone-oco/lab-tools"}
 {"commits":35,"id":"2026-11-28","project":"linux-phone-oco/lab-tools"}
+{"commits":9,"id":"2026-11-29","project":"linux-phone-oco/lab-tools"}
+{"commits":15,"id":"2026-11-30","project":"linux-phone-oco/lab-tools"}
 {"commits":17,"id":"2026-11-09","project":"linux-phone-oco/surya-lab"}
 {"commits":36,"id":"2026-11-10","project":"linux-phone-oco/surya-lab"}
 {"commits":23,"id":"2026-11-11","project":"linux-phone-oco/surya-lab"}
@@ -182,7 +183,7 @@
 {"commits":2,"id":"2026-11-16","project":"open-commons-observatory/ocoeco-engine"}
 {"commits":6,"id":"2026-11-17","project":"open-commons-observatory/ocoeco-engine"}
 {"commits":2,"id":"2026-11-19","project":"open-commons-observatory/ocoeco-engine"}
-{"commits":28,"id":"2026-11-10","project":"open-commons-observatory/open-commons-observatory.github.io"}
+{"commits":27,"id":"2026-11-10","project":"open-commons-observatory/open-commons-observatory.github.io"}
 {"commits":33,"id":"2026-11-11","project":"open-commons-observatory/open-commons-observatory.github.io"}
 {"commits":6,"id":"2026-11-12","project":"open-commons-observatory/open-commons-observatory.github.io"}
 {"commits":1,"id":"2026-11-13","project":"open-commons-observatory/open-commons-observatory.github.io"}
