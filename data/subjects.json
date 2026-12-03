@@ -7,4 +7,5 @@
 {"id":"organising-agents","name":"How agents are organised","project":"grenudi/ideal-agent","what":"Roles, sessions, experts written down, orchestration, the cost of many agents."}
 {"id":"practices","name":"The practices","project":"grenudi/ideal-agent","what":"How an agent works, read at the start of every session."}
 {"id":"records","name":"Recording the work","project":"grenudi/ideal-agent","what":"Where and how records are kept: tad, land, the commit as the record."}
+{"id":"rust-ide","name":"One Rust IDE for agents and the author","project":"grenudi/ideal-agent","what":"kept in grenudi/rust-ide-one's own base (its decisions, research, backlog and the author's words); here only what it changes in how agents work: how-agents-write-rust-now, rust-ide-cards-and-skills, tests/ide_rename.rs"}
 {"id":"skills","name":"The skills","project":"grenudi/ideal-agent","what":"The shared procedures and the methods of the roles, as Claude Code skills."}
