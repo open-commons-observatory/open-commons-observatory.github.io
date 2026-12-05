@@ -1257,6 +1257,7 @@
 {"at":"2026-11-21T00:22:23Z","by":"grenudi","id":"37c5d21","project":"linux-phone-oco/docs","says":"docs(backlog): follow must compare the installed tools, not only the pin (#742)"}
 {"at":"2026-11-29T17:05:02Z","by":"grenudi","id":"37eb660","project":"linux-phone-oco/docs","says":"chore(rhizoid): walleye's reference is stock Android, LineageOS kept as an extra (#1029)"}
 {"at":"2026-11-30T00:16:41Z","by":"grenudi","id":"37eb667","project":"linux-phone-oco/docs","says":"docs(backlog): neard's packaging waits on its delivery item, not the reverse (#1058)"}
+{"at":"2026-12-05T13:16:56Z","by":"feeds","id":"37f6664","project":"linux-phone-oco/docs","says":"chore(feed): data from the scheduled feeds"}
 {"at":"2026-11-17T20:25:30Z","by":"grenudi","id":"380bbbf","project":"linux-phone-oco/docs","says":"docs: serves no lane - lane-next, phone-next, phone-queue retired; roof items blocked_by (#368)"}
 {"at":"2026-11-19T18:12:42Z","by":"grenudi","id":"381058a","project":"linux-phone-oco/docs","says":"docs(lab-tools): attended-lift done, session log (#673)"}
 {"at":"2026-11-17T09:10:58Z","by":"grenudi","id":"3858805","project":"linux-phone-oco/docs","says":"docs: SMS works: the phone texts itself and receives it, once a day (#152)"}
@@ -5754,6 +5755,7 @@
 {"at":"2026-11-14T20:17:56Z","by":"oco observe","id":"8be4114","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
 {"at":"2026-11-15T15:03:16Z","by":"oco observe","id":"8d256e4","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
 {"at":"2026-11-16T22:18:20Z","by":"oco observe","id":"8d4f4c9","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
+{"at":"2026-12-05T08:07:27Z","by":"oco observe","id":"8d767df","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
 {"at":"2026-11-14T12:18:22Z","by":"oco observe","id":"8ee3456","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
 {"at":"2026-11-13T09:08:08Z","by":"oco observe","id":"8f4395b","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
 {"at":"2026-11-15T14:18:16Z","by":"oco observe","id":"8faadb9","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
@@ -6870,6 +6872,7 @@
 {"at":"2026-11-17T03:59:50Z","by":"oco harvest","id":"1624cd7","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
 {"at":"2026-11-13T09:38:53Z","by":"oco harvest","id":"162eea2","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
 {"at":"2026-11-16T16:16:36Z","by":"oco harvest","id":"163fae2","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
+{"at":"2026-12-05T07:48:45Z","by":"oco harvest","id":"164141b","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
 {"at":"2026-11-14T00:18:38Z","by":"oco harvest","id":"1651aa7","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
 {"at":"2026-11-13T23:19:07Z","by":"oco harvest","id":"16c135d","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
 {"at":"2026-11-10T21:44:05Z","by":"grenudi","id":"1709298","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the observatory's idea, told for anyone (#30)"}
