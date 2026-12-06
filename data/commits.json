@@ -1526,6 +1526,7 @@
 {"at":"2026-11-24T07:45:14Z","by":"grenudi","id":"6dab582","project":"linux-phone-oco/docs","says":"docs(backlog): lab-tools - bringup-init-finish done (#415) (#880)"}
 {"at":"2026-11-17T13:00:58Z","by":"grenudi","id":"6e06160","project":"linux-phone-oco/docs","says":"docs: orchestration's hand-over, for a fresh orchestration session (#196)"}
 {"at":"2026-11-17T05:09:50Z","by":"grenudi","id":"6e92d71","project":"linux-phone-oco/docs","says":"docs: Earpiece taken up: the path powers on, nothing heard yet (#131)"}
+{"at":"2026-12-06T17:19:45Z","by":"grenudi","id":"6ef8f8a","project":"linux-phone-oco/docs","says":"docs: record the author's turn: pause schedules and lanes for now (#1283)"}
 {"at":"2026-11-17T01:58:21Z","by":"grenudi","id":"6f14388","project":"linux-phone-oco/docs","says":"docs: Deep sleep's first step names the suspend cycle lab-tools already plans (#109)"}
 {"at":"2026-11-26T02:27:43Z","by":"grenudi","id":"6f29d00","project":"linux-phone-oco/docs","says":"docs(lab-tools): named-connections done, session log (#924)"}
 {"at":"2026-11-28T03:42:55Z","by":"grenudi","id":"6f55de3","project":"linux-phone-oco/docs","says":"docs(backlog): attended-pin-manifest-0-53 dropped, carried by rhizoid's bumps (#983)"}
@@ -2176,6 +2177,7 @@
 {"at":"2026-11-25T23:26:50Z","by":"grenudi","id":"eeff23a","project":"linux-phone-oco/docs","says":"docs(backlog): site-packaged-and-upstream waits on the first published layer (#921)"}
 {"at":"2026-11-19T19:23:32Z","by":"grenudi","id":"ef45983","project":"linux-phone-oco/docs","says":"feat(backlog): host-clones-fresh first, the stale-clone fault came back (#678)"}
 {"at":"2026-11-17T12:03:40Z","by":"grenudi","id":"ef8b4e0","project":"linux-phone-oco/docs","says":"docs: the first s2idle slept the full 60 s; the 2.4 s was the clocks not counting sleep (#189)"}
+{"at":"2026-12-06T17:23:48Z","by":"grenudi","id":"efb31f8","project":"linux-phone-oco/docs","says":"docs(backlog): osfact-install-live-never-listens - where the builder stopped at the pause (#1284)"}
 {"at":"2026-12-03T03:28:30Z","by":"grenudi","id":"efdafda","project":"linux-phone-oco/docs","says":"docs(lab-tools): osfact-model-askable done by lab-tools #743 (osfact 0.32.0) (#1224)"}
 {"at":"2026-11-18T23:54:37Z","by":"grenudi","id":"f04f002","project":"linux-phone-oco/docs","says":"docs: the author relicenses lpoco-ffs-acm MIT OR Apache-2.0 (#565)"}
 {"at":"2026-11-17T01:48:42Z","by":"grenudi","id":"f05ecfd","project":"linux-phone-oco/docs","says":"docs: The conveyor session hands over: fewer, shorter, well-scoped sessions (#105)"}
@@ -5718,6 +5720,7 @@
 {"at":"2026-11-15T20:58:33Z","by":"grenudi","id":"7bdadc4","project":"marshall-oco/marshall-oco.github.io","record":"g-20261115-205816","says":"ci: the pages are laid out where the whole was observed, not at every quarter hour (#24)"}
 {"at":"2026-11-14T08:35:34Z","by":"oco observe","id":"7ce2e11","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
 {"at":"2026-11-15T19:18:09Z","by":"oco observe","id":"7d1a540","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
+{"at":"2026-12-06T07:53:09Z","by":"oco observe","id":"7d2839d","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
 {"at":"2026-11-15T12:51:45Z","by":"oco observe","id":"7d3ae15","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
 {"at":"2026-11-14T11:18:12Z","by":"oco observe","id":"7e49958","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
 {"at":"2026-11-13T12:07:07Z","by":"oco observe","id":"7eae7c0","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
@@ -7164,6 +7167,7 @@
 {"at":"2026-11-16T14:56:44Z","by":"oco harvest","id":"5d80429","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
 {"at":"2026-11-16T14:00:19Z","by":"oco harvest","id":"5d88343","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
 {"at":"2026-11-17T21:11:13Z","by":"oco harvest","id":"5dfdbcd","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
+{"at":"2026-12-06T07:36:15Z","by":"oco harvest","id":"5e10a61","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
 {"at":"2026-11-17T04:20:10Z","by":"oco harvest","id":"5f93001","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
 {"at":"2026-11-13T17:35:29Z","by":"oco harvest","id":"6026128","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
 {"at":"2026-11-17T03:50:54Z","by":"oco harvest","id":"60bc989","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
