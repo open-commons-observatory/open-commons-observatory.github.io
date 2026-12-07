@@ -117,6 +117,7 @@
 {"at":"2026-11-04T07:33:30Z","by":"grenudi","id":"4e33ca8","project":"creation-guidelines/ideal-project-playbook","says":"feat(site): a GitHub Pages site built from the reStructuredText (#6)"}
 {"at":"2026-11-19T00:52:43Z","by":"grenudi","id":"5032933","project":"creation-guidelines/ideal-project-playbook","record":"g-20261119-005043","says":"docs: backlog: retire the playbook's own Python (practice 21) (#35)"}
 {"at":"2026-11-11T20:03:39Z","by":"grenudi","id":"519a5e7","project":"creation-guidelines/ideal-project-playbook","says":"refactor: a concept's text is its summary, the shared word (#23)"}
+{"at":"2026-12-07T05:25:02Z","by":"grenudi","id":"552c694","project":"creation-guidelines/ideal-project-playbook","record":"g-20261207-052432","says":"build: tad 0.8.0: the pin moved, the data and documents re-rendered (#42)"}
 {"at":"2026-11-19T00:55:15Z","by":"grenudi","id":"641a628","project":"creation-guidelines/ideal-project-playbook","record":"g-20261119-005445","says":"docs: backlog: retire-own-python ports to Rust, shell only for glue (#36)"}
 {"at":"2026-11-11T13:04:15Z","by":"grenudi","id":"69e6ff7","project":"creation-guidelines/ideal-project-playbook","says":"docs: words are decisions - ubiquitous language, Orwell, plain language (#18)"}
 {"at":"2026-11-16T15:52:28Z","by":"grenudi","id":"6bc17e0","project":"creation-guidelines/ideal-project-playbook","record":"g-20261116-155138","says":"chore: a mark: what the gatherer writes is said where it writes it - no longer named here (#29)"}
@@ -369,6 +370,7 @@
 {"at":"2026-11-24T16:59:10Z","by":"grenudi","id":"101ec16","project":"creation-guidelines/software-engineering-canon","says":"build: ideal-knowledge-base 0.27.0 (#45)"}
 {"at":"2026-11-11T22:17:36Z","by":"grenudi","id":"1049f45","project":"creation-guidelines/software-engineering-canon","says":"build: tad 0.4.0: the pin moved, the data and documents re-rendered (#24)"}
 {"at":"2026-11-19T01:19:50Z","by":"grenudi","id":"1260a10","project":"creation-guidelines/software-engineering-canon","says":"build: ideal-knowledge-base 0.23.0 (#41)"}
+{"at":"2026-12-07T05:24:26Z","by":"grenudi","id":"138caf4","project":"creation-guidelines/software-engineering-canon","says":"build: tad 0.8.0 (#52)"}
 {"at":"2026-11-19T20:17:21Z","by":"grenudi","id":"1669fd4","project":"creation-guidelines/software-engineering-canon","says":"build: ideal-knowledge-base 0.24.0 (#42)"}
 {"at":"2026-11-10T17:46:32Z","by":"ocoeco gather","id":"17bc5fd","project":"creation-guidelines/software-engineering-canon","says":"data: gathered by ocoeco"}
 {"at":"2026-11-11T17:44:05Z","by":"grenudi","id":"18d864c","project":"creation-guidelines/software-engineering-canon","says":"docs: after the switch to tad - the rules link, the session logged (#17)"}
@@ -521,6 +523,7 @@
 {"at":"2026-11-10T20:52:33Z","by":"grenudi","id":"22249ae","project":"git-rhizoid/git-rhizoid.github.io","says":"chore: join the Open Commons Observatory - the mark, the gatherer, its path (#5)"}
 {"at":"2026-11-18T17:40:03Z","by":"grenudi","id":"254cab4","project":"git-rhizoid/git-rhizoid.github.io","says":"docs: status-over-every-edge is done: rhizoid v0.1.0 released (#32)"}
 {"at":"2026-11-23T15:06:49Z","by":"grenudi","id":"2a2c696","project":"git-rhizoid/git-rhizoid.github.io","record":"g-20261123-150619","says":"docs: Queue the reference edge build (#57)"}
+{"at":"2026-12-07T05:25:39Z","by":"grenudi","id":"2b3df19","project":"git-rhizoid/git-rhizoid.github.io","record":"g-20261207-052508","says":"build: tad 0.8.0: the pin moved, the data and documents re-rendered (#71)"}
 {"at":"2026-11-23T04:21:23Z","by":"grenudi","id":"2e91403","project":"git-rhizoid/git-rhizoid.github.io","record":"g-20261123-042054","says":"docs: rhizoid v0.2.0: integration status, assemble refinements, rhizoid stays general (#37)"}
 {"at":"2026-12-03T10:27:34Z","by":"grenudi","id":"3301629","project":"git-rhizoid/git-rhizoid.github.io","record":"g-20261203-102656","says":"docs: Backlog follow-lays-base-in-folder, rank 1: idealkb's new case fails rhizoid CI (#63)"}
 {"at":"2026-12-03T11:08:52Z","by":"grenudi","id":"341cd94","project":"git-rhizoid/git-rhizoid.github.io","record":"g-20261203-110732","says":"docs: rhizoid v0.3.14: follow lays a base in a folder, CI pins idealkb; backlog row done (#65)"}
@@ -899,31 +902,39 @@
 {"at":"2026-11-18T13:54:32Z","by":"grenudi","id":"fb87510","project":"grenudi/ideal-knowledge-base","says":"chore: chore: ready-query-everywhere done at v0.15.0 (#78)"}
 {"at":"2026-11-19T05:46:48Z","by":"grenudi","id":"0047c63","project":"linux-package-distribution-oco/conveyor","says":"docs: cv-site-origin, cv-retire: the apk page names origin, licence and source; retirement; v1.2.3 (#25)"}
 {"at":"2026-11-16T19:25:40Z","by":"grenudi","id":"0df165f","project":"linux-package-distribution-oco/conveyor","record":"g-20261116-192510","says":"feat: a release is said once its files are there: a draft, said by the conveyor (#12)"}
+{"at":"2026-12-07T00:58:58Z","by":"grenudi","id":"1168891","project":"linux-package-distribution-oco/conveyor","record":"g-20261207-005721","says":"feat: conveyor init-repo: a new package repository in one command (cli/) (#30)"}
 {"at":"2026-11-18T14:23:36Z","by":"grenudi","id":"1366281","project":"linux-package-distribution-oco/conveyor","says":"docs: cv-sxmo: sxmo-utils built, signed, published and installed through alpine.yml v1.2.1 (#21)"}
 {"at":"2026-11-11T16:10:23Z","by":"grenudi","id":"1e27551","project":"linux-package-distribution-oco/conveyor","says":"docs/nix direction (#8)"}
 {"at":"2026-11-18T14:12:42Z","by":"grenudi","id":"20f9301","project":"linux-package-distribution-oco/conveyor","says":"fix: alpine.yml packaging container has the APKBUILD's makedepends, before the key is there (#20)"}
 {"at":"2026-12-03T16:57:22Z","by":"grenudi","id":"214b7e5","project":"linux-package-distribution-oco/conveyor","record":"g-20261203-165547","says":"docs: cv-keep-versions done: v1.3.0 read back from lab-tools' live repository (#27)"}
 {"at":"2026-11-11T10:27:09Z","by":"lab-agent-session","id":"2bda54f","project":"linux-package-distribution-oco/conveyor","says":"docs: the package conveyor, designed - its idea, decisions and path"}
+{"at":"2026-12-07T01:01:07Z","by":"grenudi","id":"2f320be","project":"linux-package-distribution-oco/conveyor","record":"g-20261207-005954","says":"docs: cv-init-repo released as v1.4.0 and read back; waits on the author's run (#31)"}
 {"at":"2026-11-16T16:10:48Z","by":"grenudi","id":"3113d91","project":"linux-package-distribution-oco/conveyor","record":"g-20261116-161020","says":"chore: a caller: what the gatherer writes is said where it writes it, not here (#11)"}
 {"at":"2026-11-11T21:35:37Z","by":"grenudi","id":"381e216","project":"linux-package-distribution-oco/conveyor","record":"g-20261111-213519","says":"chore: glimpses are recorded here from now on (#10)"}
 {"at":"2026-11-17T04:06:17Z","by":"grenudi","id":"3ee175a","project":"linux-package-distribution-oco/conveyor","record":"g-20261117-040518","says":"feat: Publish: a signed Alpine repository, for postmarketOS phones (#13)"}
 {"at":"2026-11-17T04:19:48Z","by":"grenudi","id":"3ee808c","project":"linux-package-distribution-oco/conveyor","record":"g-20261117-041931","says":"docs: cv-apk proven by lab-tools: devlab-health installed from its Alpine repository (#18)"}
 {"at":"2026-11-11T15:40:23Z","by":"grenudi","id":"45d8c2a","project":"linux-package-distribution-oco/conveyor","says":"docs: a passing mirror outage must not fail a release (#4)"}
 {"at":"2026-11-17T04:16:45Z","by":"grenudi","id":"45e81bf","project":"linux-package-distribution-oco/conveyor","record":"g-20261117-041628","says":"fix: Alpine path: the installed version read as apk 3 says it (#17)"}
+{"at":"2026-12-07T01:35:00Z","by":"grenudi","id":"4d549b4","project":"linux-package-distribution-oco/conveyor","record":"g-20261207-013339","says":"docs: cv-init-repo: v1.5.0 released and read back; waits on the author's osctrl-arch run (#33)"}
 {"at":"2026-12-03T23:11:12Z","by":"grenudi","id":"502c2d2","project":"linux-package-distribution-oco/conveyor","record":"g-20261203-230943","says":"fix: alpine.yml, publish.yml name artifacts per call: two packages in one run both publish (#28)"}
 {"at":"2026-11-17T04:07:25Z","by":"grenudi","id":"6902544","project":"linux-package-distribution-oco/conveyor","record":"g-20261117-040708","says":"docs: v1.1.0: the Alpine path released, v1 moved onto it (#14)"}
 {"at":"2026-11-18T14:01:34Z","by":"grenudi","id":"7d2bba2","project":"linux-package-distribution-oco/conveyor","says":"feat: alpine.yml keeps several packages in one repository, files beside the APKBUILD too (#19)"}
+{"at":"2026-12-07T06:04:02Z","by":"grenudi","id":"9cefa4b","project":"linux-package-distribution-oco/conveyor","says":"feat: one shared Arch repository: arch-release.yml, arch-repository.yml, init-repo --shared (v1.6.0) (#36)"}
 {"at":"2026-11-11T16:12:23Z","by":"grenudi","id":"9ddfe04","project":"linux-package-distribution-oco/conveyor","says":"docs: tags only after landing; build in the project's own Nix environment (#9)"}
 {"at":"2026-11-17T04:14:28Z","by":"grenudi","id":"9e5beb5","project":"linux-package-distribution-oco/conveyor","record":"g-20261117-041400","says":"fix: Alpine path: the install test runs the page's lines alone (#16)"}
 {"at":"2026-11-11T15:56:36Z","by":"grenudi","id":"a8cee83","project":"linux-package-distribution-oco/conveyor","says":"fix: the musl toolchain install is patient - six tries, a minute apart (#7)"}
 {"at":"2026-11-11T10:49:37Z","by":"grenudi","id":"abca730","project":"linux-package-distribution-oco/conveyor","says":"docs: the first delivery - lab-agent v0.1.47; decisions refined (#1)"}
 {"at":"2026-11-19T05:15:33Z","by":"grenudi","id":"ac1d556","project":"linux-package-distribution-oco/conveyor","record":"g-20261119-051438","says":"feat: alpine.yml: the page names each package's licence, origin and exact source (#22)"}
+{"at":"2026-12-07T05:36:20Z","by":"grenudi","id":"ae7e58c","project":"linux-package-distribution-oco/conveyor","record":"g-20261207-053458","says":"docs: Research: Lighthouse on sharing one Arch repository, recorded (#35)"}
+{"at":"2026-12-07T06:27:20Z","by":"grenudi","id":"b49c3de","project":"linux-package-distribution-oco/conveyor","record":"g-20261207-062502","says":"docs: [grenudi] serves osctrl: arch-repository made, first run and proof pass (#37)"}
 {"at":"2026-12-03T16:51:38Z","by":"grenudi","id":"b8eee38","project":"linux-package-distribution-oco/conveyor","says":"conveyor builder/keep released versions (#26)"}
 {"at":"2026-11-17T04:11:58Z","by":"grenudi","id":"c10ad0c","project":"linux-package-distribution-oco/conveyor","record":"g-20261117-041141","says":"fix: Alpine path: packaging gets abuild's whole toolset, and a step that fails stops the job (#15)"}
 {"at":"2026-11-19T05:24:47Z","by":"grenudi","id":"d1e69b6","project":"linux-package-distribution-oco/conveyor","says":"feat: alpine.yml: a declared retirement, [alpine] retire, drops a package from the pages (#23)"}
 {"at":"2026-12-03T23:18:24Z","by":"grenudi","id":"d66ed57","project":"linux-package-distribution-oco/conveyor","record":"g-20261203-231712","says":"docs: cv-artifact-per-call done: three packages in one lab-tools run, all in the apk index (#29)"}
 {"at":"2026-11-11T11:10:00Z","by":"grenudi","id":"e367a05","project":"linux-package-distribution-oco/conveyor","says":"docs: the declaration gets a typed Rust reader (#2)"}
 {"at":"2026-11-19T05:35:21Z","by":"grenudi","id":"eb5727b","project":"linux-package-distribution-oco/conveyor","record":"g-20261119-053411","says":"feat: alpine.yml: retire also as a call input, for a retirement newer than the release tag (#24)"}
+{"at":"2026-12-07T01:32:58Z","by":"grenudi","id":"ef93f86","project":"linux-package-distribution-oco/conveyor","record":"g-20261207-013144","says":"feat: init-repo: a standalone or a certified packaging key (--key) (#32)"}
+{"at":"2026-12-07T05:34:13Z","by":"grenudi","id":"efa5fba","project":"linux-package-distribution-oco/conveyor","record":"g-20261207-053240","says":"docs: Research: one shared signed Arch repository [grenudi], decided; nothing built (#34)"}
 {"at":"2026-11-11T12:38:33Z","by":"grenudi","id":"f585d7e","project":"linux-package-distribution-oco/conveyor","says":"data: the conveyor's decisions say which steps they are about (#3)"}
 {"at":"2026-11-11T10:39:49Z","by":"lab-agent-session","id":"f917324","project":"linux-package-distribution-oco/conveyor","says":"feat: the reusable workflows - binaries with provenance, and a signed pacman repository published and installed"}
 {"at":"2026-11-11T15:46:54Z","by":"grenudi","id":"f98ac21","project":"linux-package-distribution-oco/conveyor","says":"data: the wrap-up pass - settled with reasons (#5)"}
@@ -962,6 +973,7 @@
 {"at":"2026-11-17T02:05:19Z","by":"grenudi","id":"84cb9ca","project":"linux-phone-oco/device-template","says":"feat: The device template: a new phone's lab is a new device.toml (#1)"}
 {"at":"2026-11-16T23:55:39Z","by":"lab-agent-session","id":"8642359","project":"linux-phone-oco/device-template","says":"feat: The device template: a new phone's lab is a new device.toml"}
 {"at":"2026-11-18T12:24:22Z","by":"grenudi","id":"8a5da2a","project":"linux-phone-oco/device-template","says":"feat: feat: decisions say what they supersede, amend, bind and are tracked by (#15)"}
+{"at":"2026-12-07T05:26:14Z","by":"grenudi","id":"90b82f5","project":"linux-phone-oco/device-template","says":"build: tad 0.8.0 (#54)"}
 {"at":"2026-11-24T04:27:04Z","by":"grenudi","id":"a67455b","project":"linux-phone-oco/device-template","says":"feat: backlog field image_sha256, the go's image (idealkb --image-sha256) (#42)"}
 {"at":"2026-12-03T08:42:41Z","by":"grenudi","id":"a873d22","project":"linux-phone-oco/device-template","says":"docs(agents): drop the retired landit from the landing line (#51)"}
 {"at":"2026-11-18T00:34:57Z","by":"grenudi","id":"a94f0c1","project":"linux-phone-oco/device-template","says":"docs: the template says the lpoco names (names-sweep, device-template slice) (#12)"}
@@ -1368,6 +1380,7 @@
 {"at":"2026-11-23T08:37:32Z","by":"grenudi","id":"4da4a12","project":"linux-phone-oco/docs","says":"docs(lab-tools): attended-release built, blocked on the manifest dependency (#789)"}
 {"at":"2026-11-17T01:22:21Z","by":"grenudi","id":"4dbff89","project":"linux-phone-oco/docs","says":"docs: 3 runs of xiaomi-surya filed by devlab, from the phone's own reports (#92)"}
 {"at":"2026-11-17T19:57:35Z","by":"grenudi","id":"4e4ada1","project":"linux-phone-oco/docs","says":"docs: one roof: an lpoco dispatcher over lpoco-* programs, lpoco-bringup born under it (#359)"}
+{"at":"2026-12-07T05:23:52Z","by":"grenudi","id":"4e4cc61","project":"linux-phone-oco/docs","says":"build: tad 0.8.0 (#1286)"}
 {"at":"2026-11-17T13:08:19Z","by":"grenudi","id":"4e55d25","project":"linux-phone-oco/docs","says":"docs: deep-sleep stands: the SIM is out for now (#201)"}
 {"at":"2026-11-17T20:15:38Z","by":"grenudi","id":"4e6706d","project":"linux-phone-oco/docs","says":"docs: lpoco-dispatcher backlog row done with its proof (#364)"}
 {"at":"2026-11-10T04:27:13Z","by":"grenudi","id":"4ec2109","project":"linux-phone-oco/docs","says":"feat(data): the device template - the conveyor for any phone, designed (#32)"}
@@ -2266,6 +2279,7 @@
 {"at":"2026-11-30T11:28:54Z","by":"grenudi","id":"ff747ef","project":"linux-phone-oco/docs","says":"docs(backlog): the author's distribution-times-device idea joins the osfact design note (#1077)"}
 {"at":"2026-11-23T08:09:23Z","by":"grenudi","id":"ff8b98f","project":"linux-phone-oco/docs","says":"feat(graph): rhizoid's own pin in lab.toml as a tool edge, so bump moves it (#777)"}
 {"at":"2026-11-17T14:13:58Z","by":"grenudi","id":"ffb3d84","project":"linux-phone-oco/docs","says":"docs: lpoco-health put on the phone; gathered runs filed; hand-over of surya-keeper-4 (#212)"}
+{"at":"2026-12-07T01:30:09Z","by":"grenudi","id":"ffcb842","project":"linux-phone-oco/docs","says":"docs(upstream): SENDING - certify another key with the offline identity (#1285)"}
 {"at":"2026-11-19T04:37:05Z","by":"grenudi","id":"ffe6a96","project":"linux-phone-oco/docs","says":"docs: dt-check baked image built and run for real on the lab (#606)"}
 {"at":"2026-11-18T12:18:11Z","by":"grenudi","id":"002a621","project":"linux-phone-oco/google-walleye-lab","says":"walleye: the shell is drowned by the host's echo - z5 again with the host tty raw (phone item) (#205)"}
 {"at":"2026-12-02T12:47:20Z","by":"grenudi","id":"0036283","project":"linux-phone-oco/google-walleye-lab","says":"chore(deps): lpoco-bringup 0.59.9 -> 0.59.25 (#1784)"}
@@ -3497,6 +3511,7 @@
 {"at":"2026-11-19T06:38:37Z","by":"grenudi","id":"aef4444","project":"linux-phone-oco/google-walleye-lab","says":"feat(device): declare walleye's device layer in device.toml ([layer], [boot]) (#372)"}
 {"at":"2026-11-30T05:07:46Z","by":"grenudi","id":"af40581","project":"linux-phone-oco/google-walleye-lab","says":"chore(deps): lpoco-bringup 0.55.11 -> 0.55.12 (#1539)"}
 {"at":"2026-11-18T08:39:20Z","by":"grenudi","id":"af4fdb9","project":"linux-phone-oco/google-walleye-lab","says":"walleye: the host-side suspect for the silent tty added to the banner item (#166)"}
+{"at":"2026-12-07T05:32:51Z","by":"grenudi","id":"af5c562","project":"linux-phone-oco/google-walleye-lab","says":"build: tad 0.8.0 (#1900)"}
 {"at":"2026-11-29T22:35:52Z","by":"grenudi","id":"afaafd1","project":"linux-phone-oco/google-walleye-lab","says":"builder/tps61099 wrapper (#1509)"}
 {"at":"2026-11-25T22:35:01Z","by":"grenudi","id":"afb399f","project":"linux-phone-oco/google-walleye-lab","says":"walleye: the images without a recipe are seeds; image-recipes-other-images closed (#1140)"}
 {"at":"2026-12-02T13:35:18Z","by":"grenudi","id":"afd852c","project":"linux-phone-oco/google-walleye-lab","says":"walleye: declare the osfact root as [connections.root] (ssh, test-image key) (#1793)"}
@@ -5155,6 +5170,7 @@
 {"at":"2026-11-19T14:27:59Z","by":"grenudi","id":"9136a1c","project":"linux-phone-oco/surya-lab","says":"surya: attended dry pieces run 2, three more program faults filed, phone on calls+ (#416)"}
 {"at":"2026-11-19T23:10:55Z","by":"grenudi","id":"915688e","project":"linux-phone-oco/surya-lab","says":"surya: sign from patrol - surya-host-usb-timeline waits on a lab-tools item that has landed (#465)"}
 {"at":"2026-11-17T02:07:01Z","by":"grenudi","id":"91e5e6d","project":"linux-phone-oco/surya-lab","says":"docs: xiaomi-surya's own health reports, gathered (#87)"}
+{"at":"2026-12-07T05:26:49Z","by":"grenudi","id":"9298505","project":"linux-phone-oco/surya-lab","says":"build: tad 0.8.0 (#485)"}
 {"at":"2026-11-19T14:50:48Z","by":"grenudi","id":"92a2a1e","project":"linux-phone-oco/surya-lab","says":"surya: read the calls4 boot that looked stuck (#424)"}
 {"at":"2026-11-18T13:19:01Z","by":"grenudi","id":"92cbb43","project":"linux-phone-oco/surya-lab","says":"surya: research the resume stall (#237)"}
 {"at":"2026-11-19T04:32:10Z","by":"grenudi","id":"92f1807","project":"linux-phone-oco/surya-lab","says":"surya: the test-layer entry unblocked; claim test-layer-boots after it boots (#352)"}
@@ -5938,6 +5954,7 @@
 {"at":"2026-11-17T23:52:23Z","by":"oco observe","id":"cf7e8ca","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
 {"at":"2026-11-16T19:03:19Z","by":"oco observe","id":"cf9bebe","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
 {"at":"2026-11-15T09:11:18Z","by":"oco observe","id":"cfbd486","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
+{"at":"2026-12-06T20:45:41Z","by":"oco observe","id":"cfca12a","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
 {"at":"2026-11-18T04:17:54Z","by":"oco observe","id":"d0112c1","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
 {"at":"2026-11-17T00:25:25Z","by":"oco observe","id":"d0284a6","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
 {"at":"2026-11-16T14:54:24Z","by":"grenudi","id":"d02e7a7","project":"marshall-oco/marshall-oco.github.io","record":"g-20261116-145407","says":"chore: a mark: the latest runs are observed, as runs - no longer gathered here (#28)"}
@@ -7168,6 +7185,7 @@
 {"at":"2026-11-16T14:00:19Z","by":"oco harvest","id":"5d88343","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
 {"at":"2026-11-17T21:11:13Z","by":"oco harvest","id":"5dfdbcd","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
 {"at":"2026-12-06T07:36:15Z","by":"oco harvest","id":"5e10a61","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
+{"at":"2026-12-06T20:35:08Z","by":"oco harvest","id":"5f50a6a","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
 {"at":"2026-11-17T04:20:10Z","by":"oco harvest","id":"5f93001","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
 {"at":"2026-11-13T17:35:29Z","by":"oco harvest","id":"6026128","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
 {"at":"2026-11-17T03:50:54Z","by":"oco harvest","id":"60bc989","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}

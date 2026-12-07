@@ -108,6 +108,15 @@
 {"bytes":15543,"id":"ikb/src/main.rs","lines":414,"path":"ikb/src/main.rs","project":"grenudi/ideal-knowledge-base"}
 {"bytes":9203,"id":"ikb/src/model.rs","lines":257,"path":"ikb/src/model.rs","project":"grenudi/ideal-knowledge-base"}
 {"bytes":2343,"id":"ikb/src/text.rs","lines":76,"path":"ikb/src/text.rs","project":"grenudi/ideal-knowledge-base"}
+{"bytes":6228,"id":"cli/examples/fake_gh.rs","lines":156,"path":"cli/examples/fake_gh.rs","project":"linux-package-distribution-oco/conveyor"}
+{"bytes":12637,"id":"cli/src/contract.rs","lines":349,"path":"cli/src/contract.rs","project":"linux-package-distribution-oco/conveyor"}
+{"bytes":12260,"id":"cli/src/files.rs","lines":339,"path":"cli/src/files.rs","project":"linux-package-distribution-oco/conveyor"}
+{"bytes":5496,"id":"cli/src/gh.rs","lines":156,"path":"cli/src/gh.rs","project":"linux-package-distribution-oco/conveyor"}
+{"bytes":15642,"id":"cli/src/gpg.rs","lines":405,"path":"cli/src/gpg.rs","project":"linux-package-distribution-oco/conveyor"}
+{"bytes":2572,"id":"cli/src/held.rs","lines":84,"path":"cli/src/held.rs","project":"linux-package-distribution-oco/conveyor"}
+{"bytes":30406,"id":"cli/src/init_repo.rs","lines":856,"path":"cli/src/init_repo.rs","project":"linux-package-distribution-oco/conveyor"}
+{"bytes":8491,"id":"cli/src/main.rs","lines":203,"path":"cli/src/main.rs","project":"linux-package-distribution-oco/conveyor"}
+{"bytes":31238,"id":"cli/tests/init_repo.rs","lines":912,"path":"cli/tests/init_repo.rs","project":"linux-package-distribution-oco/conveyor"}
 {"bytes":5130,"id":"procedures/alpine-login-on-the-glass-on-the-pixel-2.rs","lines":86,"path":"procedures/alpine-login-on-the-glass-on-the-pixel-2.rs","project":"linux-phone-oco/google-walleye-lab"}
 {"bytes":3208,"id":"procedures/boot-image-on-the-pixel-2.rs","lines":40,"path":"procedures/boot-image-on-the-pixel-2.rs","project":"linux-phone-oco/google-walleye-lab"}
 {"bytes":5072,"id":"procedures/cmdline-cut-c1-on-the-pixel-2.rs","lines":55,"path":"procedures/cmdline-cut-c1-on-the-pixel-2.rs","project":"linux-phone-oco/google-walleye-lab"}
