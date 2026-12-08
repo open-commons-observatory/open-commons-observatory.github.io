@@ -29,6 +29,7 @@
 {"at":"2026-09-24T02:14:29Z","by":"grenudi","id":"36eab48","project":"argenv-opencommons/argenv","says":"feat: model! macro, OnProblems, handle_problems, parse_and_lint"}
 {"at":"2026-09-25T08:04:17Z","by":"grenudi","id":"3a241d2","project":"argenv-opencommons/argenv","says":"ci(pr-title): add resolve, examples, check as valid scopes"}
 {"at":"2026-09-25T09:31:24Z","by":"grenudi","id":"3b2adfc","project":"argenv-opencommons/argenv","says":"Merge branch 'main' into ci/ignore-msrv-toolchain-pin"}
+{"at":"2026-12-08T18:17:45Z","by":"grenudi","id":"3b4c389","project":"argenv-opencommons/argenv","says":"docs: the changelog needs no template of its own; the output contract's signs filed (#63)"}
 {"at":"2026-09-25T09:30:11Z","by":"grenudi","id":"3f85d59","project":"argenv-opencommons/argenv","says":"Merge pull request #12 from argenv-opencommons/feat/subcommands-as-typed-inputs"}
 {"at":"2026-09-25T08:16:45Z","by":"grenudi","id":"467be95","project":"argenv-opencommons/argenv","says":"ci(deps): ignore dtolnay/rust-toolchain for the MSRV pin"}
 {"at":"2026-11-11T21:30:04Z","by":"grenudi","id":"48ab427","project":"argenv-opencommons/argenv","record":"g-20261111-212832","says":"chore: glimpses are recorded here from now on (#43)"}
@@ -40,6 +41,7 @@
 {"at":"2026-09-25T09:28:10Z","by":"grenudi","id":"5c25605","project":"argenv-opencommons/argenv","says":"Merge branch 'main' into feat/positional-and-gated-inputs"}
 {"at":"2026-10-23T15:13:46Z","by":"grenudi","id":"5c7e9ea","project":"argenv-opencommons/argenv","says":"fix(ci): run the whole test suite, not only the examples (#20)"}
 {"at":"2026-09-24T01:27:32Z","by":"grenudi","id":"64225db","project":"argenv-opencommons/argenv","says":"feat: positional arguments and gated inputs"}
+{"at":"2026-12-08T17:37:44Z","by":"github-actions[bot]","id":"658e756","project":"argenv-opencommons/argenv","says":"chore: release v0.5.0 (#57)"}
 {"at":"2026-11-16T14:41:26Z","by":"grenudi","id":"67b24a7","project":"argenv-opencommons/argenv","record":"g-20261116-144004","says":"chore: a mark: the latest runs are observed, as runs - no longer gathered here (#52)"}
 {"at":"2026-11-13T20:05:13Z","by":"grenudi","id":"7e7465a","project":"argenv-opencommons/argenv","record":"g-20261113-200341","says":"docs: the held step says it waits, not that it is next (#50)"}
 {"at":"2026-07-23T10:58:10Z","by":"grenudi","id":"7f4bb7b","project":"argenv-opencommons/argenv","says":"fix: direnv reload added"}
@@ -56,25 +58,30 @@
 {"at":"2026-10-23T23:55:14Z","by":"github-actions[bot]","id":"983b214","project":"argenv-opencommons/argenv","says":"chore: release v0.3.1"}
 {"at":"2026-10-23T19:18:26Z","by":"grenudi","id":"9ba7dc8","project":"argenv-opencommons/argenv","says":"feat(lint)!: a flag given to a subcommand it does not belong to is an error; Finding is non_exhaustive (#31)"}
 {"at":"2026-11-10T19:46:26Z","by":"grenudi","id":"9c08b1d","project":"argenv-opencommons/argenv","says":"chore: gathered data lives on the oco-data branch - main is the history of the work (#41)"}
+{"at":"2026-12-08T17:59:24Z","by":"grenudi","id":"9e66ad8","project":"argenv-opencommons/argenv","says":"docs: the changelog's template is the lane's, after the output contract (#60)"}
 {"at":"2026-09-24T19:58:17Z","by":"grenudi","id":"a000fd1","project":"argenv-opencommons/argenv","says":"feat(contract!): accept an optional subcommand-enum type; docs(example): subcommand_rich"}
 {"at":"2026-09-24T21:12:15Z","by":"grenudi","id":"a160b9d","project":"argenv-opencommons/argenv","says":"fix(check): a standalone --no-X flag is not automatically invalid; docs(examples): minimal + git"}
 {"at":"2026-09-18T13:46:22Z","by":"dependabot[bot]","id":"a4adfc8","project":"argenv-opencommons/argenv","says":"build(deps): bump actions/checkout from 5 to 7"}
 {"at":"2026-11-13T09:04:59Z","by":"grenudi","id":"a61465a","project":"argenv-opencommons/argenv","record":"g-20261113-090348","says":"docs: open lists are one need with three faces: where a value comes from (#45)"}
 {"at":"2026-10-23T18:59:56Z","by":"grenudi","id":"ab75f3d","project":"argenv-opencommons/argenv","says":"fix(check): read the recognised fields from the schema, not a hand-kept list (#21)"}
+{"at":"2026-12-08T17:06:04Z","by":"grenudi","id":"abd72b3","project":"argenv-opencommons/argenv","says":"docs: argenv carries nini's findings: six items, their order, and the author's word (#55)"}
 {"at":"2026-09-25T08:20:24Z","by":"grenudi","id":"ad26668","project":"argenv-opencommons/argenv","says":"Merge main into dependabot/github_actions/actions/checkout-7"}
 {"at":"2026-07-21T17:12:17Z","by":"grenudi","id":"b302586","project":"argenv-opencommons/argenv","says":"init"}
 {"at":"2026-10-23T23:54:24Z","by":"grenudi","id":"b5715fd","project":"argenv-opencommons/argenv","says":"feat(resolve): derive shell completions and a man page from a contract (#32)"}
 {"at":"2026-11-13T11:30:00Z","by":"grenudi","id":"b60f64c","project":"argenv-opencommons/argenv","record":"g-20261113-112839","says":"docs: a sign from use: what was meant misses a swapped pair (#49)"}
+{"at":"2026-12-08T17:52:43Z","by":"grenudi","id":"b90bff4","project":"argenv-opencommons/argenv","says":"docs: commands derive from the contract; the answer's form is asked by --answer-as (#59)"}
 {"at":"2026-11-16T15:50:45Z","by":"grenudi","id":"b9e0ead","project":"argenv-opencommons/argenv","record":"g-20261116-154710","says":"chore: a mark: what the gatherer writes is said where it writes it - no longer named here (#53)"}
 {"at":"2026-11-10T19:24:58Z","by":"grenudi","id":"ba86055","project":"argenv-opencommons/argenv","says":"chore: join the Open Commons Observatory - the mark, the gatherer, its own path (#40)"}
 {"at":"2026-11-17T02:46:29Z","by":"github-actions[bot]","id":"bf0ff74","project":"argenv-opencommons/argenv","says":"chore: release v0.4.0 (#37)"}
 {"at":"2026-10-24T00:31:41Z","by":"github-actions[bot]","id":"c063ad3","project":"argenv-opencommons/argenv","says":"chore: release v0.3.2"}
 {"at":"2026-10-23T19:00:03Z","by":"grenudi","id":"c2002ac","project":"argenv-opencommons/argenv","says":"fix(lint): a required input is only required when its own subcommand runs (#22)"}
+{"at":"2026-12-08T17:41:35Z","by":"grenudi","id":"c2c4197","project":"argenv-opencommons/argenv","says":"docs: the EDN contract's gaps are filed; the output contract is next (#58)"}
 {"at":"2026-09-24T15:58:31Z","by":"grenudi","id":"c8479d7","project":"argenv-opencommons/argenv","says":"feat: Input<T, C> - subcommands as a typed list, not a string"}
 {"at":"2026-09-24T20:42:55Z","by":"grenudi","id":"c881a8e","project":"argenv-opencommons/argenv","says":"fix(docs): escape <target> in mock.rs doc comment"}
 {"at":"2026-09-18T10:59:46Z","by":"grenudi","id":"cb53f40","project":"argenv-opencommons/argenv","says":"ci(release): wire up git-cliff, release-plz, and PR-title enforcement (#1)"}
 {"at":"2026-09-24T02:15:25Z","by":"grenudi","id":"cbbf472","project":"argenv-opencommons/argenv","says":"style: apply rustfmt"}
 {"at":"2026-10-23T19:00:40Z","by":"dependabot[bot]","id":"d5d47ec","project":"argenv-opencommons/argenv","says":"build(deps): bump actions/upload-pages-artifact from 3 to 5 (#18)"}
+{"at":"2026-12-08T17:36:15Z","by":"grenudi","id":"d69d018","project":"argenv-opencommons/argenv","record":"g-20261208-173003","says":"feat!: a program renders its own surface through its argenv door, the contract as EDN too (#56)"}
 {"at":"2026-09-24T09:48:22Z","by":"grenudi","id":"d7b8f91","project":"argenv-opencommons/argenv","says":"docs: rewrite terminology using POSIX/GNU/clap mainstream terms"}
 {"at":"2026-11-13T11:02:17Z","by":"grenudi","id":"d94ccda","project":"argenv-opencommons/argenv","record":"g-20261113-110107","says":"docs: the trial read against records made as the program runs: nothing here had to change (#48)"}
 {"at":"2026-11-13T10:28:45Z","by":"grenudi","id":"d98c112","project":"argenv-opencommons/argenv","record":"g-20261113-102725","says":"docs: the designed step is held: looked at as one with ocoeco (#47)"}
@@ -88,8 +95,10 @@
 {"at":"2026-09-24T02:37:50Z","by":"grenudi","id":"e45d160","project":"argenv-opencommons/argenv","says":"style: apply rustfmt to apt.rs"}
 {"at":"2026-09-24T09:36:31Z","by":"grenudi","id":"e4b80bf","project":"argenv-opencommons/argenv","says":"docs: terminology reference for invocation surface concepts"}
 {"at":"2026-09-25T08:21:36Z","by":"grenudi","id":"e54f1d0","project":"argenv-opencommons/argenv","says":"Merge pull request #8 from argenv-opencommons/dependabot/github_actions/actions/checkout-7"}
+{"at":"2026-12-08T18:13:04Z","by":"github-actions[bot]","id":"e5a5cf3","project":"argenv-opencommons/argenv","says":"chore: release v0.6.0 (#62)"}
 {"at":"2026-10-23T19:07:54Z","by":"grenudi","id":"e7e0236","project":"argenv-opencommons/argenv","says":"feat(lint): misspelled flags and variables are errors by default, with a per-project LintPolicy (#30)"}
 {"at":"2026-10-23T19:00:18Z","by":"grenudi","id":"ee38898","project":"argenv-opencommons/argenv","says":"docs: name the current version and both library crates in the README (#24)"}
+{"at":"2026-12-08T18:11:35Z","by":"grenudi","id":"fe918d1","project":"argenv-opencommons/argenv","record":"g-20261208-180920","says":"feat!: commands in the contract, each with its answer written as --answer-as says (#61)"}
 {"at":"2026-11-11T15:42:16Z","by":"grenudi","id":"533e1c6","project":"creation-guidelines/agent-access-oco","says":"docs: web pages too - an agent should see and use what it builds (#1)"}
 {"at":"2026-11-11T14:05:37Z","by":"lab-agent-session","id":"623beaa","project":"creation-guidelines/agent-access-oco","says":"docs: agent access - researched and planned"}
 {"at":"2026-11-11T21:30:27Z","by":"grenudi","id":"6d675ea","project":"creation-guidelines/agent-access-oco","record":"g-20261111-213011","says":"chore: glimpses are recorded here from now on (#2)"}
@@ -543,6 +552,7 @@
 {"at":"2026-11-11T22:36:14Z","by":"grenudi","id":"43371cc","project":"git-rhizoid/git-rhizoid.github.io","record":"g-20261111-223547","says":"build: tad 0.4.0: the pin moved, the data and documents re-rendered (#17)"}
 {"at":"2026-12-04T03:03:17Z","by":"grenudi","id":"43e4b4c","project":"git-rhizoid/git-rhizoid.github.io","record":"g-20261204-030245","says":"docs: Backlog: pin-copy refusal tells history apart (1); assemble sibling resolutions (3) (#66)"}
 {"at":"2026-11-23T08:58:33Z","by":"grenudi","id":"478d31e","project":"git-rhizoid/git-rhizoid.github.io","record":"g-20261123-085803","says":"docs: rhizoid v0.3.3-v0.3.6: ranks 1-4 done; pin-copies-skip-records opened (#50)"}
+{"at":"2026-12-08T13:13:34Z","by":"grenudi","id":"4b2318c","project":"git-rhizoid/git-rhizoid.github.io","record":"g-20261208-131301","says":"docs: decide: a consumer builds against a cutting's worktree by a local Cargo patch (#76)"}
 {"at":"2026-11-23T08:28:01Z","by":"grenudi","id":"4c87b3e","project":"git-rhizoid/git-rhizoid.github.io","record":"g-20261123-082730","says":"docs: One pin, one place: a pin-copies check; a tag means a change at the source (#48)"}
 {"at":"2026-11-23T09:26:39Z","by":"grenudi","id":"4da95d0","project":"git-rhizoid/git-rhizoid.github.io","record":"g-20261123-092610","says":"docs: rhizoid v0.3.9: rhizoid check, a graph never lands ahead of its host (#52)"}
 {"at":"2026-12-02T12:23:16Z","by":"grenudi","id":"51fcaf6","project":"git-rhizoid/git-rhizoid.github.io","record":"g-20261202-122244","says":"docs: Five backlog rows for a Zed rhizcut, ranked 2-6 after the layer pin (#60)"}
@@ -550,6 +560,7 @@
 {"at":"2026-09-22T16:53:30Z","by":"grenudi","id":"5766cf6","project":"git-rhizoid/git-rhizoid.github.io","says":"Merge pull request #1 from git-rhizoid/release-please--branches--main"}
 {"at":"2026-11-11T17:30:35Z","by":"grenudi","id":"59719dc","project":"git-rhizoid/git-rhizoid.github.io","says":"refactor: tad in Rust replaces the vendored Python engine (#11)"}
 {"at":"2026-12-04T04:07:56Z","by":"grenudi","id":"5e37654","project":"git-rhizoid/git-rhizoid.github.io","record":"g-20261204-040726","says":"docs: Backlog bump-runs-a-source-migration, rank 4: lpoco-lab 0.60.0's rename (#69)"}
+{"at":"2026-12-08T12:56:31Z","by":"grenudi","id":"7244265","project":"git-rhizoid/git-rhizoid.github.io","record":"g-20261208-125600","says":"docs: The author resumes rhizoid's lane for dated tags and worktree builds (#74)"}
 {"at":"2026-11-23T05:51:49Z","by":"grenudi","id":"729a750","project":"git-rhizoid/git-rhizoid.github.io","record":"g-20261123-055121","says":"docs: rhizcut done: v0.3.0, cuttings recorded in the graph (#43)"}
 {"at":"2026-11-18T14:57:45Z","by":"grenudi","id":"73c6766","project":"git-rhizoid/git-rhizoid.github.io","record":"g-20261118-145705","says":"build: tad 0.7.1: the pin moved, the data and documents re-rendered (#30)"}
 {"at":"2026-09-23T06:40:58Z","by":"grenudi","id":"74a6b27","project":"git-rhizoid/git-rhizoid.github.io","says":"feat(data): plan the v1 command surface (add/import/update/status/refresh)"}
@@ -570,6 +581,7 @@
 {"at":"2026-09-22T17:28:28Z","by":"grenudi","id":"aa49211","project":"git-rhizoid/git-rhizoid.github.io","says":"chore(tad): pull engine update (definition-list field rendering)"}
 {"at":"2026-11-23T15:19:20Z","by":"grenudi","id":"abb4cb8","project":"git-rhizoid/git-rhizoid.github.io","record":"g-20261123-151850","says":"docs: rhizoid v0.3.13: the [[reference]] edge (#58)"}
 {"at":"2026-11-11T20:04:24Z","by":"grenudi","id":"ae64e5e","project":"git-rhizoid/git-rhizoid.github.io","says":"refactor: a concept's text is its summary, the shared word (#15)"}
+{"at":"2026-12-08T12:40:15Z","by":"grenudi","id":"b33f0d8","project":"git-rhizoid/git-rhizoid.github.io","record":"g-20261208-123943","says":"docs: Backlog: submodule gitlink pin kind (12); cuttings take dated tags (13) (#72)"}
 {"at":"2026-11-13T07:24:43Z","by":"grenudi","id":"b779983","project":"git-rhizoid/git-rhizoid.github.io","record":"g-20261113-072415","says":"docs: a problem withdrawn: the record was right, the reading was wrong (#23)"}
 {"at":"2026-11-23T08:34:55Z","by":"grenudi","id":"b853185","project":"git-rhizoid/git-rhizoid.github.io","record":"g-20261123-083425","says":"docs: rhizoid v0.3.3: moved tags are findings; status reads own files as declared (#49)"}
 {"at":"2026-12-03T10:40:09Z","by":"grenudi","id":"b895597","project":"git-rhizoid/git-rhizoid.github.io","record":"g-20261203-103937","says":"docs: Decision: rhizoid CI pins idealkb, moved by rhizoid-bump (#64)"}
@@ -578,17 +590,21 @@
 {"at":"2026-11-11T18:23:03Z","by":"grenudi","id":"bd46a9b","project":"git-rhizoid/git-rhizoid.github.io","says":"build: tad 0.2.0 (#14)"}
 {"at":"2026-11-23T08:22:37Z","by":"grenudi","id":"bf68fac","project":"git-rhizoid/git-rhizoid.github.io","record":"g-20261123-082008","says":"docs: Why pins drift: one pushed mover per pin, pin tables covered, own read as declared (#47)"}
 {"at":"2026-11-23T03:55:23Z","by":"grenudi","id":"bfdad0b","project":"git-rhizoid/git-rhizoid.github.io","record":"g-20261123-035454","says":"docs: assemble-from-list done: rhizoid assemble released in v0.1.1 (#36)"}
+{"at":"2026-12-08T12:50:58Z","by":"grenudi","id":"c53e20b","project":"git-rhizoid/git-rhizoid.github.io","record":"g-20261208-125027","says":"docs: Backlog consumer-builds-against-cutting-worktree (14): a local Cargo patch (#73)"}
 {"at":"2026-11-16T15:57:06Z","by":"grenudi","id":"c5e3c55","project":"git-rhizoid/git-rhizoid.github.io","record":"g-20261116-155626","says":"chore: a mark: what the gatherer writes is said where it writes it - no longer named here (#25)"}
 {"at":"2026-09-22T12:42:22Z","by":"grenudi","id":"c6b4157","project":"git-rhizoid/git-rhizoid.github.io","says":"Initial commit"}
+{"at":"2026-12-08T13:17:15Z","by":"grenudi","id":"c6d7f74","project":"git-rhizoid/git-rhizoid.github.io","record":"g-20261208-131641","says":"docs: done: both resumed rows, released in rhizoid v0.3.16 (#77)"}
 {"at":"2026-11-16T14:49:08Z","by":"grenudi","id":"d1deba7","project":"git-rhizoid/git-rhizoid.github.io","record":"g-20261116-144830","says":"chore: a mark: the latest runs are observed, as runs - no longer gathered here (#24)"}
 {"at":"2026-11-23T06:01:24Z","by":"grenudi","id":"d3653f1","project":"git-rhizoid/git-rhizoid.github.io","record":"g-20261123-060054","says":"docs: rank 9: what is left of cutting-as-cargo-dependency, and the choice it needs (#44)"}
 {"at":"2026-11-23T11:13:26Z","by":"grenudi","id":"d50a7fe","project":"git-rhizoid/git-rhizoid.github.io","record":"g-20261123-111255","says":"docs: rhizoid v0.3.10: a failed gate is a draft pull request (#53)"}
 {"at":"2026-11-10T21:43:44Z","by":"grenudi","id":"da26169","project":"git-rhizoid/git-rhizoid.github.io","says":"docs: Rhizoid's idea, told for anyone - in its own data (#6)"}
 {"at":"2026-11-23T05:03:07Z","by":"grenudi","id":"de2d313","project":"git-rhizoid/git-rhizoid.github.io","record":"g-20261123-050228","says":"docs: followers-one-pin-bump done: rhizoid bump released in v0.2.3, with release binaries (#40)"}
 {"at":"2026-12-04T04:18:12Z","by":"grenudi","id":"e0b9a79","project":"git-rhizoid/git-rhizoid.github.io","record":"g-20261204-041732","says":"docs: Backlog bump-push-rejection-ends-one-pin: a rejected push failed the whole run (#70)"}
+{"at":"2026-12-08T13:42:50Z","by":"grenudi","id":"e1b69d6","project":"git-rhizoid/git-rhizoid.github.io","record":"g-20261208-134219","says":"docs: Backlog use-tag-restores-cargo-lock (15): the lock keeps the worktree path (#78)"}
 {"at":"2026-11-11T15:50:38Z","by":"grenudi","id":"e5e0957","project":"git-rhizoid/git-rhizoid.github.io","says":"docs: the wrap-up pass - parked with a reason (#9)"}
 {"at":"2026-09-23T07:09:56Z","by":"grenudi","id":"ea6d4ae","project":"git-rhizoid/git-rhizoid.github.io","says":"feat(data): design the boundary layer, having read argenv's real API"}
 {"at":"2026-11-23T03:35:35Z","by":"grenudi","id":"ea6fa7f","project":"git-rhizoid/git-rhizoid.github.io","record":"g-20261123-033506","says":"docs: decisions table; the standard tools: drive git for worktree and rerere, not b4 (#34)"}
+{"at":"2026-12-08T13:06:15Z","by":"grenudi","id":"ecdaaa5","project":"git-rhizoid/git-rhizoid.github.io","record":"g-20261208-130542","says":"docs: decide: a dated release (2026-12-07) is read as its numbers; built in rhizoid #67 (#75)"}
 {"at":"2026-09-23T12:43:32Z","by":"grenudi","id":"ed86798","project":"git-rhizoid/git-rhizoid.github.io","says":"feat(data): log the boundary layer implementation and its real bugs"}
 {"at":"2026-11-17T19:34:21Z","by":"grenudi","id":"edd4220","project":"git-rhizoid/git-rhizoid.github.io","record":"g-20261117-193335","says":"docs: Backlog: what a tools home needs of rhizoid (cargo pin, one pin bump, send back) (#28)"}
 {"at":"2026-11-13T06:56:35Z","by":"grenudi","id":"fafad80","project":"git-rhizoid/git-rhizoid.github.io","record":"g-20261113-065606","says":"docs: a milestone ahead of its evidence, raised (#22)"}
@@ -607,6 +623,7 @@
 {"at":"2026-12-02T12:32:44Z","by":"grenudi","id":"16fba36","project":"grenudi/ideal-agent","says":"docs(decision): the composition lives in grenudi/rust-ide-one; Zed forked; user build allowed (#145)"}
 {"at":"2026-12-02T12:17:34Z","by":"grenudi","id":"177add6","project":"grenudi/ideal-agent","says":"docs(research): one composed Rust IDE on Zed, agents through rust-analyzer; the rename measured (#142)"}
 {"at":"2026-11-23T08:14:16Z","by":"grenudi","id":"187fcc8","project":"grenudi/ideal-agent","says":"feat(agents): the steward reads a branch and tag scheme from rhizoid status (plugin 0.3.69) (#122)"}
+{"at":"2026-12-08T18:01:45Z","by":"grenudi","id":"19595c9","project":"grenudi/ideal-agent","says":"feat(ide-hint): the IDE named at the moment a session searches Rust past it (0.3.99) (#185)"}
 {"at":"2026-12-07T14:16:11Z","by":"grenudi","id":"1a5dd1b","project":"grenudi/ideal-agent","says":"feat(practices): one name per purpose - its record's id, carried whole wherever it goes (#176)"}
 {"at":"2026-12-03T14:26:20Z","by":"grenudi","id":"1f71b6d","project":"grenudi/ideal-agent","says":"feat(skills): know-the-thing - its kind, level and eleven questions before a design or new part (#170)"}
 {"at":"2026-11-19T01:22:17Z","by":"grenudi","id":"1f7339b","project":"grenudi/ideal-agent","says":"fix: licence-check reads real SPDX headers, their licences, and * within a folder (plugin 0.3.58) (#106)"}
@@ -713,6 +730,7 @@
 {"at":"2026-12-02T18:33:27Z","by":"grenudi","id":"a9aab7b","project":"grenudi/ideal-agent","says":"fix: the start names agent-env through a link outliving plugin versions, one line in the env file (#156)"}
 {"at":"2026-11-17T12:40:01Z","by":"grenudi","id":"aab4ad6","project":"grenudi/ideal-agent","says":"feat: read only when: the start reads the task's summary; what a session read, measured (#17)"}
 {"at":"2026-11-18T18:28:24Z","by":"grenudi","id":"ac14d77","project":"grenudi/ideal-agent","says":"docs: the rule of silence by an address that resolves; the canon principle waits on its landing (#91)"}
+{"at":"2026-12-08T13:28:20Z","by":"grenudi","id":"ad14abb","project":"grenudi/ideal-agent","says":"feat(ide-use): Rust through the IDE on the role cards, and ide-use counting it (#184)"}
 {"at":"2026-11-17T16:51:38Z","by":"grenudi","id":"af417ba","project":"grenudi/ideal-agent","says":"feat: a harness is a subject: Claude Code specifics leave the skills (plugin 0.3.12) (#46)"}
 {"at":"2026-11-17T18:45:07Z","by":"grenudi","id":"b129e2e","project":"grenudi/ideal-agent","says":"feat: a domain layer names its base; scripts/overlay-check (plugin 0.3.22) (#57)"}
 {"at":"2026-11-17T11:51:06Z","by":"grenudi","id":"b31fefd","project":"grenudi/ideal-agent","says":"feat: keep the start light: housekeeping measured per role, reasons a command away (#13)"}
@@ -1482,6 +1500,7 @@
 {"at":"2026-11-17T01:15:37Z","by":"grenudi","id":"5c8e70c","project":"linux-phone-oco/docs","says":"docs: Tests: mic-records says the main microphone's samples come back (#91)"}
 {"at":"2026-11-17T18:47:29Z","by":"grenudi","id":"5d1324d","project":"linux-phone-oco/docs","says":"docs: SH0 owner hunt paused, floor-entry-trace is next (#319)"}
 {"at":"2026-11-17T19:30:24Z","by":"github-actions[bot]","id":"5d58717","project":"linux-phone-oco/docs","says":"chore(main): release 0.12.0 (#347)"}
+{"at":"2026-12-08T15:28:13Z","by":"feeds","id":"5d6e097","project":"linux-phone-oco/docs","says":"chore(feed): data from the scheduled feeds"}
 {"at":"2026-11-18T15:02:07Z","by":"grenudi","id":"5db693a","project":"linux-phone-oco/docs","says":"docs: the author's yes on the device layer from docs and git-rhizoid (#512)"}
 {"at":"2026-11-17T19:55:42Z","by":"grenudi","id":"5dbcad2","project":"linux-phone-oco/docs","says":"docs: the bring-up tool is lpoco-bringup: a family prefix for what others install (#358)"}
 {"at":"2026-11-23T04:33:32Z","by":"grenudi","id":"5dbde93","project":"linux-phone-oco/docs","says":"chore(backlog): proofs for kernel-assemble-from-topics and tone-recording-out-of-the-tree (#760)"}
@@ -1917,6 +1936,7 @@
 {"at":"2026-11-28T17:04:58Z","by":"grenudi","id":"b137553","project":"linux-phone-oco/docs","says":"docs: attended-notify-token-optional done; tests never reach the author's notify file (#1008)"}
 {"at":"2026-12-01T13:25:48Z","by":"grenudi","id":"b1423c8","project":"linux-phone-oco/docs","says":"docs: where everything currently is - the project drawn, systems, flows and products (#1138)"}
 {"at":"2026-11-10T01:31:00Z","by":"grenudi","id":"b19ddde","project":"linux-phone-oco/docs","says":"feat(feed): the postmarketOS wiki's status fields, beside our own evidence (#21)"}
+{"at":"2026-12-08T13:44:13Z","by":"grenudi","id":"b1e6a61","project":"linux-phone-oco/docs","says":"docs: two land findings from rust-lowering-chains-lensed #6 (#1291)"}
 {"at":"2026-11-12T19:17:29Z","by":"grenudi","id":"b240472","project":"linux-phone-oco/docs","says":"fix: the first release is 0.1.0: release-please is told so (#75)"}
 {"at":"2026-11-19T23:50:51Z","by":"grenudi","id":"b24d311","project":"linux-phone-oco/docs","says":"docs: PMIC watchdog v1 held; tied to four open items; surya bite claim corrected (#724)"}
 {"at":"2026-11-18T14:27:49Z","by":"grenudi","id":"b25f066","project":"linux-phone-oco/docs","says":"feat(data): seed the generic bring-up steps, edges and stages through the records (#505)"}
@@ -6001,6 +6021,7 @@
 {"at":"2026-11-16T03:33:24Z","by":"oco observe","id":"d111d7a","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
 {"at":"2026-11-14T08:42:04Z","by":"grenudi","id":"d1e3b71","project":"marshall-oco/marshall-oco.github.io","record":"g-20261114-084148","says":"docs: the sheet says what each sign waits on (#5)"}
 {"at":"2026-11-15T03:33:20Z","by":"oco observe","id":"d1f3d57","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
+{"at":"2026-12-08T02:22:39Z","by":"oco observe","id":"d281a7b","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
 {"at":"2026-11-15T12:30:06Z","by":"oco observe","id":"d313ded","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
 {"at":"2026-11-15T13:19:16Z","by":"oco observe","id":"d394979","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
 {"at":"2026-11-15T12:23:31Z","by":"oco observe","id":"d3e874b","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
@@ -7644,6 +7665,7 @@
 {"at":"2026-11-10T16:35:07Z","by":"oco harvest","id":"c8cbe0b","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
 {"at":"2026-11-13T23:50:50Z","by":"oco harvest","id":"c92b3e2","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
 {"at":"2026-11-17T20:12:48Z","by":"oco harvest","id":"c93d680","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
+{"at":"2026-12-08T02:03:42Z","by":"oco harvest","id":"c9de2ba","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
 {"at":"2026-11-17T00:27:27Z","by":"oco harvest","id":"ca4d4dd","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
 {"at":"2026-11-15T22:57:35Z","by":"oco harvest","id":"cae79dc","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
 {"at":"2026-11-16T10:09:46Z","by":"oco harvest","id":"cb239a5","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}

@@ -53,16 +53,15 @@
 {"id":"tad-v0.7.0","link":"https://github.com/creation-guidelines/tad-engine/releases/tag/tad-v0.7.0","name":"tad: v0.7.0","project":"creation-guidelines/tad-engine","published":"2026-11-17"}
 {"id":"tad-v0.7.1","link":"https://github.com/creation-guidelines/tad-engine/releases/tag/tad-v0.7.1","name":"tad: v0.7.1","project":"creation-guidelines/tad-engine","published":"2026-11-17"}
 {"id":"tad-v0.8.0","link":"https://github.com/creation-guidelines/tad-engine/releases/tag/tad-v0.8.0","name":"tad: v0.8.0","project":"creation-guidelines/tad-engine","published":"2026-12-02"}
+{"id":"tad-v0.9.0","link":"https://github.com/creation-guidelines/tad-engine/releases/tag/tad-v0.9.0","name":"tad: v0.9.0","project":"creation-guidelines/tad-engine","published":"2026-12-07"}
 {"id":"v1.0.0","link":"https://github.com/creation-guidelines/tad-engine/releases/tag/v1.0.0","name":"v1.0.0","project":"creation-guidelines/tad-engine","published":"2026-09-22"}
 {"id":"v1.0.1","link":"https://github.com/creation-guidelines/tad-engine/releases/tag/v1.0.1","name":"v1.0.1","project":"creation-guidelines/tad-engine","published":"2026-09-22"}
 {"id":"v1.1.0","link":"https://github.com/creation-guidelines/tad-engine/releases/tag/v1.1.0","name":"v1.1.0","project":"creation-guidelines/tad-engine","published":"2026-09-22"}
 {"id":"v1.0.0","link":"https://github.com/git-rhizoid/git-rhizoid.github.io/releases/tag/v1.0.0","name":"v1.0.0","project":"git-rhizoid/git-rhizoid.github.io","published":"2026-09-22"}
-{"id":"ikb-v0.6.1","link":"https://github.com/grenudi/ideal-knowledge-base/releases/tag/ikb-v0.6.1","name":"ikb: v0.6.1","project":"grenudi/ideal-knowledge-base","published":"2026-11-18"}
 {"id":"ikb-v0.7.0","link":"https://github.com/grenudi/ideal-knowledge-base/releases/tag/ikb-v0.7.0","name":"ikb: v0.7.0","project":"grenudi/ideal-knowledge-base","published":"2026-12-02"}
 {"id":"ikb-v0.8.0","link":"https://github.com/grenudi/ideal-knowledge-base/releases/tag/ikb-v0.8.0","name":"ikb: v0.8.0","project":"grenudi/ideal-knowledge-base","published":"2026-12-02"}
-{"id":"v0.11.1","link":"https://github.com/grenudi/ideal-knowledge-base/releases/tag/v0.11.1","name":"v0.11.1","project":"grenudi/ideal-knowledge-base","published":"2026-11-17"}
-{"id":"v0.12.0","link":"https://github.com/grenudi/ideal-knowledge-base/releases/tag/v0.12.0","name":"v0.12.0","project":"grenudi/ideal-knowledge-base","published":"2026-11-17"}
-{"id":"v0.12.1","link":"https://github.com/grenudi/ideal-knowledge-base/releases/tag/v0.12.1","name":"v0.12.1","project":"grenudi/ideal-knowledge-base","published":"2026-11-18"}
+{"id":"ikb-v0.9.0","link":"https://github.com/grenudi/ideal-knowledge-base/releases/tag/ikb-v0.9.0","name":"ikb: v0.9.0","project":"grenudi/ideal-knowledge-base","published":"2026-12-07"}
+{"id":"ikb-v0.9.1","link":"https://github.com/grenudi/ideal-knowledge-base/releases/tag/ikb-v0.9.1","name":"ikb: v0.9.1","project":"grenudi/ideal-knowledge-base","published":"2026-12-07"}
 {"id":"v0.12.2","link":"https://github.com/grenudi/ideal-knowledge-base/releases/tag/v0.12.2","name":"v0.12.2","project":"grenudi/ideal-knowledge-base","published":"2026-11-18"}
 {"id":"v0.13.0","link":"https://github.com/grenudi/ideal-knowledge-base/releases/tag/v0.13.0","name":"v0.13.0","project":"grenudi/ideal-knowledge-base","published":"2026-11-18"}
 {"id":"v0.14.0","link":"https://github.com/grenudi/ideal-knowledge-base/releases/tag/v0.14.0","name":"v0.14.0","project":"grenudi/ideal-knowledge-base","published":"2026-11-18"}
@@ -87,6 +86,8 @@
 {"id":"v0.31.1","link":"https://github.com/grenudi/ideal-knowledge-base/releases/tag/v0.31.1","name":"v0.31.1","project":"grenudi/ideal-knowledge-base","published":"2026-12-02"}
 {"id":"v0.32.0","link":"https://github.com/grenudi/ideal-knowledge-base/releases/tag/v0.32.0","name":"v0.32.0","project":"grenudi/ideal-knowledge-base","published":"2026-12-03"}
 {"id":"v0.33.0","link":"https://github.com/grenudi/ideal-knowledge-base/releases/tag/v0.33.0","name":"v0.33.0","project":"grenudi/ideal-knowledge-base","published":"2026-12-03"}
+{"id":"v0.34.0","link":"https://github.com/grenudi/ideal-knowledge-base/releases/tag/v0.34.0","name":"v0.34.0","project":"grenudi/ideal-knowledge-base","published":"2026-12-07"}
+{"id":"v0.34.1","link":"https://github.com/grenudi/ideal-knowledge-base/releases/tag/v0.34.1","name":"v0.34.1","project":"grenudi/ideal-knowledge-base","published":"2026-12-07"}
 {"id":"v0.1.0","link":"https://github.com/linux-phone-oco/docs/releases/tag/v0.1.0","name":"v0.1.0","project":"linux-phone-oco/docs","published":"2026-11-16"}
 {"id":"v0.10.0","link":"https://github.com/linux-phone-oco/docs/releases/tag/v0.10.0","name":"v0.10.0","project":"linux-phone-oco/docs","published":"2026-11-17"}
 {"id":"v0.11.0","link":"https://github.com/linux-phone-oco/docs/releases/tag/v0.11.0","name":"v0.11.0","project":"linux-phone-oco/docs","published":"2026-11-17"}
