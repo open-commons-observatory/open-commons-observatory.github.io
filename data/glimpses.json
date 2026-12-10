@@ -332,6 +332,7 @@
 {"advances":"backlog:cv-arch-logic-in-rust","at":"2026-12-07T13:37:24Z","by":"mll","id":"g-20261207-133724","kind":"feat","project":"linux-package-distribution-oco/conveyor","summary":"arch-repository.yml's move into conveyor arch held for rust-ide-one; where it stands"}
 {"at":"2026-12-09T13:42:15Z","by":"claude","id":"g-20261209-134215","kind":"chore","project":"linux-package-distribution-oco/conveyor","summary":"LICENSE"}
 {"at":"2026-12-09T14:07:14Z","by":"claude","id":"g-20261209-140714","kind":"chore","project":"linux-package-distribution-oco/conveyor","summary":"LICENSE"}
+{"at":"2026-12-10T19:23:05Z","by":"mll","id":"g-20261210-192305","kind":"docs","project":"linux-package-distribution-oco/conveyor","summary":"Lem served from [grenudi]: grenudi/lem-arch made, taken, read back"}
 {"at":"2026-11-11T21:35:43Z","by":"lab-agent-session","id":"g-20261111-213543","kind":"chore","project":"linux-package-distribution-oco/lens","summary":"glimpses are recorded here from now on"}
 {"at":"2026-11-13T00:34:22Z","by":"claude","id":"g-20261113-003422","kind":"docs","project":"linux-package-distribution-oco/lens","summary":"this is a constellation, and says what it gathers"}
 {"at":"2026-12-09T13:40:51Z","by":"claude","id":"g-20261209-134051","kind":"chore","project":"linux-package-distribution-oco/lens","summary":"LICENSE"}

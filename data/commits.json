@@ -453,6 +453,7 @@
 {"at":"2026-10-28T05:48:47Z","by":"grenudi","id":"ca54594","project":"creation-guidelines/software-engineering-canon","says":"feat(data): add capture-refactor-compare and record what a wide rename taught"}
 {"at":"2026-09-22T08:21:37Z","by":"grenudi","id":"cd5ed8a","project":"creation-guidelines/software-engineering-canon","says":"chore(tad): remove vendored copy before adopting as a git subrepo"}
 {"at":"2026-11-14T19:51:28Z","by":"grenudi","id":"cfa1621","project":"creation-guidelines/software-engineering-canon","says":"docs: where the canon is shown: a relation, and the first five links (#29)"}
+{"at":"2026-12-10T15:51:18Z","by":"grenudi","id":"d04f6bf","project":"creation-guidelines/software-engineering-canon","says":"build: ideal-knowledge-base 0.37.0 (#59)"}
 {"at":"2026-12-08T20:52:33Z","by":"grenudi","id":"d60a75d","project":"creation-guidelines/software-engineering-canon","says":"feat: practice schema-from-the-types - a data file names the schema generated from its types (#56)"}
 {"at":"2026-09-22T21:50:14Z","by":"grenudi","id":"dce52f9","project":"creation-guidelines/software-engineering-canon","says":"feat(docs): adopt the RFC-like minimal Pages style"}
 {"at":"2026-10-27T20:48:17Z","by":"grenudi","id":"dd8d0c7","project":"creation-guidelines/software-engineering-canon","says":"feat(data): add stratified design and the practices that keep it honest"}
@@ -726,6 +727,7 @@
 {"at":"2026-11-23T03:37:12Z","by":"grenudi","id":"27ef042","project":"grenudi/ideal-agent","says":"feat(guard): worktree home, no loose files under Projects, layout-check, steward (plugin 0.3.65) (#118)"}
 {"at":"2026-12-09T10:11:38Z","by":"agent.d2219f","id":"2842d8e","project":"grenudi/ideal-agent","says":"docs(research): checks-declared-how - how a repository declares its checks for land (#215)"}
 {"at":"2026-11-17T16:29:35Z","by":"grenudi","id":"28b3b44","project":"grenudi/ideal-agent","says":"docs: land-a-change reads its diff against main before landing (plugin 0.3.11) (#43)"}
+{"at":"2026-12-10T19:08:29Z","by":"agent.d2219f","id":"2a10203","project":"grenudi/ideal-agent","says":"feat(guard): no background job without an end (#229)"}
 {"at":"2026-11-19T19:51:10Z","by":"grenudi","id":"2a352ce","project":"grenudi/ideal-agent","says":"feat(prune): worktrees and build runs left 3 days are pruned daily, in Rust (plugin 0.3.64) (#114)"}
 {"at":"2026-11-18T12:58:58Z","by":"grenudi","id":"2b35240","project":"grenudi/ideal-agent","says":"feat: instructions name intents; retired routes as data and route-check (plugin 0.3.34) (#72)"}
 {"at":"2026-12-03T00:45:35Z","by":"grenudi","id":"2c8a55a","project":"grenudi/ideal-agent","says":"chore: release 0.3.86 - the ways from one-research (#161)"}
@@ -762,6 +764,7 @@
 {"at":"2026-12-08T00:05:27Z","by":"grenudi","id":"491deec","project":"grenudi/ideal-agent","says":"build: ideal-knowledge-base 0.34.1 (#183)"}
 {"at":"2026-12-09T02:57:47Z","by":"builder--ideal-agent--data-schema-check.9f3235","id":"49f6f1b","project":"grenudi/ideal-agent","says":"docs(producers): the rhizoid rows name their item, graph-and-lists-name-their-schema (#212)"}
 {"at":"2026-11-18T22:34:58Z","by":"grenudi","id":"4d967bd","project":"grenudi/ideal-agent","says":"docs: a witnessed go points at ikb backlog-go, not a note line (plugin 0.3.52) (#97)"}
+{"at":"2026-12-10T18:25:29Z","by":"agent.d2219f","id":"4e793c3","project":"grenudi/ideal-agent","says":"feat(stop): a session watches the work it started by one background sleep (#228)"}
 {"at":"2026-11-18T13:00:53Z","by":"grenudi","id":"4f3bf96","project":"grenudi/ideal-agent","says":"fix: route-check counts a plain no or not as forbidding (plugin 0.3.35) (#73)"}
 {"at":"2026-12-02T13:43:52Z","by":"grenudi","id":"52010a6","project":"grenudi/ideal-agent","says":"chore(licences): follow idealkb 0.29.1; licence texts no longer named in REUSE.toml (#152)"}
 {"at":"2026-11-17T15:27:24Z","by":"grenudi","id":"530d58d","project":"grenudi/ideal-agent","says":"feat: roles - a card per role, and a session reads only its role's (plugin 0.3.0) (#27)"}
@@ -803,6 +806,7 @@
 {"at":"2026-11-18T13:08:59Z","by":"grenudi","id":"7371ee6","project":"grenudi/ideal-agent","says":"docs: lab-agent parts 2 and 3 progress; the five words closed (#75)"}
 {"at":"2026-11-18T14:16:47Z","by":"grenudi","id":"73f7170","project":"grenudi/ideal-agent","says":"docs: the rule of silence as a source, by https (#85)"}
 {"at":"2026-12-09T12:11:59Z","by":"grenudi","id":"745d274","project":"grenudi/ideal-agent","says":"build: ideal-knowledge-base 0.36.2 (#216)"}
+{"at":"2026-12-10T16:04:05Z","by":"grenudi","id":"74fa1f5","project":"grenudi/ideal-agent","says":"build: ideal-knowledge-base 0.37.0 (#227)"}
 {"at":"2026-11-17T23:23:24Z","by":"grenudi","id":"76807bd","project":"grenudi/ideal-agent","says":"fix: a brief is read from its repository's main, not a drifted clone (plugin 0.3.28) (#63)"}
 {"at":"2026-12-03T00:44:23Z","by":"grenudi","id":"775d1d7","project":"grenudi/ideal-agent","says":"feat: six findings of one-research in practices, skills and the builder card (#160)"}
 {"at":"2026-11-30T00:17:52Z","by":"grenudi","id":"77d237b","project":"grenudi/ideal-agent","says":"feat(practices): practice 21 takes Python tools to the author; guard installs only approved (0.3.73) (#134)"}
@@ -1121,6 +1125,7 @@
 {"at":"2026-12-07T06:27:20Z","by":"grenudi","id":"b49c3de","project":"linux-package-distribution-oco/conveyor","record":"g-20261207-062502","says":"docs: [grenudi] serves osctrl: arch-repository made, first run and proof pass (#37)"}
 {"at":"2026-12-07T13:26:11Z","by":"grenudi","id":"b6b9a7d","project":"linux-package-distribution-oco/conveyor","record":"g-20261207-132314","says":"feat: arch-release's logic in the conveyor command, built at its own commit (v1.9.0) (#40)"}
 {"at":"2026-12-03T16:51:38Z","by":"grenudi","id":"b8eee38","project":"linux-package-distribution-oco/conveyor","says":"conveyor builder/keep released versions (#26)"}
+{"at":"2026-12-10T19:26:48Z","by":"grenudi","id":"b960c06","project":"linux-package-distribution-oco/conveyor","record":"g-20261210-192305","says":"docs: Lem served from [grenudi]: grenudi/lem-arch made, taken, read back (#45)"}
 {"at":"2026-11-17T04:11:58Z","by":"grenudi","id":"c10ad0c","project":"linux-package-distribution-oco/conveyor","record":"g-20261117-041141","says":"fix: Alpine path: packaging gets abuild's whole toolset, and a step that fails stops the job (#15)"}
 {"at":"2026-11-19T05:24:47Z","by":"grenudi","id":"d1e69b6","project":"linux-package-distribution-oco/conveyor","says":"feat: alpine.yml: a declared retirement, [alpine] retire, drops a package from the pages (#23)"}
 {"at":"2026-12-03T23:18:24Z","by":"grenudi","id":"d66ed57","project":"linux-package-distribution-oco/conveyor","record":"g-20261203-231712","says":"docs: cv-artifact-per-call done: three packages in one lab-tools run, all in the apk index (#29)"}
@@ -1190,6 +1195,7 @@
 {"at":"2026-12-01T21:04:38Z","by":"grenudi","id":"d9b76ea","project":"linux-phone-oco/device-template","says":"build: docs 0.21.0 (#45)"}
 {"at":"2026-11-18T08:49:38Z","by":"grenudi","id":"da2b3b2","project":"linux-phone-oco/device-template","says":"fix: device base: re-ranking keeps what an item needs; no-op updates are refused (#13)"}
 {"at":"2026-11-19T20:13:16Z","by":"grenudi","id":"e0a33eb","project":"linux-phone-oco/device-template","says":"build: ideal-knowledge-base 0.24.0 (#37)"}
+{"at":"2026-12-10T16:04:49Z","by":"grenudi","id":"e2ad979","project":"linux-phone-oco/device-template","says":"build: ideal-knowledge-base 0.37.0 (#63)"}
 {"at":"2026-11-17T03:43:18Z","by":"grenudi","id":"e3dc336","project":"linux-phone-oco/device-template","says":"chore: the records are kept in docs; the mark points there (#2)"}
 {"at":"2026-12-03T01:04:39Z","by":"grenudi","id":"e4688f8","project":"linux-phone-oco/device-template","says":"build: ideal-knowledge-base 0.32.0 (#50)"}
 {"at":"2026-11-18T15:17:58Z","by":"grenudi","id":"e773574","project":"linux-phone-oco/device-template","says":"feat: the template follows docs' device layer and names what it makes once (#26)"}
@@ -1269,6 +1275,7 @@
 {"at":"2026-11-28T07:25:53Z","by":"grenudi","id":"104c0cc","project":"linux-phone-oco/docs","says":"docs(lab-tools): osfact-enter-observable done, decision and session log (#995)"}
 {"at":"2026-11-30T19:56:10Z","by":"grenudi","id":"11025f9","project":"linux-phone-oco/docs","says":"docs: osfact-ramdisk-from-parts waits only on walleye's adoption (#1097)"}
 {"at":"2026-12-01T08:23:23Z","by":"grenudi","id":"117d3bd","project":"linux-phone-oco/docs","says":"docs(lab-tools): osfact-layer-packing-seam file_name slice landed (#647) (#1124)"}
+{"at":"2026-12-10T16:03:35Z","by":"grenudi","id":"118a91b","project":"linux-phone-oco/docs","says":"build: ideal-knowledge-base 0.37.0 (#1322)"}
 {"at":"2026-12-02T13:29:37Z","by":"grenudi","id":"118fbab","project":"linux-phone-oco/docs","says":"docs(backlog): osfact-device-proven-composition (10) - a device names its parts' proving runs (#1212)"}
 {"at":"2026-11-17T18:01:31Z","by":"grenudi","id":"11a9b64","project":"linux-phone-oco/docs","says":"docs: walleye control boot.img refused on slot a too, slot state not the cause (#290)"}
 {"at":"2026-11-30T04:31:07Z","by":"grenudi","id":"11df60f","project":"linux-phone-oco/docs","says":"docs: osfact-pack-declares-after done, session log (#1070)"}
@@ -2378,6 +2385,7 @@
 {"at":"2026-11-28T09:28:00Z","by":"grenudi","id":"e38fe15","project":"linux-phone-oco/docs","says":"docs(decision): osfact's tables have one reader, osfact; no release chain per new key (#1000)"}
 {"at":"2026-11-18T15:19:22Z","by":"grenudi","id":"e399e72","project":"linux-phone-oco/docs","says":"docs(device-layer): the template follows docs; its drift check reads both sources, the records (#515)"}
 {"at":"2026-11-17T19:08:46Z","by":"grenudi","id":"e3f64a7","project":"linux-phone-oco/docs","says":"docs: 21 runs of xiaomi-surya filed by devlab, from the phone's own reports (#333)"}
+{"at":"2026-12-10T19:37:24Z","by":"feeds","id":"e424c1e","project":"linux-phone-oco/docs","says":"chore(feed): data from the scheduled feeds"}
 {"at":"2026-11-23T04:31:10Z","by":"grenudi","id":"e46c1c8","project":"linux-phone-oco/docs","says":"docs: upstream-item rows for six walleye series and three surya commits (#758)"}
 {"at":"2026-11-11T00:15:22Z","by":"grenudi","id":"e4aedd8","project":"linux-phone-oco/docs","says":"feat(data): the idea of Linux Phones in Russian (#50)"}
 {"at":"2026-11-17T17:36:55Z","by":"grenudi","id":"e4ceeeb","project":"linux-phone-oco/docs","says":"docs: floor-aoss-knobs - the channel opens, the sends are not acked (keeper-9) (#276)"}
@@ -4170,6 +4178,7 @@
 {"at":"2026-11-24T13:39:50Z","by":"grenudi","id":"e4d30a4","project":"linux-phone-oco/google-walleye-lab","says":"walleye: the rw write reads the previous boot's console on a stop and names what the init got to (#1017)"}
 {"at":"2026-11-25T19:51:22Z","by":"grenudi","id":"e51b5df","project":"linux-phone-oco/google-walleye-lab","says":"docs: the wdt1 pair is at its declared path (walleye-image-recipes-other-images) (#1132)"}
 {"at":"2026-12-01T06:41:56Z","by":"grenudi","id":"e523804","project":"linux-phone-oco/google-walleye-lab","says":"walleye: keeper rows with no prepared procedure wait for one (#1663)"}
+{"at":"2026-12-10T16:13:19Z","by":"grenudi","id":"e52761d","project":"linux-phone-oco/google-walleye-lab","says":"build: ideal-knowledge-base 0.37.0 (#1914)"}
 {"at":"2026-11-23T11:58:21Z","by":"grenudi","id":"e528496","project":"linux-phone-oco/google-walleye-lab","says":"walleye: stage 2 check 16 passes a flash of the image boot_a holds; 29 steps audited for a repeat (#847)"}
 {"at":"2026-11-28T22:21:00Z","by":"grenudi","id":"e5dc42e","project":"linux-phone-oco/google-walleye-lab","says":"walleye: the wider read of check 13's shell death before the cut run (#1461)"}
 {"at":"2026-12-01T00:37:00Z","by":"grenudi","id":"e68d380","project":"linux-phone-oco/google-walleye-lab","says":"feat(walleye): NFC boot takes WALLEYE_BOOT_IMAGE; recipe images use device.toml's sha256 (#1644)"}
@@ -5416,6 +5425,7 @@
 {"at":"2026-11-18T20:38:01Z","by":"grenudi","id":"812a3e6","project":"linux-phone-oco/surya-lab","says":"surya: wake lock from lpoco-awake package; retire autosleep-off check (#296)"}
 {"at":"2026-11-09T14:15:46Z","by":"grenudi","id":"81a566b","project":"linux-phone-oco/surya-lab","says":"feat: dt/irq-audit.py"}
 {"at":"2026-11-17T02:00:15Z","by":"grenudi","id":"81f246f","project":"linux-phone-oco/surya-lab","says":"docs: xiaomi-surya's own health reports, gathered (#85)"}
+{"at":"2026-12-10T16:05:29Z","by":"grenudi","id":"81f7b87","project":"linux-phone-oco/surya-lab","says":"build: ideal-knowledge-base 0.37.0 (#493)"}
 {"at":"2026-11-17T22:54:47Z","by":"grenudi","id":"8380c54","project":"linux-phone-oco/surya-lab","says":"feat: device base: hardware (claimed or confirmed) and items that await it (#155)"}
 {"at":"2026-11-17T14:00:58Z","by":"grenudi","id":"83b5040","project":"linux-phone-oco/surya-lab","says":"feat(sleep): way-back.sh cycle bt-on: Bluetooth up, the serial's wakeup off, counters printed (#125)"}
 {"at":"2026-12-03T14:32:10Z","by":"grenudi","id":"844e6e7","project":"linux-phone-oco/surya-lab","says":"feat: the tables for things and their answers, as idealkb's next release lays them (#483)"}
@@ -6236,6 +6246,7 @@
 {"at":"2026-11-17T02:30:30Z","by":"oco observe","id":"d072a98","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
 {"at":"2026-11-16T15:21:38Z","by":"oco observe","id":"d0cf0c2","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
 {"at":"2026-11-16T03:33:24Z","by":"oco observe","id":"d111d7a","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
+{"at":"2026-12-10T03:24:20Z","by":"oco observe","id":"d1cd34b","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
 {"at":"2026-11-14T08:42:04Z","by":"grenudi","id":"d1e3b71","project":"marshall-oco/marshall-oco.github.io","record":"g-20261114-084148","says":"docs: the sheet says what each sign waits on (#5)"}
 {"at":"2026-11-15T03:33:20Z","by":"oco observe","id":"d1f3d57","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
 {"at":"2026-12-08T02:22:39Z","by":"oco observe","id":"d281a7b","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
@@ -7281,6 +7292,7 @@
 {"at":"2026-11-17T22:52:02Z","by":"oco harvest","id":"35187ec","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
 {"at":"2026-11-12T08:16:11Z","by":"oco harvest","id":"359b668","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
 {"at":"2026-11-14T08:20:47Z","by":"oco harvest","id":"35c0451","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
+{"at":"2026-12-10T03:04:03Z","by":"oco harvest","id":"3606af1","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
 {"at":"2026-11-15T13:19:08Z","by":"grenudi","id":"3682cf2","project":"open-commons-observatory/open-commons-observatory.github.io","record":"g-20261115-131853","says":"docs: look at it: a terminal too, with termshot (#89)"}
 {"at":"2026-11-12T18:22:30Z","by":"oco harvest","id":"369c55b","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
 {"at":"2026-11-11T14:53:03Z","by":"oco harvest","id":"36a3296","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
