@@ -3,12 +3,18 @@
 {"id":"argenv-resolve-v0.3.1","link":"https://github.com/argenv-opencommons/argenv/releases/tag/argenv-resolve-v0.3.1","name":"argenv-resolve-v0.3.1","project":"argenv-opencommons/argenv","published":"2026-10-23"}
 {"id":"argenv-resolve-v0.3.2","link":"https://github.com/argenv-opencommons/argenv/releases/tag/argenv-resolve-v0.3.2","name":"argenv-resolve-v0.3.2","project":"argenv-opencommons/argenv","published":"2026-10-24"}
 {"id":"argenv-resolve-v0.4.0","link":"https://github.com/argenv-opencommons/argenv/releases/tag/argenv-resolve-v0.4.0","name":"argenv-resolve-v0.4.0","project":"argenv-opencommons/argenv","published":"2026-11-17"}
+{"id":"argenv-resolve-v0.5.0","link":"https://github.com/argenv-opencommons/argenv/releases/tag/argenv-resolve-v0.5.0","name":"argenv-resolve-v0.5.0","project":"argenv-opencommons/argenv","published":"2026-12-08"}
+{"id":"argenv-resolve-v0.6.0","link":"https://github.com/argenv-opencommons/argenv/releases/tag/argenv-resolve-v0.6.0","name":"argenv-resolve-v0.6.0","project":"argenv-opencommons/argenv","published":"2026-12-08"}
+{"id":"argenv-resolve-v0.6.1","link":"https://github.com/argenv-opencommons/argenv/releases/tag/argenv-resolve-v0.6.1","name":"argenv-resolve-v0.6.1","project":"argenv-opencommons/argenv","published":"2026-12-09"}
 {"id":"argenv-v0.1.0","link":"https://github.com/argenv-opencommons/argenv/releases/tag/argenv-v0.1.0","name":"argenv-v0.1.0","project":"argenv-opencommons/argenv","published":"2026-09-18"}
 {"id":"argenv-v0.2.0","link":"https://github.com/argenv-opencommons/argenv/releases/tag/argenv-v0.2.0","name":"argenv-v0.2.0","project":"argenv-opencommons/argenv","published":"2026-09-25"}
 {"id":"argenv-v0.3.0","link":"https://github.com/argenv-opencommons/argenv/releases/tag/argenv-v0.3.0","name":"argenv-v0.3.0","project":"argenv-opencommons/argenv","published":"2026-10-23"}
 {"id":"argenv-v0.3.1","link":"https://github.com/argenv-opencommons/argenv/releases/tag/argenv-v0.3.1","name":"argenv-v0.3.1","project":"argenv-opencommons/argenv","published":"2026-10-23"}
 {"id":"argenv-v0.3.2","link":"https://github.com/argenv-opencommons/argenv/releases/tag/argenv-v0.3.2","name":"argenv-v0.3.2","project":"argenv-opencommons/argenv","published":"2026-10-24"}
 {"id":"argenv-v0.4.0","link":"https://github.com/argenv-opencommons/argenv/releases/tag/argenv-v0.4.0","name":"argenv-v0.4.0","project":"argenv-opencommons/argenv","published":"2026-11-17"}
+{"id":"argenv-v0.5.0","link":"https://github.com/argenv-opencommons/argenv/releases/tag/argenv-v0.5.0","name":"argenv-v0.5.0","project":"argenv-opencommons/argenv","published":"2026-12-08"}
+{"id":"argenv-v0.6.0","link":"https://github.com/argenv-opencommons/argenv/releases/tag/argenv-v0.6.0","name":"argenv-v0.6.0","project":"argenv-opencommons/argenv","published":"2026-12-08"}
+{"id":"argenv-v0.6.1","link":"https://github.com/argenv-opencommons/argenv/releases/tag/argenv-v0.6.1","name":"argenv-v0.6.1","project":"argenv-opencommons/argenv","published":"2026-12-09"}
 {"id":"v0.1.25","link":"https://github.com/creation-guidelines/lab-agent/releases/tag/v0.1.25","name":"v0.1.25","project":"creation-guidelines/lab-agent","published":"2026-11-10"}
 {"id":"v0.1.26","link":"https://github.com/creation-guidelines/lab-agent/releases/tag/v0.1.26","name":"v0.1.26","project":"creation-guidelines/lab-agent","published":"2026-11-10"}
 {"id":"v0.1.27","link":"https://github.com/creation-guidelines/lab-agent/releases/tag/v0.1.27","name":"v0.1.27","project":"creation-guidelines/lab-agent","published":"2026-11-10"}
@@ -45,6 +51,12 @@
 {"id":"v1.2.1","link":"https://github.com/creation-guidelines/software-engineering-canon/releases/tag/v1.2.1","name":"v1.2.1","project":"creation-guidelines/software-engineering-canon","published":"2026-10-27"}
 {"id":"v1.3.0","link":"https://github.com/creation-guidelines/software-engineering-canon/releases/tag/v1.3.0","name":"v1.3.0","project":"creation-guidelines/software-engineering-canon","published":"2026-10-28"}
 {"id":"tad-v0.1.0","link":"https://github.com/creation-guidelines/tad-engine/releases/tag/tad-v0.1.0","name":"tad-v0.1.0","project":"creation-guidelines/tad-engine","published":"2026-11-11"}
+{"id":"tad-v0.10.0","link":"https://github.com/creation-guidelines/tad-engine/releases/tag/tad-v0.10.0","name":"tad: v0.10.0","project":"creation-guidelines/tad-engine","published":"2026-12-08"}
+{"id":"tad-v0.10.1","link":"https://github.com/creation-guidelines/tad-engine/releases/tag/tad-v0.10.1","name":"tad: v0.10.1","project":"creation-guidelines/tad-engine","published":"2026-12-09"}
+{"id":"tad-v0.11.0","link":"https://github.com/creation-guidelines/tad-engine/releases/tag/tad-v0.11.0","name":"tad: v0.11.0","project":"creation-guidelines/tad-engine","published":"2026-12-09"}
+{"id":"tad-v0.12.0","link":"https://github.com/creation-guidelines/tad-engine/releases/tag/tad-v0.12.0","name":"tad: v0.12.0","project":"creation-guidelines/tad-engine","published":"2026-12-09"}
+{"id":"tad-v0.13.0","link":"https://github.com/creation-guidelines/tad-engine/releases/tag/tad-v0.13.0","name":"tad: v0.13.0","project":"creation-guidelines/tad-engine","published":"2026-12-09"}
+{"id":"tad-v0.14.0","link":"https://github.com/creation-guidelines/tad-engine/releases/tag/tad-v0.14.0","name":"tad: v0.14.0","project":"creation-guidelines/tad-engine","published":"2026-12-09"}
 {"id":"tad-v0.2.0","link":"https://github.com/creation-guidelines/tad-engine/releases/tag/tad-v0.2.0","name":"tad: v0.2.0","project":"creation-guidelines/tad-engine","published":"2026-11-11"}
 {"id":"tad-v0.3.0","link":"https://github.com/creation-guidelines/tad-engine/releases/tag/tad-v0.3.0","name":"tad: v0.3.0","project":"creation-guidelines/tad-engine","published":"2026-11-11"}
 {"id":"tad-v0.4.0","link":"https://github.com/creation-guidelines/tad-engine/releases/tag/tad-v0.4.0","name":"tad: v0.4.0","project":"creation-guidelines/tad-engine","published":"2026-11-11"}
@@ -58,22 +70,14 @@
 {"id":"v1.0.1","link":"https://github.com/creation-guidelines/tad-engine/releases/tag/v1.0.1","name":"v1.0.1","project":"creation-guidelines/tad-engine","published":"2026-09-22"}
 {"id":"v1.1.0","link":"https://github.com/creation-guidelines/tad-engine/releases/tag/v1.1.0","name":"v1.1.0","project":"creation-guidelines/tad-engine","published":"2026-09-22"}
 {"id":"v1.0.0","link":"https://github.com/git-rhizoid/git-rhizoid.github.io/releases/tag/v1.0.0","name":"v1.0.0","project":"git-rhizoid/git-rhizoid.github.io","published":"2026-09-22"}
+{"id":"ikb-v0.10.0","link":"https://github.com/grenudi/ideal-knowledge-base/releases/tag/ikb-v0.10.0","name":"ikb: v0.10.0","project":"grenudi/ideal-knowledge-base","published":"2026-12-08"}
+{"id":"ikb-v0.11.0","link":"https://github.com/grenudi/ideal-knowledge-base/releases/tag/ikb-v0.11.0","name":"ikb: v0.11.0","project":"grenudi/ideal-knowledge-base","published":"2026-12-08"}
+{"id":"ikb-v0.11.1","link":"https://github.com/grenudi/ideal-knowledge-base/releases/tag/ikb-v0.11.1","name":"ikb: v0.11.1","project":"grenudi/ideal-knowledge-base","published":"2026-12-09"}
+{"id":"ikb-v0.12.0","link":"https://github.com/grenudi/ideal-knowledge-base/releases/tag/ikb-v0.12.0","name":"ikb: v0.12.0","project":"grenudi/ideal-knowledge-base","published":"2026-12-09"}
 {"id":"ikb-v0.7.0","link":"https://github.com/grenudi/ideal-knowledge-base/releases/tag/ikb-v0.7.0","name":"ikb: v0.7.0","project":"grenudi/ideal-knowledge-base","published":"2026-12-02"}
 {"id":"ikb-v0.8.0","link":"https://github.com/grenudi/ideal-knowledge-base/releases/tag/ikb-v0.8.0","name":"ikb: v0.8.0","project":"grenudi/ideal-knowledge-base","published":"2026-12-02"}
 {"id":"ikb-v0.9.0","link":"https://github.com/grenudi/ideal-knowledge-base/releases/tag/ikb-v0.9.0","name":"ikb: v0.9.0","project":"grenudi/ideal-knowledge-base","published":"2026-12-07"}
 {"id":"ikb-v0.9.1","link":"https://github.com/grenudi/ideal-knowledge-base/releases/tag/ikb-v0.9.1","name":"ikb: v0.9.1","project":"grenudi/ideal-knowledge-base","published":"2026-12-07"}
-{"id":"v0.12.2","link":"https://github.com/grenudi/ideal-knowledge-base/releases/tag/v0.12.2","name":"v0.12.2","project":"grenudi/ideal-knowledge-base","published":"2026-11-18"}
-{"id":"v0.13.0","link":"https://github.com/grenudi/ideal-knowledge-base/releases/tag/v0.13.0","name":"v0.13.0","project":"grenudi/ideal-knowledge-base","published":"2026-11-18"}
-{"id":"v0.14.0","link":"https://github.com/grenudi/ideal-knowledge-base/releases/tag/v0.14.0","name":"v0.14.0","project":"grenudi/ideal-knowledge-base","published":"2026-11-18"}
-{"id":"v0.15.0","link":"https://github.com/grenudi/ideal-knowledge-base/releases/tag/v0.15.0","name":"v0.15.0","project":"grenudi/ideal-knowledge-base","published":"2026-11-18"}
-{"id":"v0.16.0","link":"https://github.com/grenudi/ideal-knowledge-base/releases/tag/v0.16.0","name":"v0.16.0","project":"grenudi/ideal-knowledge-base","published":"2026-11-18"}
-{"id":"v0.17.0","link":"https://github.com/grenudi/ideal-knowledge-base/releases/tag/v0.17.0","name":"v0.17.0","project":"grenudi/ideal-knowledge-base","published":"2026-11-18"}
-{"id":"v0.18.0","link":"https://github.com/grenudi/ideal-knowledge-base/releases/tag/v0.18.0","name":"v0.18.0","project":"grenudi/ideal-knowledge-base","published":"2026-11-18"}
-{"id":"v0.19.0","link":"https://github.com/grenudi/ideal-knowledge-base/releases/tag/v0.19.0","name":"v0.19.0","project":"grenudi/ideal-knowledge-base","published":"2026-11-18"}
-{"id":"v0.20.0","link":"https://github.com/grenudi/ideal-knowledge-base/releases/tag/v0.20.0","name":"v0.20.0","project":"grenudi/ideal-knowledge-base","published":"2026-11-18"}
-{"id":"v0.21.0","link":"https://github.com/grenudi/ideal-knowledge-base/releases/tag/v0.21.0","name":"v0.21.0","project":"grenudi/ideal-knowledge-base","published":"2026-11-18"}
-{"id":"v0.22.0","link":"https://github.com/grenudi/ideal-knowledge-base/releases/tag/v0.22.0","name":"v0.22.0","project":"grenudi/ideal-knowledge-base","published":"2026-11-19"}
-{"id":"v0.23.0","link":"https://github.com/grenudi/ideal-knowledge-base/releases/tag/v0.23.0","name":"v0.23.0","project":"grenudi/ideal-knowledge-base","published":"2026-11-19"}
 {"id":"v0.24.0","link":"https://github.com/grenudi/ideal-knowledge-base/releases/tag/v0.24.0","name":"v0.24.0","project":"grenudi/ideal-knowledge-base","published":"2026-11-19"}
 {"id":"v0.25.0","link":"https://github.com/grenudi/ideal-knowledge-base/releases/tag/v0.25.0","name":"v0.25.0","project":"grenudi/ideal-knowledge-base","published":"2026-11-20"}
 {"id":"v0.26.0","link":"https://github.com/grenudi/ideal-knowledge-base/releases/tag/v0.26.0","name":"v0.26.0","project":"grenudi/ideal-knowledge-base","published":"2026-11-23"}
@@ -88,6 +92,14 @@
 {"id":"v0.33.0","link":"https://github.com/grenudi/ideal-knowledge-base/releases/tag/v0.33.0","name":"v0.33.0","project":"grenudi/ideal-knowledge-base","published":"2026-12-03"}
 {"id":"v0.34.0","link":"https://github.com/grenudi/ideal-knowledge-base/releases/tag/v0.34.0","name":"v0.34.0","project":"grenudi/ideal-knowledge-base","published":"2026-12-07"}
 {"id":"v0.34.1","link":"https://github.com/grenudi/ideal-knowledge-base/releases/tag/v0.34.1","name":"v0.34.1","project":"grenudi/ideal-knowledge-base","published":"2026-12-07"}
+{"id":"v0.35.0","link":"https://github.com/grenudi/ideal-knowledge-base/releases/tag/v0.35.0","name":"v0.35.0","project":"grenudi/ideal-knowledge-base","published":"2026-12-08"}
+{"id":"v0.36.0","link":"https://github.com/grenudi/ideal-knowledge-base/releases/tag/v0.36.0","name":"v0.36.0","project":"grenudi/ideal-knowledge-base","published":"2026-12-08"}
+{"id":"v0.36.1","link":"https://github.com/grenudi/ideal-knowledge-base/releases/tag/v0.36.1","name":"v0.36.1","project":"grenudi/ideal-knowledge-base","published":"2026-12-08"}
+{"id":"v0.36.2","link":"https://github.com/grenudi/ideal-knowledge-base/releases/tag/v0.36.2","name":"v0.36.2","project":"grenudi/ideal-knowledge-base","published":"2026-12-09"}
+{"id":"v0.36.3","link":"https://github.com/grenudi/ideal-knowledge-base/releases/tag/v0.36.3","name":"v0.36.3","project":"grenudi/ideal-knowledge-base","published":"2026-12-09"}
+{"id":"v0.36.4","link":"https://github.com/grenudi/ideal-knowledge-base/releases/tag/v0.36.4","name":"v0.36.4","project":"grenudi/ideal-knowledge-base","published":"2026-12-09"}
+{"id":"v0.36.5","link":"https://github.com/grenudi/ideal-knowledge-base/releases/tag/v0.36.5","name":"v0.36.5","project":"grenudi/ideal-knowledge-base","published":"2026-12-09"}
+{"id":"v0.37.0","link":"https://github.com/grenudi/ideal-knowledge-base/releases/tag/v0.37.0","name":"v0.37.0","project":"grenudi/ideal-knowledge-base","published":"2026-12-09"}
 {"id":"v0.1.0","link":"https://github.com/linux-phone-oco/docs/releases/tag/v0.1.0","name":"v0.1.0","project":"linux-phone-oco/docs","published":"2026-11-16"}
 {"id":"v0.10.0","link":"https://github.com/linux-phone-oco/docs/releases/tag/v0.10.0","name":"v0.10.0","project":"linux-phone-oco/docs","published":"2026-11-17"}
 {"id":"v0.11.0","link":"https://github.com/linux-phone-oco/docs/releases/tag/v0.11.0","name":"v0.11.0","project":"linux-phone-oco/docs","published":"2026-11-17"}
@@ -102,6 +114,7 @@
 {"id":"v0.2.0","link":"https://github.com/linux-phone-oco/docs/releases/tag/v0.2.0","name":"v0.2.0","project":"linux-phone-oco/docs","published":"2026-11-17"}
 {"id":"v0.20.0","link":"https://github.com/linux-phone-oco/docs/releases/tag/v0.20.0","name":"v0.20.0","project":"linux-phone-oco/docs","published":"2026-11-22"}
 {"id":"v0.21.0","link":"https://github.com/linux-phone-oco/docs/releases/tag/v0.21.0","name":"v0.21.0","project":"linux-phone-oco/docs","published":"2026-12-01"}
+{"id":"v0.22.0","link":"https://github.com/linux-phone-oco/docs/releases/tag/v0.22.0","name":"v0.22.0","project":"linux-phone-oco/docs","published":"2026-12-09"}
 {"id":"v0.3.0","link":"https://github.com/linux-phone-oco/docs/releases/tag/v0.3.0","name":"v0.3.0","project":"linux-phone-oco/docs","published":"2026-11-17"}
 {"id":"v0.4.0","link":"https://github.com/linux-phone-oco/docs/releases/tag/v0.4.0","name":"v0.4.0","project":"linux-phone-oco/docs","published":"2026-11-17"}
 {"id":"v0.5.0","link":"https://github.com/linux-phone-oco/docs/releases/tag/v0.5.0","name":"v0.5.0","project":"linux-phone-oco/docs","published":"2026-11-17"}
@@ -109,36 +122,36 @@
 {"id":"v0.7.0","link":"https://github.com/linux-phone-oco/docs/releases/tag/v0.7.0","name":"v0.7.0","project":"linux-phone-oco/docs","published":"2026-11-17"}
 {"id":"v0.8.0","link":"https://github.com/linux-phone-oco/docs/releases/tag/v0.8.0","name":"v0.8.0","project":"linux-phone-oco/docs","published":"2026-11-17"}
 {"id":"v0.9.0","link":"https://github.com/linux-phone-oco/docs/releases/tag/v0.9.0","name":"v0.9.0","project":"linux-phone-oco/docs","published":"2026-11-17"}
-{"id":"lpoco-health-v0.60.0","link":"https://github.com/linux-phone-oco/lab-tools/releases/tag/lpoco-health-v0.60.0","name":"lpoco-health-v0.60.0","project":"linux-phone-oco/lab-tools","published":"2026-12-04"}
-{"id":"lpoco-health-v0.60.1","link":"https://github.com/linux-phone-oco/lab-tools/releases/tag/lpoco-health-v0.60.1","name":"lpoco-health-v0.60.1","project":"linux-phone-oco/lab-tools","published":"2026-12-04"}
-{"id":"lpoco-host-v0.59.42","link":"https://github.com/linux-phone-oco/lab-tools/releases/tag/lpoco-host-v0.59.42","name":"lpoco-host-v0.59.42","project":"linux-phone-oco/lab-tools","published":"2026-12-04"}
-{"id":"lpoco-host-v0.59.43","link":"https://github.com/linux-phone-oco/lab-tools/releases/tag/lpoco-host-v0.59.43","name":"lpoco-host-v0.59.43","project":"linux-phone-oco/lab-tools","published":"2026-12-04"}
-{"id":"lpoco-host-v0.60.0","link":"https://github.com/linux-phone-oco/lab-tools/releases/tag/lpoco-host-v0.60.0","name":"lpoco-host-v0.60.0","project":"linux-phone-oco/lab-tools","published":"2026-12-04"}
-{"id":"lpoco-host-v0.60.1","link":"https://github.com/linux-phone-oco/lab-tools/releases/tag/lpoco-host-v0.60.1","name":"lpoco-host-v0.60.1","project":"linux-phone-oco/lab-tools","published":"2026-12-04"}
-{"id":"lpoco-lab-v0.59.42","link":"https://github.com/linux-phone-oco/lab-tools/releases/tag/lpoco-lab-v0.59.42","name":"lpoco-lab-v0.59.42","project":"linux-phone-oco/lab-tools","published":"2026-12-04"}
-{"id":"lpoco-lab-v0.59.43","link":"https://github.com/linux-phone-oco/lab-tools/releases/tag/lpoco-lab-v0.59.43","name":"lpoco-lab-v0.59.43","project":"linux-phone-oco/lab-tools","published":"2026-12-04"}
-{"id":"lpoco-lab-v0.60.0","link":"https://github.com/linux-phone-oco/lab-tools/releases/tag/lpoco-lab-v0.60.0","name":"lpoco-lab-v0.60.0","project":"linux-phone-oco/lab-tools","published":"2026-12-04"}
-{"id":"lpoco-lab-v0.60.1","link":"https://github.com/linux-phone-oco/lab-tools/releases/tag/lpoco-lab-v0.60.1","name":"lpoco-lab-v0.60.1","project":"linux-phone-oco/lab-tools","published":"2026-12-04"}
-{"id":"lpoco-layer-v0.59.42","link":"https://github.com/linux-phone-oco/lab-tools/releases/tag/lpoco-layer-v0.59.42","name":"lpoco-layer-v0.59.42","project":"linux-phone-oco/lab-tools","published":"2026-12-04"}
-{"id":"lpoco-layer-v0.59.43","link":"https://github.com/linux-phone-oco/lab-tools/releases/tag/lpoco-layer-v0.59.43","name":"lpoco-layer-v0.59.43","project":"linux-phone-oco/lab-tools","published":"2026-12-04"}
-{"id":"lpoco-layer-v0.60.0","link":"https://github.com/linux-phone-oco/lab-tools/releases/tag/lpoco-layer-v0.60.0","name":"lpoco-layer-v0.60.0","project":"linux-phone-oco/lab-tools","published":"2026-12-04"}
-{"id":"lpoco-layer-v0.60.1","link":"https://github.com/linux-phone-oco/lab-tools/releases/tag/lpoco-layer-v0.60.1","name":"lpoco-layer-v0.60.1","project":"linux-phone-oco/lab-tools","published":"2026-12-04"}
-{"id":"lpoco-manifest-v0.64.1","link":"https://github.com/linux-phone-oco/lab-tools/releases/tag/lpoco-manifest-v0.64.1","name":"lpoco-manifest-v0.64.1","project":"linux-phone-oco/lab-tools","published":"2026-12-04"}
-{"id":"lpoco-manifest-v0.64.2","link":"https://github.com/linux-phone-oco/lab-tools/releases/tag/lpoco-manifest-v0.64.2","name":"lpoco-manifest-v0.64.2","project":"linux-phone-oco/lab-tools","published":"2026-12-04"}
-{"id":"lpoco-manifest-v0.65.0","link":"https://github.com/linux-phone-oco/lab-tools/releases/tag/lpoco-manifest-v0.65.0","name":"lpoco-manifest-v0.65.0","project":"linux-phone-oco/lab-tools","published":"2026-12-04"}
-{"id":"lpoco-manifest-v0.65.1","link":"https://github.com/linux-phone-oco/lab-tools/releases/tag/lpoco-manifest-v0.65.1","name":"lpoco-manifest-v0.65.1","project":"linux-phone-oco/lab-tools","published":"2026-12-04"}
+{"id":"kept-apk-tools-static-3.0.9-r0","link":"https://github.com/linux-phone-oco/lab-tools/releases/tag/kept-apk-tools-static-3.0.9-r0","name":"apk-tools-static 3.0.9-r0 (kept copy)","project":"linux-phone-oco/lab-tools","published":"2026-12-09"}
+{"id":"lpoco-attended-v0.47.34","link":"https://github.com/linux-phone-oco/lab-tools/releases/tag/lpoco-attended-v0.47.34","name":"lpoco-attended-v0.47.34","project":"linux-phone-oco/lab-tools","published":"2026-12-09"}
+{"id":"lpoco-bringup-v0.60.2","link":"https://github.com/linux-phone-oco/lab-tools/releases/tag/lpoco-bringup-v0.60.2","name":"lpoco-bringup-v0.60.2","project":"linux-phone-oco/lab-tools","published":"2026-12-09"}
+{"id":"lpoco-bringup-v0.60.3","link":"https://github.com/linux-phone-oco/lab-tools/releases/tag/lpoco-bringup-v0.60.3","name":"lpoco-bringup-v0.60.3","project":"linux-phone-oco/lab-tools","published":"2026-12-09"}
+{"id":"lpoco-health-v0.60.2","link":"https://github.com/linux-phone-oco/lab-tools/releases/tag/lpoco-health-v0.60.2","name":"lpoco-health-v0.60.2","project":"linux-phone-oco/lab-tools","published":"2026-12-09"}
+{"id":"lpoco-health-v0.60.3","link":"https://github.com/linux-phone-oco/lab-tools/releases/tag/lpoco-health-v0.60.3","name":"lpoco-health-v0.60.3","project":"linux-phone-oco/lab-tools","published":"2026-12-09"}
+{"id":"lpoco-host-v0.60.2","link":"https://github.com/linux-phone-oco/lab-tools/releases/tag/lpoco-host-v0.60.2","name":"lpoco-host-v0.60.2","project":"linux-phone-oco/lab-tools","published":"2026-12-09"}
+{"id":"lpoco-host-v0.60.3","link":"https://github.com/linux-phone-oco/lab-tools/releases/tag/lpoco-host-v0.60.3","name":"lpoco-host-v0.60.3","project":"linux-phone-oco/lab-tools","published":"2026-12-09"}
+{"id":"lpoco-lab-v0.60.2","link":"https://github.com/linux-phone-oco/lab-tools/releases/tag/lpoco-lab-v0.60.2","name":"lpoco-lab-v0.60.2","project":"linux-phone-oco/lab-tools","published":"2026-12-09"}
+{"id":"lpoco-lab-v0.60.3","link":"https://github.com/linux-phone-oco/lab-tools/releases/tag/lpoco-lab-v0.60.3","name":"lpoco-lab-v0.60.3","project":"linux-phone-oco/lab-tools","published":"2026-12-09"}
+{"id":"lpoco-layer-v0.60.2","link":"https://github.com/linux-phone-oco/lab-tools/releases/tag/lpoco-layer-v0.60.2","name":"lpoco-layer-v0.60.2","project":"linux-phone-oco/lab-tools","published":"2026-12-09"}
+{"id":"lpoco-layer-v0.60.3","link":"https://github.com/linux-phone-oco/lab-tools/releases/tag/lpoco-layer-v0.60.3","name":"lpoco-layer-v0.60.3","project":"linux-phone-oco/lab-tools","published":"2026-12-09"}
+{"id":"lpoco-manifest-v0.65.2","link":"https://github.com/linux-phone-oco/lab-tools/releases/tag/lpoco-manifest-v0.65.2","name":"lpoco-manifest-v0.65.2","project":"linux-phone-oco/lab-tools","published":"2026-12-09"}
 {"id":"lpoco-tone-v0.59.42","link":"https://github.com/linux-phone-oco/lab-tools/releases/tag/lpoco-tone-v0.59.42","name":"lpoco-tone-v0.59.42","project":"linux-phone-oco/lab-tools","published":"2026-12-04"}
 {"id":"lpoco-tone-v0.59.43","link":"https://github.com/linux-phone-oco/lab-tools/releases/tag/lpoco-tone-v0.59.43","name":"lpoco-tone-v0.59.43","project":"linux-phone-oco/lab-tools","published":"2026-12-04"}
 {"id":"lpoco-tone-v0.60.0","link":"https://github.com/linux-phone-oco/lab-tools/releases/tag/lpoco-tone-v0.60.0","name":"lpoco-tone-v0.60.0","project":"linux-phone-oco/lab-tools","published":"2026-12-04"}
 {"id":"lpoco-tone-v0.60.1","link":"https://github.com/linux-phone-oco/lab-tools/releases/tag/lpoco-tone-v0.60.1","name":"lpoco-tone-v0.60.1","project":"linux-phone-oco/lab-tools","published":"2026-12-04"}
+{"id":"lpoco-tone-v0.60.2","link":"https://github.com/linux-phone-oco/lab-tools/releases/tag/lpoco-tone-v0.60.2","name":"lpoco-tone-v0.60.2","project":"linux-phone-oco/lab-tools","published":"2026-12-09"}
+{"id":"lpoco-tone-v0.60.3","link":"https://github.com/linux-phone-oco/lab-tools/releases/tag/lpoco-tone-v0.60.3","name":"lpoco-tone-v0.60.3","project":"linux-phone-oco/lab-tools","published":"2026-12-09"}
 {"id":"lpoco-v0.59.42","link":"https://github.com/linux-phone-oco/lab-tools/releases/tag/lpoco-v0.59.42","name":"lpoco-v0.59.42","project":"linux-phone-oco/lab-tools","published":"2026-12-04"}
 {"id":"lpoco-v0.59.43","link":"https://github.com/linux-phone-oco/lab-tools/releases/tag/lpoco-v0.59.43","name":"lpoco-v0.59.43","project":"linux-phone-oco/lab-tools","published":"2026-12-04"}
 {"id":"lpoco-v0.60.0","link":"https://github.com/linux-phone-oco/lab-tools/releases/tag/lpoco-v0.60.0","name":"lpoco-v0.60.0","project":"linux-phone-oco/lab-tools","published":"2026-12-04"}
 {"id":"lpoco-v0.60.1","link":"https://github.com/linux-phone-oco/lab-tools/releases/tag/lpoco-v0.60.1","name":"lpoco-v0.60.1","project":"linux-phone-oco/lab-tools","published":"2026-12-04"}
+{"id":"lpoco-v0.60.2","link":"https://github.com/linux-phone-oco/lab-tools/releases/tag/lpoco-v0.60.2","name":"lpoco-v0.60.2","project":"linux-phone-oco/lab-tools","published":"2026-12-09"}
+{"id":"lpoco-v0.60.3","link":"https://github.com/linux-phone-oco/lab-tools/releases/tag/lpoco-v0.60.3","name":"lpoco-v0.60.3","project":"linux-phone-oco/lab-tools","published":"2026-12-09"}
 {"id":"osfact-v0.38.0","link":"https://github.com/linux-phone-oco/lab-tools/releases/tag/osfact-v0.38.0","name":"osfact-v0.38.0","project":"linux-phone-oco/lab-tools","published":"2026-12-04"}
 {"id":"osfact-v0.38.1","link":"https://github.com/linux-phone-oco/lab-tools/releases/tag/osfact-v0.38.1","name":"osfact-v0.38.1","project":"linux-phone-oco/lab-tools","published":"2026-12-04"}
 {"id":"osfact-v0.39.0","link":"https://github.com/linux-phone-oco/lab-tools/releases/tag/osfact-v0.39.0","name":"osfact-v0.39.0","project":"linux-phone-oco/lab-tools","published":"2026-12-04"}
 {"id":"osfact-v0.39.1","link":"https://github.com/linux-phone-oco/lab-tools/releases/tag/osfact-v0.39.1","name":"osfact-v0.39.1","project":"linux-phone-oco/lab-tools","published":"2026-12-04"}
+{"id":"osfact-v0.39.2","link":"https://github.com/linux-phone-oco/lab-tools/releases/tag/osfact-v0.39.2","name":"osfact-v0.39.2","project":"linux-phone-oco/lab-tools","published":"2026-12-09"}
 {"id":"ocoeco-v0.60.1","link":"https://github.com/open-commons-observatory/ocoeco/releases/tag/ocoeco-v0.60.1","name":"ocoeco: v0.60.1","project":"open-commons-observatory/ocoeco","published":"2026-11-16"}
 {"id":"ocoeco-v0.60.2","link":"https://github.com/open-commons-observatory/ocoeco/releases/tag/ocoeco-v0.60.2","name":"ocoeco: v0.60.2","project":"open-commons-observatory/ocoeco","published":"2026-11-16"}
 {"id":"ocoeco-v0.61.0","link":"https://github.com/open-commons-observatory/ocoeco/releases/tag/ocoeco-v0.61.0","name":"ocoeco: v0.61.0","project":"open-commons-observatory/ocoeco","published":"2026-11-16"}

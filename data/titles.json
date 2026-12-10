@@ -1,5 +1,6 @@
 {"id":"README.md:The Mnemonic Vocabulary lens","line":1,"name":"The Mnemonic Vocabulary lens","path":"README.md","project":"Mnemonic-Vocabulary-org/lens"}
 {"id":"README.md:Mnemonic Vocabulary","line":1,"name":"Mnemonic Vocabulary","path":"README.md","project":"Mnemonic-Vocabulary-org/mnemonic-vocabulary-oco"}
+{"id":"AGENTS.md:argenv - for agents","line":1,"name":"argenv - for agents","path":"AGENTS.md","project":"argenv-opencommons/argenv"}
 {"id":"ARCHITECTURE.md:Contract propagation & governance","line":1,"name":"Contract propagation & governance","path":"ARCHITECTURE.md","project":"argenv-opencommons/argenv"}
 {"id":"CHANGELOG.md:Changelog","line":1,"name":"Changelog","path":"CHANGELOG.md","project":"argenv-opencommons/argenv"}
 {"id":"CONTRIBUTING.md:Contributing","line":1,"name":"Contributing","path":"CONTRIBUTING.md","project":"argenv-opencommons/argenv"}
@@ -28,10 +29,11 @@
 {"id":"CHANGELOG.md:Changelog","line":1,"name":"Changelog","path":"CHANGELOG.md","project":"creation-guidelines/software-engineering-canon"}
 {"id":"CONTRIBUTING.md:Contributing","line":1,"name":"Contributing","path":"CONTRIBUTING.md","project":"creation-guidelines/software-engineering-canon"}
 {"id":"README.md:software-engineering-canon","line":1,"name":"software-engineering-canon","path":"README.md","project":"creation-guidelines/software-engineering-canon"}
+{"id":"AGENTS.md:AGENTS.md - working in tad-engine","line":1,"name":"AGENTS.md - working in tad-engine","path":"AGENTS.md","project":"creation-guidelines/tad-engine"}
 {"id":"CHANGELOG.md:Changelog","line":1,"name":"Changelog","path":"CHANGELOG.md","project":"creation-guidelines/tad-engine"}
 {"id":"CONTRIBUTING.md:Contributing","line":1,"name":"Contributing","path":"CONTRIBUTING.md","project":"creation-guidelines/tad-engine"}
 {"id":"README.md:tad","line":1,"name":"tad","path":"README.md","project":"creation-guidelines/tad-engine"}
-{"id":"oco/README.md:tad's own state, as text as data","line":1,"name":"tad's own state, as text as data","path":"oco/README.md","project":"creation-guidelines/tad-engine"}
+{"id":"oco/README.md:tad's own state, a tad base","line":1,"name":"tad's own state, a tad base","path":"oco/README.md","project":"creation-guidelines/tad-engine"}
 {"id":"tad/CHANGELOG.md:Changelog","line":1,"name":"Changelog","path":"tad/CHANGELOG.md","project":"creation-guidelines/tad-engine"}
 {"id":"AGENTS.md:AGENTS.md - how to work in this repository","line":1,"name":"AGENTS.md - how to work in this repository","path":"AGENTS.md","project":"git-rhizoid/git-rhizoid.github.io"}
 {"id":"CHANGELOG.md:Changelog","line":1,"name":"Changelog","path":"CHANGELOG.md","project":"git-rhizoid/git-rhizoid.github.io"}
@@ -257,6 +259,7 @@
 {"id":"research/walleye-bootimage/2026-12-01-nfc-defconfig-image/README.md:The NFC image with no part fragment (2026-12-01, item walleye-parts-into-topics, the NFC part)","line":1,"name":"The NFC image with no part fragment (2026-12-01, item walleye-parts-into-topics, the NFC part)","path":"research/walleye-bootimage/2026-12-01-nfc-defconfig-image/README.md","project":"linux-phone-oco/google-walleye-lab"}
 {"id":"research/walleye-bootimage/2026-12-02-proven-1/README.md:The proven/1 image (2026-12-02, item walleye-proven-1-image)","line":1,"name":"The proven/1 image (2026-12-02, item walleye-proven-1-image)","path":"research/walleye-bootimage/2026-12-02-proven-1/README.md","project":"linux-phone-oco/google-walleye-lab"}
 {"id":"research/walleye-bootimage/2026-12-02-root-health-suite-run/README.md:proven/1 root: its own health suite on the phone (run 26)","line":1,"name":"proven/1 root: its own health suite on the phone (run 26)","path":"research/walleye-bootimage/2026-12-02-root-health-suite-run/README.md","project":"linux-phone-oco/google-walleye-lab"}
+{"id":"research/walleye-bootimage/2026-12-02-touch-axes/README.md:The touch-axes health check (2026-12-02, item walleye-touch-axes-health-check)","line":1,"name":"The touch-axes health check (2026-12-02, item walleye-touch-axes-health-check)","path":"research/walleye-bootimage/2026-12-02-touch-axes/README.md","project":"linux-phone-oco/google-walleye-lab"}
 {"id":"research/walleye-bootimage/2026-12-02-touch-composed/README.md:The composed touch image (2026-12-02, item walleye-touch-composed-image)","line":1,"name":"The composed touch image (2026-12-02, item walleye-touch-composed-image)","path":"research/walleye-bootimage/2026-12-02-touch-composed/README.md","project":"linux-phone-oco/google-walleye-lab"}
 {"id":"research/walleye-bootimage/2026-12-02-touch-f12/README.md:The touch image with RMI4 F12 (2026-12-02, item walleye-touch-topic-enables-rmi4-f12)","line":1,"name":"The touch image with RMI4 F12 (2026-12-02, item walleye-touch-topic-enables-rmi4-f12)","path":"research/walleye-bootimage/2026-12-02-touch-f12/README.md","project":"linux-phone-oco/google-walleye-lab"}
 {"id":"research/walleye-bootimage/2026-12-02-touch-image/README.md:The touch image with no part fragment (2026-12-02, item walleye-touch-image, the touch part of walleye-parts-into-topics)","line":1,"name":"The touch image with no part fragment (2026-12-02, item walleye-touch-image, the touch part of walleye-parts-into-topics)","path":"research/walleye-bootimage/2026-12-02-touch-image/README.md","project":"linux-phone-oco/google-walleye-lab"}
