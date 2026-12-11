@@ -406,6 +406,7 @@
 {"at":"2026-11-16T14:46:41Z","by":"grenudi","id":"08f8cda","project":"creation-guidelines/software-engineering-canon","says":"chore: a mark: the latest runs are observed, as runs - no longer gathered here (#32)"}
 {"at":"2026-12-03T01:11:33Z","by":"grenudi","id":"0acaaa3","project":"creation-guidelines/software-engineering-canon","says":"build: ideal-knowledge-base 0.32.0 (#50)"}
 {"at":"2026-11-19T00:45:53Z","by":"grenudi","id":"0c007e4","project":"creation-guidelines/software-engineering-canon","says":"feat: licences: CC-BY-SA-4.0 for the knowledge, MIT OR Apache-2.0 for the code (#39)"}
+{"at":"2026-12-11T10:13:15Z","by":"grenudi","id":"0ca6952","project":"creation-guidelines/software-engineering-canon","says":"build: ideal-knowledge-base 0.38.1 (#61)"}
 {"at":"2026-12-03T15:12:06Z","by":"grenudi","id":"0d84be9","project":"creation-guidelines/software-engineering-canon","says":"build: ideal-knowledge-base 0.33.0 (#51)"}
 {"at":"2026-11-24T16:59:10Z","by":"grenudi","id":"101ec16","project":"creation-guidelines/software-engineering-canon","says":"build: ideal-knowledge-base 0.27.0 (#45)"}
 {"at":"2026-11-11T22:17:36Z","by":"grenudi","id":"1049f45","project":"creation-guidelines/software-engineering-canon","says":"build: tad 0.4.0: the pin moved, the data and documents re-rendered (#24)"}
@@ -429,6 +430,8 @@
 {"at":"2026-11-11T17:50:52Z","by":"grenudi","id":"69d0d46","project":"creation-guidelines/software-engineering-canon","says":"ci: dependabot watches the renderer's package in tools/, not the retired .tad (#18)"}
 {"at":"2026-12-07T16:06:00Z","by":"grenudi","id":"6ab849b","project":"creation-guidelines/software-engineering-canon","says":"build: ideal-knowledge-base 0.34.0 (#53)"}
 {"at":"2026-12-09T13:57:37Z","by":"grenudi","id":"6edc9b3","project":"creation-guidelines/software-engineering-canon","says":"docs: practice licence-said-once (#58)"}
+{"at":"2026-12-11T05:11:17Z","by":"grenudi","id":"7105eb1","project":"creation-guidelines/software-engineering-canon","says":"build: ideal-knowledge-base 0.38.0 (#60)"}
+{"at":"2026-12-11T11:14:36Z","by":"grenudi","id":"7287c96","project":"creation-guidelines/software-engineering-canon","says":"build: ideal-knowledge-base 0.39.0 (#62)"}
 {"at":"2026-11-11T18:21:42Z","by":"grenudi","id":"753f7bb","project":"creation-guidelines/software-engineering-canon","says":"build: tad 0.2.0 (#20)"}
 {"at":"2026-11-18T21:24:04Z","by":"grenudi","id":"79134ba","project":"creation-guidelines/software-engineering-canon","says":"build: ideal-knowledge-base 0.21.0 (#38)"}
 {"at":"2026-12-09T13:32:05Z","by":"grenudi","id":"7a68190","project":"creation-guidelines/software-engineering-canon","says":"feat: practice licence-said-once - every project is 0BSD, said once at its root (#57)"}
@@ -472,6 +475,7 @@
 {"at":"2026-11-11T18:25:30Z","by":"grenudi","id":"043c9de","project":"creation-guidelines/tad-engine","says":"docs: tad pins kept current weekly (#52)"}
 {"at":"2026-12-09T13:36:01Z","by":"grenudi","id":"04bce3d","project":"creation-guidelines/tad-engine","says":"docs: backlog argenv-0-6, the move to argenv's man ENVIRONMENT section (#127)"}
 {"at":"2026-11-16T15:56:09Z","by":"grenudi","id":"071bb36","project":"creation-guidelines/tad-engine","record":"g-20261116-155458","says":"chore: a mark: what the gatherer writes is said where it writes it - no longer named here (#77)"}
+{"at":"2026-12-11T01:22:58Z","by":"grenudi","id":"085c04f","project":"creation-guidelines/tad-engine","says":"feat(view): tad view build DIR writes the base as a static folder the browser asks with DuckDB-Wasm (#139)"}
 {"at":"2026-12-09T13:28:00Z","by":"github-actions[bot]","id":"0a71584","project":"creation-guidelines/tad-engine","says":"chore(main): release tad 0.14.0 (#121)"}
 {"at":"2026-12-09T13:23:30Z","by":"grenudi","id":"0ab2e4e","project":"creation-guidelines/tad-engine","says":"feat: the environment tad reads is declared in its argenv contract (#124)"}
 {"at":"2026-12-09T14:01:43Z","by":"grenudi","id":"0ca80f7","project":"creation-guidelines/tad-engine","record":"g-20261209-135928","says":"chore: grenudi/lab-machine follows tad's releases (#131)"}
@@ -482,9 +486,11 @@
 {"at":"2026-11-11T00:33:46Z","by":"grenudi","id":"1484cec","project":"creation-guidelines/tad-engine","says":"docs: its idea in Russian (by machine, for a person to correct) (#28)"}
 {"at":"2026-12-09T11:55:45Z","by":"grenudi","id":"14d7bbf","project":"creation-guidelines/tad-engine","record":"g-20261209-115446","says":"fix: update-pins moves pins in worktrees of its own, never in a follower's shared clone (#104)"}
 {"at":"2026-11-17T10:24:02Z","by":"grenudi","id":"1633e45","project":"creation-guidelines/tad-engine","record":"g-20261117-102252","says":"docs: tad is an open, transparent, easily accessible database (#84)"}
+{"at":"2026-12-11T11:07:48Z","by":"grenudi","id":"1740698","project":"creation-guidelines/tad-engine","record":"g-20261211-110519","says":"docs: graphical database viewers tried locally on one-research (#150)"}
 {"at":"2026-12-09T12:42:24Z","by":"grenudi","id":"1823f12","project":"creation-guidelines/tad-engine","record":"g-20261209-124021","says":"docs: AGENTS.md names tad-engine's owner; how-it-stands renewed (#112)"}
 {"at":"2026-11-17T19:45:54Z","by":"grenudi","id":"1a0cf6b","project":"creation-guidelines/tad-engine","says":"fix/reference by key (#89)"}
 {"at":"2026-12-09T13:44:04Z","by":"grenudi","id":"1a98f90","project":"creation-guidelines/tad-engine","says":"docs: argenv-0-6 waits for argenv's door redesign (#129)"}
+{"at":"2026-12-11T01:02:07Z","by":"grenudi","id":"1b0415a","project":"creation-guidelines/tad-engine","record":"g-20261211-005952","says":"docs: the author's turns 4-7 recorded; Firefox is the viewer's target (#138)"}
 {"at":"2026-11-11T21:27:48Z","by":"grenudi","id":"1b8a261","project":"creation-guidelines/tad-engine","says":"feat: update-pins records a glimpse where glimpses are recorded (#59)"}
 {"at":"2026-11-12T00:31:03Z","by":"grenudi","id":"1cd6373","project":"creation-guidelines/tad-engine","record":"g-20261112-002954","says":"docs: tad's SQL: DuckDB as an adapter, measured; the repository becomes tad (#67)"}
 {"at":"2026-09-22T08:04:16Z","by":"github-actions[bot]","id":"1ce9f2e","project":"creation-guidelines/tad-engine","says":"chore(main): release 1.1.0"}
@@ -496,26 +502,35 @@
 {"at":"2026-12-09T12:55:51Z","by":"grenudi","id":"2519a4b","project":"creation-guidelines/tad-engine","says":"docs: tad-engine's owner hands over, how-it-stands renewed (#116)"}
 {"at":"2026-09-23T06:37:40Z","by":"grenudi","id":"273400f","project":"creation-guidelines/tad-engine","says":"feat(render): horizontal rule between log entries (#13)"}
 {"at":"2026-09-22T00:30:15Z","by":"grenudi","id":"2916c4e","project":"creation-guidelines/tad-engine","says":"feat: initial tad-engine, extracted from text-as-data-template"}
+{"at":"2026-12-11T11:20:12Z","by":"grenudi","id":"2922f62","project":"creation-guidelines/tad-engine","record":"g-20261211-111734","says":"feat: tad view serve, a local engine, the viewer tested in Firefox, a Pages recipe (#151)"}
 {"at":"2026-09-22T08:04:03Z","by":"grenudi","id":"2c7030b","project":"creation-guidelines/tad-engine","says":"feat(ci): tag dist at each release, so consumers can pin a version (#7)"}
+{"at":"2026-12-11T09:11:23Z","by":"grenudi","id":"2ca215a","project":"creation-guidelines/tad-engine","record":"g-20261211-090910","says":"feat!: tad render and the pages setting are gone: tad is text as data, checked and asked in SQL (#142)"}
 {"at":"2026-11-11T18:14:45Z","by":"github-actions[bot]","id":"2d88f3b","project":"creation-guidelines/tad-engine","says":"chore(main): release tad 0.2.0 (#50)"}
 {"at":"2026-11-17T19:52:36Z","by":"grenudi","id":"3022f09","project":"creation-guidelines/tad-engine","says":"fix: a reference names a row by the table's one-field key, else id (#90)"}
 {"at":"2026-11-17T19:54:15Z","by":"grenudi","id":"326eb0f","project":"creation-guidelines/tad-engine","says":"fix: the table's one-field key names its rows to references (doc) (#91)"}
+{"at":"2026-12-11T09:21:04Z","by":"github-actions[bot]","id":"340496c","project":"creation-guidelines/tad-engine","says":"chore(main): release tad 0.16.0 (#143)"}
+{"at":"2026-12-11T11:28:32Z","by":"grenudi","id":"3466291","project":"creation-guidelines/tad-engine","record":"g-20261211-112538","says":"docs: how tad stands after 0.18.0: the viewer's remaining pieces released (#153)"}
+{"at":"2026-12-11T00:54:41Z","by":"grenudi","id":"351838e","project":"creation-guidelines/tad-engine","record":"g-20261211-005157","says":"fix: an engine that ends before reading its script is heard, not a broken pipe (#135)"}
 {"at":"2026-09-22T00:35:16Z","by":"grenudi","id":"376c544","project":"creation-guidelines/tad-engine","says":"docs(engine): correct the version-pinning claim in README"}
 {"at":"2026-12-09T12:46:22Z","by":"github-actions[bot]","id":"383c1d6","project":"creation-guidelines/tad-engine","says":"chore(main): release tad 0.12.0 (#111)"}
 {"at":"2026-11-11T20:01:13Z","by":"grenudi","id":"39060c5","project":"creation-guidelines/tad-engine","says":"docs: ocoeco builds on tad (#58)"}
 {"at":"2026-11-10T01:01:33Z","by":"grenudi","id":"3a509c1","project":"creation-guidelines/tad-engine","says":"docs: squash-merging consumers update .tad with subrepo clone --force (#21)"}
+{"at":"2026-12-11T10:19:24Z","by":"grenudi","id":"3e5683b","project":"creation-guidelines/tad-engine","record":"g-20261211-101015","says":"feat: tad fmt lays out a base's .sql: pinned sql-formatter and a leading-|| pass (#148)"}
 {"at":"2026-11-11T16:47:34Z","by":"grenudi","id":"482738a","project":"creation-guidelines/tad-engine","says":"docs: tad's declarations and check, done and proven (#36)"}
+{"at":"2026-12-11T09:48:05Z","by":"grenudi","id":"48579c8","project":"creation-guidelines/tad-engine","record":"g-20261211-094617","says":"ci: the sql-formatter binary tad fmt runs, built and published by a workflow (#147)"}
 {"at":"2026-11-12T01:03:00Z","by":"grenudi","id":"49c2072","project":"creation-guidelines/tad-engine","record":"g-20261112-010159","says":"feat: tad engine: tad installs its own pinned DuckDB, fingerprint checked (#72)"}
 {"at":"2026-12-09T13:21:12Z","by":"grenudi","id":"49c5169","project":"creation-guidelines/tad-engine","says":"docs: turns' question-and-answer convention written down; the pointers name each pair (#123)"}
 {"at":"2026-11-12T00:47:13Z","by":"grenudi","id":"4c51b5d","project":"creation-guidelines/tad-engine","record":"g-20261112-004604","says":"docs: tad sql: where we are and the next step, in the data (#68)"}
 {"at":"2026-09-22T00:32:34Z","by":"github-actions[bot]","id":"4cc9b5b","project":"creation-guidelines/tad-engine","says":"chore(main): release 1.0.0 (#1)"}
 {"at":"2026-11-12T13:26:45Z","by":"grenudi","id":"4f43aa5","project":"creation-guidelines/tad-engine","record":"g-20261112-132535","says":"docs: decisions that refine others say so as a relation (#74)"}
 {"at":"2026-09-22T06:45:19Z","by":"grenudi","id":"4f7ddaf","project":"creation-guidelines/tad-engine","says":"docs(engine): trivial doc tweak to test subrepo pull propagation (#4)"}
+{"at":"2026-12-11T11:23:30Z","by":"github-actions[bot]","id":"50eea38","project":"creation-guidelines/tad-engine","says":"chore(main): release tad 0.18.0 (#152)"}
 {"at":"2026-11-12T00:52:04Z","by":"grenudi","id":"52b7c77","project":"creation-guidelines/tad-engine","record":"g-20261112-005115","says":"feat: tad sql: SQL over the declared tables, DuckDB as the adapter (#69)"}
 {"at":"2026-12-09T12:44:46Z","by":"grenudi","id":"52bb13d","project":"creation-guidelines/tad-engine","record":"g-20261209-123717","says":"feat: tad init in a folder puts the pin and the workflow at the repository's root (#113)"}
 {"at":"2026-11-10T14:24:49Z","by":"grenudi","id":"5502407","project":"creation-guidelines/tad-engine","says":"chore: the observatory's mark (oco.toml) (#22)"}
 {"at":"2026-11-17T19:55:21Z","by":"github-actions[bot]","id":"561b728","project":"creation-guidelines/tad-engine","says":"chore(main): release tad 0.7.1 (#92)"}
 {"at":"2026-09-22T06:24:38Z","by":"grenudi","id":"56325ae","project":"creation-guidelines/tad-engine","says":"fix(dc): detect BLOB columns and fail check() with a clear error (#3)"}
+{"at":"2026-12-11T09:40:59Z","by":"grenudi","id":"56db6ad","project":"creation-guidelines/tad-engine","record":"g-20261211-093851","says":"docs: leading operators: what sql-formatter can do, and a post-pass for || chains (#146)"}
 {"at":"2026-11-11T18:32:33Z","by":"grenudi","id":"579d729","project":"creation-guidelines/tad-engine","says":"feat(render): presentation declared as data - site, pages, groups, labels, relation words (#53)"}
 {"at":"2026-11-12T00:18:10Z","by":"grenudi","id":"57b9aa6","project":"creation-guidelines/tad-engine","record":"g-20261112-001720","says":"docs: tad's concern is text as data; rendering will leave it (#66)"}
 {"at":"2026-11-10T17:46:17Z","by":"ocoeco gather","id":"57e7f36","project":"creation-guidelines/tad-engine","says":"data: gathered by ocoeco"}
@@ -523,9 +538,12 @@
 {"at":"2026-11-11T18:33:25Z","by":"github-actions[bot]","id":"5a98fe4","project":"creation-guidelines/tad-engine","says":"chore(main): release tad 0.3.0 (#54)"}
 {"at":"2026-09-22T06:50:20Z","by":"grenudi","id":"5d86914","project":"creation-guidelines/tad-engine","says":"docs(engine): recommend git subrepo instead of git subtree (#5)"}
 {"at":"2026-11-11T18:00:22Z","by":"grenudi","id":"5e4f67d","project":"creation-guidelines/tad-engine","says":"feat(render): the notice on every page names tad, not the retired Python renderer (#49)"}
+{"at":"2026-12-11T02:02:24Z","by":"grenudi","id":"617f2a9","project":"creation-guidelines/tad-engine","record":"g-20261211-020018","says":"docs: an SQL formatter for tad bases, researched: sqruff through tad fmt, layout only (#141)"}
 {"at":"2026-12-08T22:06:10Z","by":"grenudi","id":"61d8bb1","project":"creation-guidelines/tad-engine","record":"g-20261208-220457","says":"feat: tad publishes the schemas of tables.toml and tad.toml; tad init names it (#100)"}
+{"at":"2026-12-11T09:25:50Z","by":"grenudi","id":"642d039","project":"creation-guidelines/tad-engine","record":"g-20261211-092413","says":"docs: a canonical SQL formatter researched: sql-formatter, in place of sqruff, proposed (#145)"}
 {"at":"2026-11-16T19:27:24Z","by":"grenudi","id":"64936e7","project":"creation-guidelines/tad-engine","record":"g-20261116-192602","says":"chore: tad's releases are drafts until the conveyor says them, once their files are there (#78)"}
 {"at":"2026-11-17T11:13:59Z","by":"grenudi","id":"651e5c9","project":"creation-guidelines/tad-engine","record":"g-20261117-111259","says":"fix: tad's weekly pin reaches bases tad init started; ideal-knowledge-base is one (#87)"}
+{"at":"2026-12-11T01:51:19Z","by":"github-actions[bot]","id":"6522c84","project":"creation-guidelines/tad-engine","says":"chore(main): release tad 0.15.0 (#136)"}
 {"at":"2026-11-04T07:28:34Z","by":"grenudi","id":"672303f","project":"creation-guidelines/tad-engine","says":"fix(ci): dependabot watches the engine's own requirements (#17)"}
 {"at":"2026-12-09T12:51:44Z","by":"github-actions[bot]","id":"6aafe4e","project":"creation-guidelines/tad-engine","says":"chore(main): release tad 0.13.0 (#115)"}
 {"at":"2026-11-11T18:20:30Z","by":"grenudi","id":"6eacd29","project":"creation-guidelines/tad-engine","says":"feat: update-pins keeps each repository's pinned tad current (#51)"}
@@ -539,6 +557,7 @@
 {"at":"2026-11-11T23:12:04Z","by":"grenudi","id":"8492fa8","project":"creation-guidelines/tad-engine","record":"g-20261111-230922","says":"chore: parked: the lab-agent redesign comes first; each item keeps its resume point (#62)"}
 {"at":"2026-12-09T12:58:16Z","by":"grenudi","id":"84d75f1","project":"creation-guidelines/tad-engine","says":"docs: tad pins wait at 0.12.0 until every ikb install reads changed: on stderr (#117)"}
 {"at":"2026-12-08T22:08:41Z","by":"github-actions[bot]","id":"8a12b4f","project":"creation-guidelines/tad-engine","says":"chore(main): release tad 0.10.0 (#101)"}
+{"at":"2026-12-11T09:18:34Z","by":"grenudi","id":"8d5cfcb","project":"creation-guidelines/tad-engine","record":"g-20261211-091627","says":"ci: below 1.0 a breaking change bumps the minor: render's removal releases as 0.16.0 (#144)"}
 {"at":"2026-11-11T16:59:41Z","by":"grenudi","id":"8f2f0a0","project":"creation-guidelines/tad-engine","says":"feat(tad): render - documents from data, Markdown and reStructuredText, byte for byte (#38)"}
 {"at":"2026-09-22T08:06:44Z","by":"grenudi","id":"910ecb0","project":"creation-guidelines/tad-engine","says":"fix(ci): namespace the dist tag as dist/vX.Y.Z, not vX.Y.Z (#9)"}
 {"at":"2026-12-09T13:32:50Z","by":"grenudi","id":"912d97a","project":"creation-guidelines/tad-engine","says":"docs: tad-how-it-stands renewed at tad 0.14.0 (#126)"}
@@ -553,18 +572,21 @@
 {"at":"2026-11-12T01:03:30Z","by":"github-actions[bot]","id":"9b7c282","project":"creation-guidelines/tad-engine","says":"chore(main): release tad 0.5.0 (#70)"}
 {"at":"2026-11-11T15:57:49Z","by":"grenudi","id":"9b87dfd","project":"creation-guidelines/tad-engine","says":"docs: tad in Rust - general, Python-free (#30)"}
 {"at":"2026-09-22T00:35:16Z","by":"grenudi","id":"9f5f18b","project":"creation-guidelines/tad-engine","says":"fix(repo): distribute only engine/ via a dist branch, not the whole repo"}
+{"at":"2026-12-11T00:47:21Z","by":"grenudi","id":"9fd7926","project":"creation-guidelines/tad-engine","record":"g-20261211-004343","says":"docs: free SQL over JSONL in DuckDB-Wasm proven on a static host (#133)"}
 {"at":"2026-12-09T12:33:54Z","by":"grenudi","id":"a6d9ee9","project":"creation-guidelines/tad-engine","says":"build(deps): toml 1.2, sqlparser 0.64, fancy-regex 0.21, sha2 0.11, regex 1.13.2, checkout v7 (#109)"}
 {"at":"2026-11-11T17:50:18Z","by":"grenudi","id":"a763e4d","project":"creation-guidelines/tad-engine","says":"ci: dependabot watches the Rust crate, not the retired Python engine (#42)"}
 {"at":"2026-12-09T12:24:12Z","by":"grenudi","id":"a84129a","project":"creation-guidelines/tad-engine","record":"g-20261209-122225","says":"feat: tad's own records are a tad base in oco/, the backlog ranked, tad q next (#106)"}
 {"at":"2026-12-09T13:06:20Z","by":"grenudi","id":"a86eb1a","project":"creation-guidelines/tad-engine","record":"g-20261209-130300","says":"test: render's exact output is guarded in tad: captured md and rst pages (#119)"}
 {"at":"2026-12-09T13:10:55Z","by":"grenudi","id":"a958717","project":"creation-guidelines/tad-engine","says":"fix: update-pins keeps a base below tad 0.13.0 while its own ikb pin is older than 0.11.1 (#120)"}
 {"at":"2026-11-11T17:47:18Z","by":"grenudi","id":"b5e49e4","project":"creation-guidelines/tad-engine","says":"refactor!: retire the Python engine - tad is the Rust tool (#41)"}
+{"at":"2026-12-11T01:55:47Z","by":"grenudi","id":"b90a9d4","project":"creation-guidelines/tad-engine","record":"g-20261211-015336","says":"docs: where removing docs/ stands: the switch is built, eleven bases still keep pages (#140)"}
 {"at":"2026-12-09T12:49:29Z","by":"grenudi","id":"bb3f62a","project":"creation-guidelines/tad-engine","record":"g-20261209-124555","says":"feat: tad's changed: line goes to stderr, the rows stay alone on stdout (#114)"}
 {"at":"2026-11-11T16:27:05Z","by":"grenudi","id":"bd20730","project":"creation-guidelines/tad-engine","says":"docs: tad in Rust, designed - tables declared as data, proven equal before the switch (#31)"}
 {"at":"2026-11-17T10:57:39Z","by":"grenudi","id":"c4b0dd8","project":"creation-guidelines/tad-engine","record":"g-20261117-105629","says":"feat: tad init starts a bare database: declaration, data/, the pinned release, the CI check (#85)"}
 {"at":"2026-11-11T16:38:45Z","by":"grenudi","id":"c53c2d3","project":"creation-guidelines/tad-engine","says":"fix(tad): a rule guarded by another field is a dependency, not a requirement (#34)"}
 {"at":"2026-12-09T13:14:04Z","by":"grenudi","id":"c85049e","project":"creation-guidelines/tad-engine","says":"docs: tad-engine's base has a turns table; the turns of 2026-12-07 are its rows (#122)"}
 {"at":"2026-12-07T23:30:53Z","by":"grenudi","id":"c93b7b5","project":"creation-guidelines/tad-engine","record":"g-20261207-232932","says":"feat: pages = \"on-demand\" in tad.toml: render writes no pages, --docs DIR makes them (#97)"}
+{"at":"2026-12-11T00:57:45Z","by":"grenudi","id":"c956fa5","project":"creation-guidelines/tad-engine","record":"g-20261211-005619","says":"test: sql tests each get a folder of their own: the flaky lib test named and fixed (#137)"}
 {"at":"2026-11-03T23:01:00Z","by":"grenudi","id":"c9df587","project":"creation-guidelines/tad-engine","says":"feat(render): write reStructuredText as well as Markdown (#16)"}
 {"at":"2026-11-11T17:17:06Z","by":"grenudi","id":"cd32edb","project":"creation-guidelines/tad-engine","says":"ci: release tad through the package conveyor - binaries with signed provenance for every tad-v tag (#39)"}
 {"at":"2026-11-11T16:52:22Z","by":"grenudi","id":"d1bd333","project":"creation-guidelines/tad-engine","says":"feat(tad): canon and set - canonical form and checked row edits, byte for byte as DuckDB writes (#37)"}
@@ -577,7 +599,10 @@
 {"at":"2026-11-11T21:34:19Z","by":"grenudi","id":"e4ce7cc","project":"creation-guidelines/tad-engine","record":"g-20261111-213259","says":"chore: glimpses are recorded here from now on (#60)"}
 {"at":"2026-11-10T19:41:14Z","by":"grenudi","id":"e6dda8d","project":"creation-guidelines/tad-engine","says":"chore: gathered data lives on the oco-data branch - main is the history of the work (#26)"}
 {"at":"2026-12-09T12:39:20Z","by":"grenudi","id":"e723e07","project":"creation-guidelines/tad-engine","record":"g-20261209-123600","says":"fix: tad engine installs whole when runs install at once, and leaves a whole install (#110)"}
+{"at":"2026-12-11T10:22:11Z","by":"github-actions[bot]","id":"e97421a","project":"creation-guidelines/tad-engine","says":"chore(main): release tad 0.17.0 (#149)"}
+{"at":"2026-12-11T00:58:59Z","by":"grenudi","id":"ec9360d","project":"creation-guidelines/tad-engine","record":"g-20261211-004814","says":"docs: who holds tad-engine answered: the owner session named by id (#134)"}
 {"at":"2026-11-11T19:51:35Z","by":"grenudi","id":"ed98ffb","project":"creation-guidelines/tad-engine","says":"feat: check_row, extra fields and dated rows - what ocoeco's shared language needs (#56)"}
+{"at":"2026-12-11T00:44:50Z","by":"grenudi","id":"ee9377a","project":"creation-guidelines/tad-engine","record":"g-20261211-004010","says":"docs: a web viewer for tad bases, designed: tad view build, DuckDB-Wasm (#132)"}
 {"at":"2026-11-11T19:52:27Z","by":"github-actions[bot]","id":"f3464d8","project":"creation-guidelines/tad-engine","says":"chore(main): release tad 0.4.0 (#57)"}
 {"at":"2026-12-09T13:40:30Z","by":"grenudi","id":"f39a05c","project":"creation-guidelines/tad-engine","says":"chore: tad's licence is 0BSD, said once in LICENSE (#128)"}
 {"at":"2026-11-04T07:49:07Z","by":"grenudi","id":"f3f0aad","project":"creation-guidelines/tad-engine","says":"feat(render): an about table heads the index (#19)"}
@@ -858,6 +883,7 @@
 {"at":"2026-11-18T13:12:32Z","by":"grenudi","id":"bce8678","project":"grenudi/ideal-agent","says":"feat: a run signs as role and run id with the owner's mailbox; who-lands (plugin 0.3.37) (#76)"}
 {"at":"2026-11-17T15:28:49Z","by":"grenudi","id":"bdd0b2a","project":"grenudi/ideal-agent","says":"docs: ideal-agent's hand-over says where roles stand (plugin 0.3.0) (#28)"}
 {"at":"2026-11-17T16:17:56Z","by":"grenudi","id":"c10e5e2","project":"grenudi/ideal-agent","says":"feat: start health folds into housekeeping: read-weight's given, not used (plugin 0.3.7) (#38)"}
+{"at":"2026-12-11T11:05:38Z","by":"grenudi","id":"c27dcfe","project":"grenudi/ideal-agent","says":"build: ideal-knowledge-base 0.39.0 (#232)"}
 {"at":"2026-11-18T15:15:38Z","by":"grenudi","id":"c32fbc0","project":"grenudi/ideal-agent","says":"feat: fork first; a workaround names its upstream item and goes when it lands (plugin 0.3.46) (#88)"}
 {"at":"2026-12-03T10:23:25Z","by":"grenudi","id":"c43d533","project":"grenudi/ideal-agent","says":"chore(settings): enable the rust-ide-one plugin for sessions working in ideal-agent (#166)"}
 {"at":"2026-12-09T12:50:23Z","by":"b-ae-rml--builder--argenv--releases-made-locally.f67914","id":"c467077","project":"grenudi/ideal-agent","says":"docs(backlog): releases-made-locally released in 0.3.116; waits on the crates.io token (#221)"}
@@ -865,6 +891,7 @@
 {"at":"2026-11-17T16:46:54Z","by":"grenudi","id":"c664bb3","project":"grenudi/ideal-agent","says":"fix: agent-env reads the GitHub token from ~/.config/ideal-agent/token (#45)"}
 {"at":"2026-11-18T13:14:52Z","by":"grenudi","id":"c883d8b","project":"grenudi/ideal-agent","says":"feat: who-lands reads land's Landed-by first, co-authors for older landings (plugin 0.3.38) (#77)"}
 {"at":"2026-11-18T13:55:47Z","by":"grenudi","id":"c903902","project":"grenudi/ideal-agent","says":"docs: the skills name tad q ready as the one picking query (plugin 0.3.41) (#81)"}
+{"at":"2026-12-11T01:04:39Z","by":"grenudi","id":"c9d338f","project":"grenudi/ideal-agent","says":"build: ideal-knowledge-base 0.38.0 (#230)"}
 {"at":"2026-12-08T19:02:34Z","by":"grenudi","id":"c9f35a0","project":"grenudi/ideal-agent","says":"fix(role): the brief before the practices, so a full start gives way on practices (0.3.104) (#193)"}
 {"at":"2026-11-19T01:17:37Z","by":"grenudi","id":"ca6b290","project":"grenudi/ideal-agent","says":"build: ideal-knowledge-base 0.23.0 (#105)"}
 {"at":"2026-12-08T23:08:00Z","by":"grenudi","id":"ccda4cf","project":"grenudi/ideal-agent","says":"build: ideal-knowledge-base 0.36.0 (#202)"}
@@ -893,6 +920,7 @@
 {"at":"2026-12-02T11:29:37Z","by":"grenudi","id":"de1ce54","project":"grenudi/ideal-agent","says":"feat(programmer): a review runs shell-logic; a new logic script is a finding (0.3.78) (#141)"}
 {"at":"2026-12-09T12:40:56Z","by":"b-ae-rml--builder--argenv--releases-made-locally.f67914","id":"e019eea","project":"grenudi/ideal-agent","says":"chore(release): 0.3.116 - land makes a release-plz repository's release here (#220)"}
 {"at":"2026-12-02T10:49:28Z","by":"grenudi","id":"e3613e8","project":"grenudi/ideal-agent","says":"docs(backlog): the author approved the daily drift round's schedule (#138)"}
+{"at":"2026-12-11T10:04:07Z","by":"grenudi","id":"e36a7fa","project":"grenudi/ideal-agent","says":"build: ideal-knowledge-base 0.38.1 (#231)"}
 {"at":"2026-11-17T16:25:25Z","by":"grenudi","id":"e4f3146","project":"grenudi/ideal-agent","says":"feat: role health is the patrol's: read-weight's struggled with (plugin 0.3.9) (#40)"}
 {"at":"2026-11-18T02:40:27Z","by":"grenudi","id":"e626cca","project":"grenudi/ideal-agent","says":"docs: a launched builder or research lead sends its report as a message (plugin 0.3.30) (#65)"}
 {"at":"2026-11-17T15:33:07Z","by":"grenudi","id":"e654280","project":"grenudi/ideal-agent","says":"feat: a neutral start - agent-env instead of . oco-work (plugin 0.3.1) (#29)"}
@@ -925,6 +953,7 @@
 {"at":"2026-11-17T14:40:26Z","by":"github-actions[bot]","id":"062d589","project":"grenudi/ideal-knowledge-base","says":"chore: release main (#21)"}
 {"at":"2026-11-17T20:17:48Z","by":"github-actions[bot]","id":"0ae6dbe","project":"grenudi/ideal-knowledge-base","says":"chore: release main (#61)"}
 {"at":"2026-11-17T16:15:15Z","by":"github-actions[bot]","id":"0b45170","project":"grenudi/ideal-knowledge-base","says":"chore: release main (#42)"}
+{"at":"2026-12-11T09:15:53Z","by":"grenudi","id":"0c460d5","project":"grenudi/ideal-knowledge-base","says":"fix(ikb): stop calling tad render; ikb's committed table pages go (#177)"}
 {"at":"2026-11-17T15:46:46Z","by":"github-actions[bot]","id":"0d675ca","project":"grenudi/ideal-knowledge-base","says":"chore: release main (#33)"}
 {"at":"2026-11-17T20:21:49Z","by":"grenudi","id":"0ec1a08","project":"grenudi/ideal-knowledge-base","says":"feat: ikb: blocked_by in the generic backlog; waits not empty; next shows blocked_on (#62)"}
 {"at":"2026-11-17T17:34:50Z","by":"github-actions[bot]","id":"0fee4f1","project":"grenudi/ideal-knowledge-base","says":"chore: release main (#47)"}
@@ -939,6 +968,7 @@
 {"at":"2026-11-17T17:41:46Z","by":"github-actions[bot]","id":"1cafef6","project":"grenudi/ideal-knowledge-base","says":"chore: release main (#51)"}
 {"at":"2026-12-09T14:01:41Z","by":"grenudi","id":"1e64244","project":"grenudi/ideal-knowledge-base","says":"chore: records (#171)"}
 {"at":"2026-12-02T13:40:39Z","by":"grenudi","id":"1fcc3bf","project":"grenudi/ideal-knowledge-base","says":"fix: check-licences.sh takes the licence texts and REUSE.toml as covered (#119)"}
+{"at":"2026-12-11T10:29:05Z","by":"grenudi","id":"2027dd3","project":"grenudi/ideal-knowledge-base","says":"build: tad 0.17.0; ikb's records and queries laid out by tad fmt (#179)"}
 {"at":"2026-11-20T00:08:20Z","by":"grenudi","id":"20a8742","project":"grenudi/ideal-knowledge-base","says":"feat: an upstream item's file lives under upstream/; AGENTS says where a series goes (#103)"}
 {"at":"2026-11-18T14:51:11Z","by":"grenudi","id":"230aa6d","project":"grenudi/ideal-knowledge-base","says":"feat: feat: a source serves its slice from a folder (#! from = DIR/) (#81)"}
 {"at":"2026-11-17T17:18:48Z","by":"grenudi","id":"2700beb","project":"grenudi/ideal-knowledge-base","says":"docs: ikb: research and decision - a commons base plus one open base per unit (#43)"}
@@ -958,12 +988,15 @@
 {"at":"2026-12-09T14:57:37Z","by":"grenudi","id":"3c9b30d","project":"grenudi/ideal-knowledge-base","says":"chore: LICENSE (#172)"}
 {"at":"2026-12-02T13:35:58Z","by":"github-actions[bot]","id":"3ce13be","project":"grenudi/ideal-knowledge-base","says":"chore: release main (#118)"}
 {"at":"2026-11-19T01:15:10Z","by":"github-actions[bot]","id":"3d48fb8","project":"grenudi/ideal-knowledge-base","says":"chore: release main (#99)"}
+{"at":"2026-12-11T00:26:18Z","by":"grenudi","id":"3d49686","project":"grenudi/ideal-knowledge-base","says":"fix(ikb): an upstream item's --file may be a file, and nothing is made outside the repository (#173)"}
 {"at":"2026-11-17T14:51:08Z","by":"github-actions[bot]","id":"3dc496f","project":"grenudi/ideal-knowledge-base","says":"chore: release main (#23)"}
+{"at":"2026-12-11T00:29:37Z","by":"github-actions[bot]","id":"3e58c35","project":"grenudi/ideal-knowledge-base","says":"chore: release main (#174)"}
 {"at":"2026-12-02T12:48:08Z","by":"grenudi","id":"4191087","project":"grenudi/ideal-knowledge-base","says":"feat: ikb turn, the author's turns as said in a generic turns table (#114)"}
 {"at":"2026-12-09T00:41:54Z","by":"builder--ideal-agent--checks-declared-once.85799d","id":"422ac4a","project":"grenudi/ideal-knowledge-base","says":"ci: the checks declared once, in make land-check; one shallow workflow calls it (#154)"}
 {"at":"2026-11-17T16:03:07Z","by":"grenudi","id":"42438f3","project":"grenudi/ideal-knowledge-base","says":"fix: ikb: the installer pins ikb 0.3.1 (0.4.0 was a wrong guess) (#37)"}
 {"at":"2026-11-17T11:49:27Z","by":"grenudi","id":"42b4fd0","project":"grenudi/ideal-knowledge-base","says":"docs: the weekly pin job moves grenudi/ideal-agent too, its second follower (#10)"}
 {"at":"2026-11-17T15:02:47Z","by":"grenudi","id":"42c52b9","project":"grenudi/ideal-knowledge-base","says":"fix: ikb: the installer pins ikb 0.2.0 (#26)"}
+{"at":"2026-12-11T10:31:56Z","by":"grenudi","id":"42c5c40","project":"grenudi/ideal-knowledge-base","says":"feat: bases lay out their .sql with tad fmt; ikb's come laid out (tad 0.17.0) (#180)"}
 {"at":"2026-11-17T12:08:07Z","by":"github-actions[bot]","id":"4571b0c","project":"grenudi/ideal-knowledge-base","says":"chore(main): release 0.4.0 (#12)"}
 {"at":"2026-12-03T00:47:35Z","by":"grenudi","id":"4bb63b0","project":"grenudi/ideal-knowledge-base","says":"feat: the generic block says an observed value carries its age and source (#127)"}
 {"at":"2026-12-07T22:51:41Z","by":"grenudi","id":"4dfcdb3","project":"grenudi/ideal-knowledge-base","says":"docs: upstream item render-off-by-key, a tad.toml key to skip tad render, drafted (#141)"}
@@ -1003,8 +1036,10 @@
 {"at":"2026-11-23T18:34:09Z","by":"grenudi","id":"7ba5936","project":"grenudi/ideal-knowledge-base","says":"docs: record ready-unranked-first (#110)"}
 {"at":"2026-11-17T22:58:46Z","by":"grenudi","id":"7c77b9f","project":"grenudi/ideal-knowledge-base","says":"docs: ikb: hardware as a generic part waits for a second domain (#65)"}
 {"at":"2026-11-17T15:56:08Z","by":"grenudi","id":"7caa0d1","project":"grenudi/ideal-knowledge-base","says":"fix: ikb: the installer pins ikb 0.4.0 (#35)"}
+{"at":"2026-12-11T09:18:26Z","by":"github-actions[bot]","id":"7d7b9f5","project":"grenudi/ideal-knowledge-base","says":"chore: release main (#178)"}
 {"at":"2026-11-18T08:56:04Z","by":"grenudi","id":"7f2661e","project":"grenudi/ideal-knowledge-base","says":"fix: ikb: the installer pins ikb 0.6.1 (#68)"}
 {"at":"2026-11-17T12:11:06Z","by":"grenudi","id":"812dc8e","project":"grenudi/ideal-knowledge-base","says":"fix: the pin job leaves a base that refuses a release as its main has it (#13)"}
+{"at":"2026-12-11T10:34:25Z","by":"github-actions[bot]","id":"820e7ac","project":"grenudi/ideal-knowledge-base","says":"chore: release main (#181)"}
 {"at":"2026-11-17T17:37:20Z","by":"grenudi","id":"8572af4","project":"grenudi/ideal-knowledge-base","says":"fix: ikb: set and remove are listed in the help, the man page and the completions (#48)"}
 {"at":"2026-12-07T23:25:21Z","by":"grenudi","id":"86fffc9","project":"grenudi/ideal-knowledge-base","says":"docs: upstream item render-off-by-key is with tad-engine's builder (#142)"}
 {"at":"2026-11-17T12:07:28Z","by":"grenudi","id":"8775b40","project":"grenudi/ideal-knowledge-base","says":"feat: briefs first: every record has a one-line brief, answers give briefs (#11)"}
@@ -1037,6 +1072,7 @@
 {"at":"2026-11-17T12:14:07Z","by":"grenudi","id":"acc6558","project":"grenudi/ideal-knowledge-base","says":"fix: a release is tagged only once every follower answers with main laid over it (#16)"}
 {"at":"2026-11-18T15:11:20Z","by":"github-actions[bot]","id":"ace1791","project":"grenudi/ideal-knowledge-base","says":"chore: release main (#86)"}
 {"at":"2026-11-17T16:10:29Z","by":"grenudi","id":"ad8bfdb","project":"grenudi/ideal-knowledge-base","says":"feat: ikb: IKB.md is not kept; ikb page only prints (#39)"}
+{"at":"2026-12-11T00:33:19Z","by":"grenudi","id":"b1a2496","project":"grenudi/ideal-knowledge-base","says":"feat: an upstream item's --file is any path in the repository, never research/ (#175)"}
 {"at":"2026-11-17T17:34:08Z","by":"grenudi","id":"b29fe99","project":"grenudi/ideal-knowledge-base","says":"fix: ikb: the installer pins ikb 0.5.0 (#46)"}
 {"at":"2026-12-03T14:24:40Z","by":"grenudi","id":"b2eb0ae","project":"grenudi/ideal-knowledge-base","says":"docs: backlog things-and-answers and the author's turn that opened it (#132)"}
 {"at":"2026-11-17T17:53:43Z","by":"github-actions[bot]","id":"b2fe7db","project":"grenudi/ideal-knowledge-base","says":"chore: release main (#55)"}
@@ -1078,6 +1114,7 @@
 {"at":"2026-11-18T12:23:33Z","by":"grenudi","id":"e97339d","project":"grenudi/ideal-knowledge-base","says":"feat: feat: decisions superseded or amended, scoped, tracked; tad q decided (#72)"}
 {"at":"2026-11-17T14:36:26Z","by":"grenudi","id":"eb51545","project":"grenudi/ideal-knowledge-base","says":"feat: ikb 0.1: record into a base by commands read from its own records (#20)"}
 {"at":"2026-12-03T00:48:53Z","by":"github-actions[bot]","id":"ec39f31","project":"grenudi/ideal-knowledge-base","says":"chore: release main (#128)"}
+{"at":"2026-12-11T00:36:00Z","by":"github-actions[bot]","id":"ec42765","project":"grenudi/ideal-knowledge-base","says":"chore: release main (#176)"}
 {"at":"2026-11-17T17:57:25Z","by":"grenudi","id":"ee1c2bf","project":"grenudi/ideal-knowledge-base","says":"fix: ikb: the installer pins ikb 0.5.2 (#56)"}
 {"at":"2026-12-08T23:10:58Z","by":"github-actions[bot]","id":"f06d19f","project":"grenudi/ideal-knowledge-base","says":"chore: release main (#153)"}
 {"at":"2026-12-09T13:17:48Z","by":"github-actions[bot]","id":"f0d8981","project":"grenudi/ideal-knowledge-base","says":"chore: release main (#164)"}
@@ -1166,6 +1203,7 @@
 {"at":"2026-12-07T15:03:43Z","by":"grenudi","id":"557cd93","project":"linux-phone-oco/device-template","says":"build: ideal-knowledge-base 0.34.0 (#56)"}
 {"at":"2026-11-18T13:17:11Z","by":"grenudi","id":"5640e3e","project":"linux-phone-oco/device-template","says":"docs(agents): the owner is named by role, orchestration (#20)"}
 {"at":"2026-11-17T20:09:29Z","by":"grenudi","id":"6344ce8","project":"linux-phone-oco/device-template","says":"feat: device base: a wait names its item (blocked_by) and clears itself when it is done (#9)"}
+{"at":"2026-12-11T05:03:36Z","by":"grenudi","id":"669e3fb","project":"linux-phone-oco/device-template","says":"build: ideal-knowledge-base 0.38.0 (#64)"}
 {"at":"2026-12-02T14:01:41Z","by":"grenudi","id":"6bba076","project":"linux-phone-oco/device-template","says":"build: ideal-knowledge-base 0.30.0 (#48)"}
 {"at":"2026-12-08T23:08:36Z","by":"grenudi","id":"6c4bbe3","project":"linux-phone-oco/device-template","says":"build: ideal-knowledge-base 0.36.0 (#59)"}
 {"at":"2026-11-17T17:24:29Z","by":"grenudi","id":"6d71593","project":"linux-phone-oco/device-template","says":"feat: device base: each device has its own tad base, following idealkb, with parts (#4)"}
@@ -1173,10 +1211,12 @@
 {"at":"2026-11-17T19:58:18Z","by":"grenudi","id":"735c4c1","project":"linux-phone-oco/device-template","says":"chore: tad 0.7.1 (#8)"}
 {"at":"2026-11-18T13:51:45Z","by":"grenudi","id":"78fb062","project":"linux-phone-oco/device-template","says":"build: ideal-knowledge-base 0.15.0 (#22)"}
 {"at":"2026-11-18T12:37:41Z","by":"grenudi","id":"7a49c83","project":"linux-phone-oco/device-template","says":"build: ideal-knowledge-base 0.14.0 (#17)"}
+{"at":"2026-12-11T10:04:48Z","by":"grenudi","id":"801f6ab","project":"linux-phone-oco/device-template","says":"build: ideal-knowledge-base 0.38.1 (#65)"}
 {"at":"2026-11-20T22:01:22Z","by":"grenudi","id":"80349c8","project":"linux-phone-oco/device-template","says":"build: ideal-knowledge-base 0.25.0 (#39)"}
 {"at":"2026-12-03T14:31:27Z","by":"grenudi","id":"82841a9","project":"linux-phone-oco/device-template","says":"feat: the tables for things and their answers, as idealkb's next release lays them (#52)"}
 {"at":"2026-11-17T02:05:19Z","by":"grenudi","id":"84cb9ca","project":"linux-phone-oco/device-template","says":"feat: The device template: a new phone's lab is a new device.toml (#1)"}
 {"at":"2026-11-16T23:55:39Z","by":"lab-agent-session","id":"8642359","project":"linux-phone-oco/device-template","says":"feat: The device template: a new phone's lab is a new device.toml"}
+{"at":"2026-12-11T11:06:18Z","by":"grenudi","id":"89578bf","project":"linux-phone-oco/device-template","says":"build: ideal-knowledge-base 0.39.0 (#66)"}
 {"at":"2026-11-18T12:24:22Z","by":"grenudi","id":"8a5da2a","project":"linux-phone-oco/device-template","says":"feat: feat: decisions say what they supersede, amend, bind and are tracked by (#15)"}
 {"at":"2026-12-07T05:26:14Z","by":"grenudi","id":"90b82f5","project":"linux-phone-oco/device-template","says":"build: tad 0.8.0 (#54)"}
 {"at":"2026-12-09T12:27:20Z","by":"grenudi","id":"a67192e","project":"linux-phone-oco/device-template","says":"docs: AGENTS.md Owner line gives the owner's session title (#61)"}
@@ -1513,6 +1553,7 @@
 {"at":"2026-11-17T21:23:30Z","by":"grenudi","id":"3d185e7","project":"linux-phone-oco/docs","says":"docs(lab-tools): bringup-pin-and-hooks done, decision and log (#373)"}
 {"at":"2026-11-28T06:54:40Z","by":"grenudi","id":"3d3df2a","project":"linux-phone-oco/docs","says":"docs(lab-tools): osfact-receiver-job-control done, released as osfact 0.1.2 (#994)"}
 {"at":"2026-11-11T16:44:33Z","by":"grenudi","id":"3d67245","project":"linux-phone-oco/docs","says":"docs: the tables declared as data, for tad in Rust (#60)"}
+{"at":"2026-12-11T11:05:12Z","by":"grenudi","id":"3dd2440","project":"linux-phone-oco/docs","says":"build: ideal-knowledge-base 0.39.0 (#1325)"}
 {"at":"2026-11-28T02:10:11Z","by":"grenudi","id":"3dee901","project":"linux-phone-oco/docs","says":"docs: record osfact pack writes the RAM root plan (lab-tools #483) (#975)"}
 {"at":"2026-12-01T08:03:01Z","by":"grenudi","id":"3e37585","project":"linux-phone-oco/docs","says":"docs: a keeper stops its own background tasks before its report (#1123)"}
 {"at":"2026-12-09T11:34:32Z","by":"github-actions[bot]","id":"3e3986d","project":"linux-phone-oco/docs","says":"chore(main): release 0.22.0 (#1205)"}
@@ -1759,6 +1800,7 @@
 {"at":"2026-11-18T12:36:16Z","by":"grenudi","id":"6c8706c","project":"linux-phone-oco/docs","says":"chore(backlog): queue idealkb 0.14.0 bumps for device-template, surya-lab and walleye (#466)"}
 {"at":"2026-12-09T10:33:57Z","by":"b-lt--builder--lab-tools--checks-declared-once.c77754","id":"6ca1216","project":"linux-phone-oco/docs","says":"docs: rows - the devlab-cross row is a duplicate; the osfact-scripts pin 404 is filed (#1306)"}
 {"at":"2026-11-30T02:32:21Z","by":"grenudi","id":"6cb8dc1","project":"linux-phone-oco/docs","says":"docs: a lab-tools release goes public only once its assets serve (#1064)"}
+{"at":"2026-12-11T10:03:36Z","by":"grenudi","id":"6d06405","project":"linux-phone-oco/docs","says":"build: ideal-knowledge-base 0.38.1 (#1324)"}
 {"at":"2026-12-01T01:20:47Z","by":"grenudi","id":"6d25f0b","project":"linux-phone-oco/docs","says":"docs: osfact check form is said - item done, decision, research, log (#1109)"}
 {"at":"2026-11-17T10:37:21Z","by":"grenudi","id":"6d85dd7","project":"linux-phone-oco/docs","says":"docs: The agent specifics in their own folder: ideal-agent-linux-phone-oco/ (#171)"}
 {"at":"2026-11-17T13:43:46Z","by":"grenudi","id":"6d9f67d","project":"linux-phone-oco/docs","says":"docs: the way back measured: idle, through a suspend entry, in the hanging cycle (#207)"}
@@ -2389,6 +2431,7 @@
 {"at":"2026-11-23T04:31:10Z","by":"grenudi","id":"e46c1c8","project":"linux-phone-oco/docs","says":"docs: upstream-item rows for six walleye series and three surya commits (#758)"}
 {"at":"2026-11-11T00:15:22Z","by":"grenudi","id":"e4aedd8","project":"linux-phone-oco/docs","says":"feat(data): the idea of Linux Phones in Russian (#50)"}
 {"at":"2026-11-17T17:36:55Z","by":"grenudi","id":"e4ceeeb","project":"linux-phone-oco/docs","says":"docs: floor-aoss-knobs - the channel opens, the sends are not acked (keeper-9) (#276)"}
+{"at":"2026-12-11T01:03:53Z","by":"grenudi","id":"e4e0030","project":"linux-phone-oco/docs","says":"build: ideal-knowledge-base 0.38.0 (#1323)"}
 {"at":"2026-11-19T01:08:46Z","by":"grenudi","id":"e527c24","project":"linux-phone-oco/docs","says":"docs: the author keeps existing shell as it is; shell-past-glue-into-rust closed (#587)"}
 {"at":"2026-12-01T14:17:54Z","by":"grenudi","id":"e531d77","project":"linux-phone-oco/docs","says":"docs: osfact-image-says-its-composition done; lift of the composed-base check queued (#1140)"}
 {"at":"2026-11-17T16:05:16Z","by":"grenudi","id":"e55ac2e","project":"linux-phone-oco/docs","says":"feat: docs follows idealkb 0.8.4: an agent starts with ikb --help and ikb help RECORD (#238)"}
@@ -2561,6 +2604,7 @@
 {"at":"2026-12-02T02:28:42Z","by":"grenudi","id":"04156f8","project":"linux-phone-oco/google-walleye-lab","says":"walleye: proven-1-health procedure runs the lab's health checks on proven/1 (#1749)"}
 {"at":"2026-11-27T21:34:32Z","by":"grenudi","id":"041d089","project":"linux-phone-oco/google-walleye-lab","says":"builder/modem image sysrq b (#1326)"}
 {"at":"2026-11-19T23:56:37Z","by":"grenudi","id":"042fb5f","project":"linux-phone-oco/google-walleye-lab","says":"walleye: splash region dts, image B-s5 and its dtb test (item walleye-display-splash-region-dts) (#632)"}
+{"at":"2026-12-11T11:13:59Z","by":"grenudi","id":"04456db","project":"linux-phone-oco/google-walleye-lab","says":"build: ideal-knowledge-base 0.39.0 (#1918)"}
 {"at":"2026-11-19T12:07:45Z","by":"grenudi","id":"044d1f2","project":"linux-phone-oco/google-walleye-lab","says":"walleye: the attended runner is lpoco-bringup attended (tag lpoco-v0.28.3); programs corrected (#422)"}
 {"at":"2026-11-23T18:45:07Z","by":"grenudi","id":"045f3ec","project":"linux-phone-oco/google-walleye-lab","says":"walleye: Android's watchdog driver and dts read from the reference tree; fix steps queued (#916)"}
 {"at":"2026-11-27T06:26:18Z","by":"grenudi","id":"047b81c","project":"linux-phone-oco/google-walleye-lab","says":"walleye: modem image - try rmtfs on libudev-zero before patching its source (#1259)"}
@@ -3507,6 +3551,7 @@
 {"at":"2026-11-29T18:31:46Z","by":"grenudi","id":"8ab9978","project":"linux-phone-oco/google-walleye-lab","says":"walleye: rank the kernel-organisation order, board topic first (#1486)"}
 {"at":"2026-11-18T04:37:00Z","by":"grenudi","id":"8afe076","project":"linux-phone-oco/google-walleye-lab","says":"walleye: a controlled repeat of vf2 and vf4 with the same watching (phone item) (#136)"}
 {"at":"2026-11-18T23:01:59Z","by":"grenudi","id":"8b04e7c","project":"linux-phone-oco/google-walleye-lab","says":"walleye: the z18 item closed (premise falsified) (#319)"}
+{"at":"2026-12-11T05:10:42Z","by":"grenudi","id":"8b2b8f6","project":"linux-phone-oco/google-walleye-lab","says":"build: ideal-knowledge-base 0.38.0 (#1915)"}
 {"at":"2026-11-22T19:34:57Z","by":"grenudi","id":"8b46903","project":"linux-phone-oco/google-walleye-lab","says":"walleye builder getty on the glass (#720)"}
 {"at":"2026-11-24T00:01:44Z","by":"grenudi","id":"8b5a3aa","project":"linux-phone-oco/google-walleye-lab","says":"walleye: the ramped UFS try's go reopened with outcomes after the pin was read: one run (#976)"}
 {"at":"2026-11-30T03:22:20Z","by":"grenudi","id":"8b7af3e","project":"linux-phone-oco/google-walleye-lab","says":"walleye: the receiver-wait test is timing-dependent too, queued for the fake clock (#1532)"}
@@ -3804,6 +3849,7 @@
 {"at":"2026-11-18T04:14:09Z","by":"grenudi","id":"b56388e","project":"linux-phone-oco/google-walleye-lab","says":"walleye: vf3 built - gadget first, progressive dump, host poller; try queued (#131)"}
 {"at":"2026-12-02T07:49:25Z","by":"grenudi","id":"b56c006","project":"linux-phone-oco/google-walleye-lab","says":"walleye: the proven/1 root's own health suite reports on the phone (run 26) (#1764)"}
 {"at":"2026-11-19T17:44:16Z","by":"grenudi","id":"b57fde3","project":"linux-phone-oco/google-walleye-lab","says":"walleye: the PMIC program ends with the phone on Android, however it stops (#540)"}
+{"at":"2026-12-11T05:14:36Z","by":"grenudi","id":"b595805","project":"linux-phone-oco/google-walleye-lab","says":"docs: lore watch 2026-12-11, ufs-qcom multi gear v3 (#1916)"}
 {"at":"2026-11-23T09:12:59Z","by":"grenudi","id":"b5a7869","project":"linux-phone-oco/google-walleye-lab","says":"walleye: the attended pin made one pin, queued behind the phone path, orchestration's request (#808)"}
 {"at":"2026-11-17T20:53:39Z","by":"grenudi","id":"b5aca68","project":"linux-phone-oco/google-walleye-lab","says":"walleye: vendor-gadget-m1, the mass-storage log window, and its host reader (#42)"}
 {"at":"2026-11-26T04:18:31Z","by":"grenudi","id":"b5c22be","project":"linux-phone-oco/google-walleye-lab","says":"walleye: step groups item read against v0.46.1, not built: the library way back is systemctl reboot (#1162)"}
@@ -4264,6 +4310,7 @@
 {"at":"2026-11-19T13:15:19Z","by":"grenudi","id":"f1be6d0","project":"linux-phone-oco/google-walleye-lab","says":"walleye: procedures in one shape queued (procedures/NAME.rs, steps crate); programs follow it (#450)"}
 {"at":"2026-11-30T02:05:20Z","by":"grenudi","id":"f1c7b4c","project":"linux-phone-oco/google-walleye-lab","says":"walleye: the author's yes - test images get their own ssh key (#1524)"}
 {"at":"2026-11-18T13:13:06Z","by":"grenudi","id":"f1f5ef9","project":"linux-phone-oco/google-walleye-lab","says":"walleye: AGENTS.md names its owner session (#223)"}
+{"at":"2026-12-11T10:12:39Z","by":"grenudi","id":"f203c7f","project":"linux-phone-oco/google-walleye-lab","says":"build: ideal-knowledge-base 0.38.1 (#1917)"}
 {"at":"2026-11-24T14:36:05Z","by":"grenudi","id":"f236412","project":"linux-phone-oco/google-walleye-lab","says":"docs(walleye): one read-only Android visit (gpt hash, vendor firmware, unmounted fsck) (#1021)"}
 {"at":"2026-11-28T22:10:17Z","by":"grenudi","id":"f28dba8","project":"linux-phone-oco/google-walleye-lab","says":"walleye: osfact check 13 cut into four timed steps, clk_summary last (#1459)"}
 {"at":"2026-11-20T00:20:43Z","by":"grenudi","id":"f2a0f91","project":"linux-phone-oco/google-walleye-lab","says":"walleye: splash try B-s5 - all three signs stay (item walleye-display-splash-try) (#642)"}
@@ -5309,6 +5356,7 @@
 {"at":"2026-11-20T00:08:31Z","by":"grenudi","id":"4bb7758","project":"linux-phone-oco/surya-lab","says":"feat: Makefile target land-regen so land rebases by itself (#466)"}
 {"at":"2026-11-18T08:41:40Z","by":"grenudi","id":"4c47fe1","project":"linux-phone-oco/surya-lab","says":"surya: CTS pull-down dtb try hung the phone; research, backlog note, session log (#186)"}
 {"at":"2026-11-17T04:21:09Z","by":"grenudi","id":"4c54945","project":"linux-phone-oco/surya-lab","says":"docs: Microphone research: which reset question each note answered (#97)"}
+{"at":"2026-12-11T11:06:55Z","by":"grenudi","id":"4cede50","project":"linux-phone-oco/surya-lab","says":"build: ideal-knowledge-base 0.39.0 (#496)"}
 {"at":"2026-11-18T23:55:08Z","by":"grenudi","id":"4cf9b42","project":"linux-phone-oco/surya-lab","says":"surya: clk.c:1047 is stable on calls2+ (gcc build), absent on calls+ (clang+LTO) (#322)"}
 {"at":"2026-11-16T14:53:02Z","by":"grenudi","id":"4d0335f","project":"linux-phone-oco/surya-lab","says":"chore: a mark: the latest runs are observed, as runs - no longer gathered here (#68)"}
 {"at":"2026-11-18T13:05:05Z","by":"grenudi","id":"4d2c0e2","project":"linux-phone-oco/surya-lab","says":"surya: probe backlog note corrected (#229)"}
@@ -5471,6 +5519,7 @@
 {"at":"2026-11-11T15:11:14Z","by":"grenudi","id":"9964e65","project":"linux-phone-oco/surya-lab","says":"data: the modem - a wrong theory corrected; the transfer options remain the lead (#63)"}
 {"at":"2026-11-11T12:38:12Z","by":"grenudi","id":"9a10bf2","project":"linux-phone-oco/surya-lab","says":"data: the lab's decisions say which steps they are about (#56)"}
 {"at":"2026-11-18T19:22:35Z","by":"grenudi","id":"9a2a169","project":"linux-phone-oco/surya-lab","says":"surya: the kept kernel carries the PMIC watchdog (the real fix); the rule is a marked workaround (#281)"}
+{"at":"2026-12-11T05:04:15Z","by":"grenudi","id":"9b0e329","project":"linux-phone-oco/surya-lab","says":"build: ideal-knowledge-base 0.38.0 (#494)"}
 {"at":"2026-11-19T14:57:26Z","by":"grenudi","id":"9b8b2fe","project":"linux-phone-oco/surya-lab","says":"surya: research - a trace that survives a calls4 hang (#429)"}
 {"at":"2026-11-19T04:19:25Z","by":"grenudi","id":"9c10f3c","project":"linux-phone-oco/surya-lab","says":"surya: step checks - write them, programmer review, claim from one run (#347)"}
 {"at":"2026-11-19T13:52:26Z","by":"grenudi","id":"9c3da11","project":"linux-phone-oco/surya-lab","says":"surya: calls4 boots without arming the PMIC watchdog (unattended try, proven) (#409)"}
@@ -5607,6 +5656,7 @@
 {"at":"2026-11-17T13:18:06Z","by":"grenudi","id":"dd13a05","project":"linux-phone-oco/surya-lab","says":"feat(health): call-echo and SMS self-test skip 'no SIM card' (before the day is marked) (#123)"}
 {"at":"2026-11-10T02:30:13Z","by":"grenudi","id":"de63990","project":"linux-phone-oco/surya-lab","says":"feat: provision a freshly flashed phone - Firefox and the standard packages over the PC's connection (#11)"}
 {"at":"2026-11-11T00:44:09Z","by":"grenudi","id":"dee5ff6","project":"linux-phone-oco/surya-lab","says":"feat(checks): more of the phone measured - Wi-Fi joined, Bluetooth hearing, the SIM, what the kernel exposes (#45)"}
+{"at":"2026-12-11T10:05:25Z","by":"grenudi","id":"e035ce3","project":"linux-phone-oco/surya-lab","says":"build: ideal-knowledge-base 0.38.1 (#495)"}
 {"at":"2026-11-17T22:26:57Z","by":"grenudi","id":"e098d86","project":"linux-phone-oco/surya-lab","says":"sleep: r4 stops sensorspd for the run and restores it; r4 armed (#154)"}
 {"at":"2026-11-17T00:31:09Z","by":"grenudi","id":"e0e623d","project":"linux-phone-oco/surya-lab","says":"docs: xiaomi-surya's own health reports, gathered (#72)"}
 {"at":"2026-11-17T01:41:25Z","by":"grenudi","id":"e176708","project":"linux-phone-oco/surya-lab","says":"docs: xiaomi-surya's own health reports, gathered (#79)"}
@@ -5874,6 +5924,7 @@
 {"at":"2026-11-16T05:47:06Z","by":"oco observe","id":"45a6b5f","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
 {"at":"2026-11-14T17:28:22Z","by":"oco observe","id":"45d56e3","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
 {"at":"2026-11-18T08:18:08Z","by":"oco observe","id":"4638bb5","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
+{"at":"2026-12-10T23:12:46Z","by":"oco observe","id":"4676f24","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
 {"at":"2026-11-15T19:04:08Z","by":"grenudi","id":"468c5c8","project":"marshall-oco/marshall-oco.github.io","record":"g-20261115-190352","says":"ci: ocoeco is taken from its newest release that has its files (#21)"}
 {"at":"2026-11-18T00:47:56Z","by":"oco observe","id":"475ed85","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
 {"at":"2026-11-15T17:33:16Z","by":"oco observe","id":"477e6f0","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
@@ -7694,6 +7745,7 @@
 {"at":"2026-11-17T10:36:33Z","by":"oco harvest","id":"945e9a6","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
 {"at":"2026-11-14T00:48:26Z","by":"oco harvest","id":"9475d13","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
 {"at":"2026-11-12T19:11:04Z","by":"grenudi","id":"94a0678","project":"open-commons-observatory/open-commons-observatory.github.io","record":"g-20261112-191047","says":"fix: the harvest's guard can rebase: proven against a staged collision (#73)"}
+{"at":"2026-12-10T22:47:02Z","by":"oco harvest","id":"94a337d","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
 {"at":"2026-11-17T02:39:28Z","by":"oco harvest","id":"94d115d","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
 {"at":"2026-11-17T14:03:04Z","by":"oco harvest","id":"9523215","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
 {"at":"2026-11-16T12:51:19Z","by":"oco harvest","id":"961b514","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
