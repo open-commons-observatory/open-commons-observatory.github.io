@@ -1753,6 +1753,7 @@
 {"at":"2026-11-18T05:01:04Z","by":"grenudi","id":"626ba5f","project":"linux-phone-oco/docs","says":"docs: release loop gone (live read-back); release-plz-one-pr queued for the split (#424)"}
 {"at":"2026-11-23T22:56:19Z","by":"grenudi","id":"6296a77","project":"linux-phone-oco/docs","says":"docs: lab-tools-builder, follow's last success read by check (lab-tools #386) (#850)"}
 {"at":"2026-11-28T09:00:58Z","by":"grenudi","id":"629f8e7","project":"linux-phone-oco/docs","says":"docs(backlog): osfact's walleye skeleton proven on the phone; osfact-enter-binds next (#998)"}
+{"at":"2026-12-11T20:48:57Z","by":"feeds","id":"62a7760","project":"linux-phone-oco/docs","says":"chore(feed): data from the scheduled feeds"}
 {"at":"2026-11-17T12:12:11Z","by":"grenudi","id":"62a7b60","project":"linux-phone-oco/docs","says":"feat: docs follows ideal-knowledge-base 0.4.0: briefs first (#190)"}
 {"at":"2026-11-17T21:13:48Z","by":"grenudi","id":"62bc890","project":"linux-phone-oco/docs","says":"docs: lab-tools lpoco-mcp-one-door done, with its decision and log (#372)"}
 {"at":"2026-11-18T20:35:57Z","by":"feeds","id":"62cd97b","project":"linux-phone-oco/docs","says":"chore(feed): data from the scheduled feeds"}
@@ -6005,6 +6006,7 @@
 {"at":"2026-11-16T00:26:43Z","by":"oco observe","id":"6171424","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
 {"at":"2026-11-15T16:18:06Z","by":"oco observe","id":"61d6bcb","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
 {"at":"2026-11-15T04:48:14Z","by":"oco observe","id":"624fbfe","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
+{"at":"2026-12-11T15:28:35Z","by":"oco observe","id":"6298e3b","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
 {"at":"2026-11-15T16:22:57Z","by":"oco observe","id":"631aeaf","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
 {"at":"2026-11-16T15:44:33Z","by":"oco observe","id":"632aea6","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
 {"at":"2026-11-14T22:18:23Z","by":"oco observe","id":"63474ee","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
@@ -7538,6 +7540,7 @@
 {"at":"2026-12-06T20:35:08Z","by":"oco harvest","id":"5f50a6a","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
 {"at":"2026-11-17T04:20:10Z","by":"oco harvest","id":"5f93001","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
 {"at":"2026-11-13T17:35:29Z","by":"oco harvest","id":"6026128","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
+{"at":"2026-12-11T15:09:53Z","by":"oco harvest","id":"60b7a5f","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
 {"at":"2026-11-17T03:50:54Z","by":"oco harvest","id":"60bc989","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
 {"at":"2026-11-17T11:54:23Z","by":"oco harvest","id":"60cf8d4","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
 {"at":"2026-11-10T19:38:58Z","by":"grenudi","id":"60f29de","project":"open-commons-observatory/open-commons-observatory.github.io","says":"chore/gathered on oco data (#24)"}

@@ -50,6 +50,7 @@
 {"id":"v1.2.0","link":"https://github.com/creation-guidelines/software-engineering-canon/releases/tag/v1.2.0","name":"v1.2.0","project":"creation-guidelines/software-engineering-canon","published":"2026-10-27"}
 {"id":"v1.2.1","link":"https://github.com/creation-guidelines/software-engineering-canon/releases/tag/v1.2.1","name":"v1.2.1","project":"creation-guidelines/software-engineering-canon","published":"2026-10-27"}
 {"id":"v1.3.0","link":"https://github.com/creation-guidelines/software-engineering-canon/releases/tag/v1.3.0","name":"v1.3.0","project":"creation-guidelines/software-engineering-canon","published":"2026-10-28"}
+{"id":"sql-formatter-v15.10.0","link":"https://github.com/creation-guidelines/tad-engine/releases/tag/sql-formatter-v15.10.0","name":"sql-formatter 15.10.0 for tad fmt","project":"creation-guidelines/tad-engine","published":"2026-12-11"}
 {"id":"tad-v0.1.0","link":"https://github.com/creation-guidelines/tad-engine/releases/tag/tad-v0.1.0","name":"tad-v0.1.0","project":"creation-guidelines/tad-engine","published":"2026-11-11"}
 {"id":"tad-v0.10.0","link":"https://github.com/creation-guidelines/tad-engine/releases/tag/tad-v0.10.0","name":"tad: v0.10.0","project":"creation-guidelines/tad-engine","published":"2026-12-08"}
 {"id":"tad-v0.10.1","link":"https://github.com/creation-guidelines/tad-engine/releases/tag/tad-v0.10.1","name":"tad: v0.10.1","project":"creation-guidelines/tad-engine","published":"2026-12-09"}
@@ -57,6 +58,10 @@
 {"id":"tad-v0.12.0","link":"https://github.com/creation-guidelines/tad-engine/releases/tag/tad-v0.12.0","name":"tad: v0.12.0","project":"creation-guidelines/tad-engine","published":"2026-12-09"}
 {"id":"tad-v0.13.0","link":"https://github.com/creation-guidelines/tad-engine/releases/tag/tad-v0.13.0","name":"tad: v0.13.0","project":"creation-guidelines/tad-engine","published":"2026-12-09"}
 {"id":"tad-v0.14.0","link":"https://github.com/creation-guidelines/tad-engine/releases/tag/tad-v0.14.0","name":"tad: v0.14.0","project":"creation-guidelines/tad-engine","published":"2026-12-09"}
+{"id":"tad-v0.15.0","link":"https://github.com/creation-guidelines/tad-engine/releases/tag/tad-v0.15.0","name":"tad: v0.15.0","project":"creation-guidelines/tad-engine","published":"2026-12-11"}
+{"id":"tad-v0.16.0","link":"https://github.com/creation-guidelines/tad-engine/releases/tag/tad-v0.16.0","name":"tad: v0.16.0","project":"creation-guidelines/tad-engine","published":"2026-12-11"}
+{"id":"tad-v0.17.0","link":"https://github.com/creation-guidelines/tad-engine/releases/tag/tad-v0.17.0","name":"tad: v0.17.0","project":"creation-guidelines/tad-engine","published":"2026-12-11"}
+{"id":"tad-v0.18.0","link":"https://github.com/creation-guidelines/tad-engine/releases/tag/tad-v0.18.0","name":"tad: v0.18.0","project":"creation-guidelines/tad-engine","published":"2026-12-11"}
 {"id":"tad-v0.2.0","link":"https://github.com/creation-guidelines/tad-engine/releases/tag/tad-v0.2.0","name":"tad: v0.2.0","project":"creation-guidelines/tad-engine","published":"2026-11-11"}
 {"id":"tad-v0.3.0","link":"https://github.com/creation-guidelines/tad-engine/releases/tag/tad-v0.3.0","name":"tad: v0.3.0","project":"creation-guidelines/tad-engine","published":"2026-11-11"}
 {"id":"tad-v0.4.0","link":"https://github.com/creation-guidelines/tad-engine/releases/tag/tad-v0.4.0","name":"tad: v0.4.0","project":"creation-guidelines/tad-engine","published":"2026-11-11"}
@@ -74,14 +79,10 @@
 {"id":"ikb-v0.11.0","link":"https://github.com/grenudi/ideal-knowledge-base/releases/tag/ikb-v0.11.0","name":"ikb: v0.11.0","project":"grenudi/ideal-knowledge-base","published":"2026-12-08"}
 {"id":"ikb-v0.11.1","link":"https://github.com/grenudi/ideal-knowledge-base/releases/tag/ikb-v0.11.1","name":"ikb: v0.11.1","project":"grenudi/ideal-knowledge-base","published":"2026-12-09"}
 {"id":"ikb-v0.12.0","link":"https://github.com/grenudi/ideal-knowledge-base/releases/tag/ikb-v0.12.0","name":"ikb: v0.12.0","project":"grenudi/ideal-knowledge-base","published":"2026-12-09"}
-{"id":"ikb-v0.7.0","link":"https://github.com/grenudi/ideal-knowledge-base/releases/tag/ikb-v0.7.0","name":"ikb: v0.7.0","project":"grenudi/ideal-knowledge-base","published":"2026-12-02"}
-{"id":"ikb-v0.8.0","link":"https://github.com/grenudi/ideal-knowledge-base/releases/tag/ikb-v0.8.0","name":"ikb: v0.8.0","project":"grenudi/ideal-knowledge-base","published":"2026-12-02"}
+{"id":"ikb-v0.12.1","link":"https://github.com/grenudi/ideal-knowledge-base/releases/tag/ikb-v0.12.1","name":"ikb: v0.12.1","project":"grenudi/ideal-knowledge-base","published":"2026-12-11"}
+{"id":"ikb-v0.12.2","link":"https://github.com/grenudi/ideal-knowledge-base/releases/tag/ikb-v0.12.2","name":"ikb: v0.12.2","project":"grenudi/ideal-knowledge-base","published":"2026-12-11"}
 {"id":"ikb-v0.9.0","link":"https://github.com/grenudi/ideal-knowledge-base/releases/tag/ikb-v0.9.0","name":"ikb: v0.9.0","project":"grenudi/ideal-knowledge-base","published":"2026-12-07"}
 {"id":"ikb-v0.9.1","link":"https://github.com/grenudi/ideal-knowledge-base/releases/tag/ikb-v0.9.1","name":"ikb: v0.9.1","project":"grenudi/ideal-knowledge-base","published":"2026-12-07"}
-{"id":"v0.24.0","link":"https://github.com/grenudi/ideal-knowledge-base/releases/tag/v0.24.0","name":"v0.24.0","project":"grenudi/ideal-knowledge-base","published":"2026-11-19"}
-{"id":"v0.25.0","link":"https://github.com/grenudi/ideal-knowledge-base/releases/tag/v0.25.0","name":"v0.25.0","project":"grenudi/ideal-knowledge-base","published":"2026-11-20"}
-{"id":"v0.26.0","link":"https://github.com/grenudi/ideal-knowledge-base/releases/tag/v0.26.0","name":"v0.26.0","project":"grenudi/ideal-knowledge-base","published":"2026-11-23"}
-{"id":"v0.27.0","link":"https://github.com/grenudi/ideal-knowledge-base/releases/tag/v0.27.0","name":"v0.27.0","project":"grenudi/ideal-knowledge-base","published":"2026-11-24"}
 {"id":"v0.28.0","link":"https://github.com/grenudi/ideal-knowledge-base/releases/tag/v0.28.0","name":"v0.28.0","project":"grenudi/ideal-knowledge-base","published":"2026-12-02"}
 {"id":"v0.29.0","link":"https://github.com/grenudi/ideal-knowledge-base/releases/tag/v0.29.0","name":"v0.29.0","project":"grenudi/ideal-knowledge-base","published":"2026-12-02"}
 {"id":"v0.29.1","link":"https://github.com/grenudi/ideal-knowledge-base/releases/tag/v0.29.1","name":"v0.29.1","project":"grenudi/ideal-knowledge-base","published":"2026-12-02"}
@@ -100,6 +101,10 @@
 {"id":"v0.36.4","link":"https://github.com/grenudi/ideal-knowledge-base/releases/tag/v0.36.4","name":"v0.36.4","project":"grenudi/ideal-knowledge-base","published":"2026-12-09"}
 {"id":"v0.36.5","link":"https://github.com/grenudi/ideal-knowledge-base/releases/tag/v0.36.5","name":"v0.36.5","project":"grenudi/ideal-knowledge-base","published":"2026-12-09"}
 {"id":"v0.37.0","link":"https://github.com/grenudi/ideal-knowledge-base/releases/tag/v0.37.0","name":"v0.37.0","project":"grenudi/ideal-knowledge-base","published":"2026-12-09"}
+{"id":"v0.37.1","link":"https://github.com/grenudi/ideal-knowledge-base/releases/tag/v0.37.1","name":"v0.37.1","project":"grenudi/ideal-knowledge-base","published":"2026-12-11"}
+{"id":"v0.38.0","link":"https://github.com/grenudi/ideal-knowledge-base/releases/tag/v0.38.0","name":"v0.38.0","project":"grenudi/ideal-knowledge-base","published":"2026-12-11"}
+{"id":"v0.38.1","link":"https://github.com/grenudi/ideal-knowledge-base/releases/tag/v0.38.1","name":"v0.38.1","project":"grenudi/ideal-knowledge-base","published":"2026-12-11"}
+{"id":"v0.39.0","link":"https://github.com/grenudi/ideal-knowledge-base/releases/tag/v0.39.0","name":"v0.39.0","project":"grenudi/ideal-knowledge-base","published":"2026-12-11"}
 {"id":"v0.1.0","link":"https://github.com/linux-phone-oco/docs/releases/tag/v0.1.0","name":"v0.1.0","project":"linux-phone-oco/docs","published":"2026-11-16"}
 {"id":"v0.10.0","link":"https://github.com/linux-phone-oco/docs/releases/tag/v0.10.0","name":"v0.10.0","project":"linux-phone-oco/docs","published":"2026-11-17"}
 {"id":"v0.11.0","link":"https://github.com/linux-phone-oco/docs/releases/tag/v0.11.0","name":"v0.11.0","project":"linux-phone-oco/docs","published":"2026-11-17"}
