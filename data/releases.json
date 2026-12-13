@@ -122,6 +122,7 @@
 {"id":"v0.20.0","link":"https://github.com/linux-phone-oco/docs/releases/tag/v0.20.0","name":"v0.20.0","project":"linux-phone-oco/docs","published":"2026-11-22"}
 {"id":"v0.21.0","link":"https://github.com/linux-phone-oco/docs/releases/tag/v0.21.0","name":"v0.21.0","project":"linux-phone-oco/docs","published":"2026-12-01"}
 {"id":"v0.22.0","link":"https://github.com/linux-phone-oco/docs/releases/tag/v0.22.0","name":"v0.22.0","project":"linux-phone-oco/docs","published":"2026-12-09"}
+{"id":"v0.23.0","link":"https://github.com/linux-phone-oco/docs/releases/tag/v0.23.0","name":"v0.23.0","project":"linux-phone-oco/docs","published":"2026-12-12"}
 {"id":"v0.3.0","link":"https://github.com/linux-phone-oco/docs/releases/tag/v0.3.0","name":"v0.3.0","project":"linux-phone-oco/docs","published":"2026-11-17"}
 {"id":"v0.4.0","link":"https://github.com/linux-phone-oco/docs/releases/tag/v0.4.0","name":"v0.4.0","project":"linux-phone-oco/docs","published":"2026-11-17"}
 {"id":"v0.5.0","link":"https://github.com/linux-phone-oco/docs/releases/tag/v0.5.0","name":"v0.5.0","project":"linux-phone-oco/docs","published":"2026-11-17"}
@@ -129,36 +130,36 @@
 {"id":"v0.7.0","link":"https://github.com/linux-phone-oco/docs/releases/tag/v0.7.0","name":"v0.7.0","project":"linux-phone-oco/docs","published":"2026-11-17"}
 {"id":"v0.8.0","link":"https://github.com/linux-phone-oco/docs/releases/tag/v0.8.0","name":"v0.8.0","project":"linux-phone-oco/docs","published":"2026-11-17"}
 {"id":"v0.9.0","link":"https://github.com/linux-phone-oco/docs/releases/tag/v0.9.0","name":"v0.9.0","project":"linux-phone-oco/docs","published":"2026-11-17"}
-{"id":"kept-apk-tools-static-3.0.9-r0","link":"https://github.com/linux-phone-oco/lab-tools/releases/tag/kept-apk-tools-static-3.0.9-r0","name":"apk-tools-static 3.0.9-r0 (kept copy)","project":"linux-phone-oco/lab-tools","published":"2026-12-09"}
-{"id":"lpoco-attended-v0.47.34","link":"https://github.com/linux-phone-oco/lab-tools/releases/tag/lpoco-attended-v0.47.34","name":"lpoco-attended-v0.47.34","project":"linux-phone-oco/lab-tools","published":"2026-12-09"}
-{"id":"lpoco-bringup-v0.60.2","link":"https://github.com/linux-phone-oco/lab-tools/releases/tag/lpoco-bringup-v0.60.2","name":"lpoco-bringup-v0.60.2","project":"linux-phone-oco/lab-tools","published":"2026-12-09"}
-{"id":"lpoco-bringup-v0.60.3","link":"https://github.com/linux-phone-oco/lab-tools/releases/tag/lpoco-bringup-v0.60.3","name":"lpoco-bringup-v0.60.3","project":"linux-phone-oco/lab-tools","published":"2026-12-09"}
-{"id":"lpoco-health-v0.60.2","link":"https://github.com/linux-phone-oco/lab-tools/releases/tag/lpoco-health-v0.60.2","name":"lpoco-health-v0.60.2","project":"linux-phone-oco/lab-tools","published":"2026-12-09"}
-{"id":"lpoco-health-v0.60.3","link":"https://github.com/linux-phone-oco/lab-tools/releases/tag/lpoco-health-v0.60.3","name":"lpoco-health-v0.60.3","project":"linux-phone-oco/lab-tools","published":"2026-12-09"}
-{"id":"lpoco-host-v0.60.2","link":"https://github.com/linux-phone-oco/lab-tools/releases/tag/lpoco-host-v0.60.2","name":"lpoco-host-v0.60.2","project":"linux-phone-oco/lab-tools","published":"2026-12-09"}
-{"id":"lpoco-host-v0.60.3","link":"https://github.com/linux-phone-oco/lab-tools/releases/tag/lpoco-host-v0.60.3","name":"lpoco-host-v0.60.3","project":"linux-phone-oco/lab-tools","published":"2026-12-09"}
+{"id":"lpoco-attended-v0.47.35","link":"https://github.com/linux-phone-oco/lab-tools/releases/tag/lpoco-attended-v0.47.35","name":"lpoco-attended-v0.47.35","project":"linux-phone-oco/lab-tools","published":"2026-12-12"}
+{"id":"lpoco-attended-v0.47.36","link":"https://github.com/linux-phone-oco/lab-tools/releases/tag/lpoco-attended-v0.47.36","name":"lpoco-attended-v0.47.36","project":"linux-phone-oco/lab-tools","published":"2026-12-12"}
+{"id":"lpoco-bringup-v0.60.4","link":"https://github.com/linux-phone-oco/lab-tools/releases/tag/lpoco-bringup-v0.60.4","name":"lpoco-bringup-v0.60.4","project":"linux-phone-oco/lab-tools","published":"2026-12-12"}
+{"id":"lpoco-bringup-v0.60.5","link":"https://github.com/linux-phone-oco/lab-tools/releases/tag/lpoco-bringup-v0.60.5","name":"lpoco-bringup-v0.60.5","project":"linux-phone-oco/lab-tools","published":"2026-12-12"}
+{"id":"lpoco-health-v0.60.4","link":"https://github.com/linux-phone-oco/lab-tools/releases/tag/lpoco-health-v0.60.4","name":"lpoco-health-v0.60.4","project":"linux-phone-oco/lab-tools","published":"2026-12-12"}
+{"id":"lpoco-health-v0.60.5","link":"https://github.com/linux-phone-oco/lab-tools/releases/tag/lpoco-health-v0.60.5","name":"lpoco-health-v0.60.5","project":"linux-phone-oco/lab-tools","published":"2026-12-12"}
+{"id":"lpoco-host-v0.60.4","link":"https://github.com/linux-phone-oco/lab-tools/releases/tag/lpoco-host-v0.60.4","name":"lpoco-host-v0.60.4","project":"linux-phone-oco/lab-tools","published":"2026-12-12"}
+{"id":"lpoco-host-v0.60.5","link":"https://github.com/linux-phone-oco/lab-tools/releases/tag/lpoco-host-v0.60.5","name":"lpoco-host-v0.60.5","project":"linux-phone-oco/lab-tools","published":"2026-12-12"}
 {"id":"lpoco-lab-v0.60.2","link":"https://github.com/linux-phone-oco/lab-tools/releases/tag/lpoco-lab-v0.60.2","name":"lpoco-lab-v0.60.2","project":"linux-phone-oco/lab-tools","published":"2026-12-09"}
 {"id":"lpoco-lab-v0.60.3","link":"https://github.com/linux-phone-oco/lab-tools/releases/tag/lpoco-lab-v0.60.3","name":"lpoco-lab-v0.60.3","project":"linux-phone-oco/lab-tools","published":"2026-12-09"}
+{"id":"lpoco-lab-v0.60.4","link":"https://github.com/linux-phone-oco/lab-tools/releases/tag/lpoco-lab-v0.60.4","name":"lpoco-lab-v0.60.4","project":"linux-phone-oco/lab-tools","published":"2026-12-12"}
+{"id":"lpoco-lab-v0.60.5","link":"https://github.com/linux-phone-oco/lab-tools/releases/tag/lpoco-lab-v0.60.5","name":"lpoco-lab-v0.60.5","project":"linux-phone-oco/lab-tools","published":"2026-12-12"}
 {"id":"lpoco-layer-v0.60.2","link":"https://github.com/linux-phone-oco/lab-tools/releases/tag/lpoco-layer-v0.60.2","name":"lpoco-layer-v0.60.2","project":"linux-phone-oco/lab-tools","published":"2026-12-09"}
 {"id":"lpoco-layer-v0.60.3","link":"https://github.com/linux-phone-oco/lab-tools/releases/tag/lpoco-layer-v0.60.3","name":"lpoco-layer-v0.60.3","project":"linux-phone-oco/lab-tools","published":"2026-12-09"}
+{"id":"lpoco-layer-v0.60.4","link":"https://github.com/linux-phone-oco/lab-tools/releases/tag/lpoco-layer-v0.60.4","name":"lpoco-layer-v0.60.4","project":"linux-phone-oco/lab-tools","published":"2026-12-12"}
+{"id":"lpoco-layer-v0.60.5","link":"https://github.com/linux-phone-oco/lab-tools/releases/tag/lpoco-layer-v0.60.5","name":"lpoco-layer-v0.60.5","project":"linux-phone-oco/lab-tools","published":"2026-12-12"}
 {"id":"lpoco-manifest-v0.65.2","link":"https://github.com/linux-phone-oco/lab-tools/releases/tag/lpoco-manifest-v0.65.2","name":"lpoco-manifest-v0.65.2","project":"linux-phone-oco/lab-tools","published":"2026-12-09"}
-{"id":"lpoco-tone-v0.59.42","link":"https://github.com/linux-phone-oco/lab-tools/releases/tag/lpoco-tone-v0.59.42","name":"lpoco-tone-v0.59.42","project":"linux-phone-oco/lab-tools","published":"2026-12-04"}
-{"id":"lpoco-tone-v0.59.43","link":"https://github.com/linux-phone-oco/lab-tools/releases/tag/lpoco-tone-v0.59.43","name":"lpoco-tone-v0.59.43","project":"linux-phone-oco/lab-tools","published":"2026-12-04"}
-{"id":"lpoco-tone-v0.60.0","link":"https://github.com/linux-phone-oco/lab-tools/releases/tag/lpoco-tone-v0.60.0","name":"lpoco-tone-v0.60.0","project":"linux-phone-oco/lab-tools","published":"2026-12-04"}
-{"id":"lpoco-tone-v0.60.1","link":"https://github.com/linux-phone-oco/lab-tools/releases/tag/lpoco-tone-v0.60.1","name":"lpoco-tone-v0.60.1","project":"linux-phone-oco/lab-tools","published":"2026-12-04"}
+{"id":"lpoco-manifest-v0.65.3","link":"https://github.com/linux-phone-oco/lab-tools/releases/tag/lpoco-manifest-v0.65.3","name":"lpoco-manifest-v0.65.3","project":"linux-phone-oco/lab-tools","published":"2026-12-12"}
+{"id":"lpoco-manifest-v0.65.4","link":"https://github.com/linux-phone-oco/lab-tools/releases/tag/lpoco-manifest-v0.65.4","name":"lpoco-manifest-v0.65.4","project":"linux-phone-oco/lab-tools","published":"2026-12-12"}
 {"id":"lpoco-tone-v0.60.2","link":"https://github.com/linux-phone-oco/lab-tools/releases/tag/lpoco-tone-v0.60.2","name":"lpoco-tone-v0.60.2","project":"linux-phone-oco/lab-tools","published":"2026-12-09"}
 {"id":"lpoco-tone-v0.60.3","link":"https://github.com/linux-phone-oco/lab-tools/releases/tag/lpoco-tone-v0.60.3","name":"lpoco-tone-v0.60.3","project":"linux-phone-oco/lab-tools","published":"2026-12-09"}
-{"id":"lpoco-v0.59.42","link":"https://github.com/linux-phone-oco/lab-tools/releases/tag/lpoco-v0.59.42","name":"lpoco-v0.59.42","project":"linux-phone-oco/lab-tools","published":"2026-12-04"}
-{"id":"lpoco-v0.59.43","link":"https://github.com/linux-phone-oco/lab-tools/releases/tag/lpoco-v0.59.43","name":"lpoco-v0.59.43","project":"linux-phone-oco/lab-tools","published":"2026-12-04"}
-{"id":"lpoco-v0.60.0","link":"https://github.com/linux-phone-oco/lab-tools/releases/tag/lpoco-v0.60.0","name":"lpoco-v0.60.0","project":"linux-phone-oco/lab-tools","published":"2026-12-04"}
-{"id":"lpoco-v0.60.1","link":"https://github.com/linux-phone-oco/lab-tools/releases/tag/lpoco-v0.60.1","name":"lpoco-v0.60.1","project":"linux-phone-oco/lab-tools","published":"2026-12-04"}
+{"id":"lpoco-tone-v0.60.4","link":"https://github.com/linux-phone-oco/lab-tools/releases/tag/lpoco-tone-v0.60.4","name":"lpoco-tone-v0.60.4","project":"linux-phone-oco/lab-tools","published":"2026-12-12"}
+{"id":"lpoco-tone-v0.60.5","link":"https://github.com/linux-phone-oco/lab-tools/releases/tag/lpoco-tone-v0.60.5","name":"lpoco-tone-v0.60.5","project":"linux-phone-oco/lab-tools","published":"2026-12-12"}
 {"id":"lpoco-v0.60.2","link":"https://github.com/linux-phone-oco/lab-tools/releases/tag/lpoco-v0.60.2","name":"lpoco-v0.60.2","project":"linux-phone-oco/lab-tools","published":"2026-12-09"}
 {"id":"lpoco-v0.60.3","link":"https://github.com/linux-phone-oco/lab-tools/releases/tag/lpoco-v0.60.3","name":"lpoco-v0.60.3","project":"linux-phone-oco/lab-tools","published":"2026-12-09"}
-{"id":"osfact-v0.38.0","link":"https://github.com/linux-phone-oco/lab-tools/releases/tag/osfact-v0.38.0","name":"osfact-v0.38.0","project":"linux-phone-oco/lab-tools","published":"2026-12-04"}
-{"id":"osfact-v0.38.1","link":"https://github.com/linux-phone-oco/lab-tools/releases/tag/osfact-v0.38.1","name":"osfact-v0.38.1","project":"linux-phone-oco/lab-tools","published":"2026-12-04"}
-{"id":"osfact-v0.39.0","link":"https://github.com/linux-phone-oco/lab-tools/releases/tag/osfact-v0.39.0","name":"osfact-v0.39.0","project":"linux-phone-oco/lab-tools","published":"2026-12-04"}
-{"id":"osfact-v0.39.1","link":"https://github.com/linux-phone-oco/lab-tools/releases/tag/osfact-v0.39.1","name":"osfact-v0.39.1","project":"linux-phone-oco/lab-tools","published":"2026-12-04"}
+{"id":"lpoco-v0.60.4","link":"https://github.com/linux-phone-oco/lab-tools/releases/tag/lpoco-v0.60.4","name":"lpoco-v0.60.4","project":"linux-phone-oco/lab-tools","published":"2026-12-12"}
+{"id":"lpoco-v0.60.5","link":"https://github.com/linux-phone-oco/lab-tools/releases/tag/lpoco-v0.60.5","name":"lpoco-v0.60.5","project":"linux-phone-oco/lab-tools","published":"2026-12-12"}
 {"id":"osfact-v0.39.2","link":"https://github.com/linux-phone-oco/lab-tools/releases/tag/osfact-v0.39.2","name":"osfact-v0.39.2","project":"linux-phone-oco/lab-tools","published":"2026-12-09"}
+{"id":"osfact-v0.40.0","link":"https://github.com/linux-phone-oco/lab-tools/releases/tag/osfact-v0.40.0","name":"osfact-v0.40.0","project":"linux-phone-oco/lab-tools","published":"2026-12-12"}
+{"id":"osfact-v0.41.0","link":"https://github.com/linux-phone-oco/lab-tools/releases/tag/osfact-v0.41.0","name":"osfact-v0.41.0","project":"linux-phone-oco/lab-tools","published":"2026-12-12"}
 {"id":"ocoeco-v0.60.1","link":"https://github.com/open-commons-observatory/ocoeco/releases/tag/ocoeco-v0.60.1","name":"ocoeco: v0.60.1","project":"open-commons-observatory/ocoeco","published":"2026-11-16"}
 {"id":"ocoeco-v0.60.2","link":"https://github.com/open-commons-observatory/ocoeco/releases/tag/ocoeco-v0.60.2","name":"ocoeco: v0.60.2","project":"open-commons-observatory/ocoeco","published":"2026-11-16"}
 {"id":"ocoeco-v0.61.0","link":"https://github.com/open-commons-observatory/ocoeco/releases/tag/ocoeco-v0.61.0","name":"ocoeco: v0.61.0","project":"open-commons-observatory/ocoeco","published":"2026-11-16"}
