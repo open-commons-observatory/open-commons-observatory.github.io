@@ -1378,6 +1378,7 @@
 {"at":"2026-11-17T09:00:53Z","by":"grenudi","id":"169cb55","project":"linux-phone-oco/docs","says":"docs: Research: an expert is a domain written down in docs, not a standing session (#149)"}
 {"at":"2026-11-28T12:56:34Z","by":"feeds","id":"16f0446","project":"linux-phone-oco/docs","says":"chore(feed): data from the scheduled feeds"}
 {"at":"2026-11-17T22:13:21Z","by":"grenudi","id":"16fe3e1","project":"linux-phone-oco/docs","says":"docs: lab-devlab-to-pin done - the lab's devlab and tone at 0.2.1 (#386)"}
+{"at":"2026-12-16T00:19:29Z","by":"feeds","id":"173e1e0","project":"linux-phone-oco/docs","says":"chore(feed): data from the scheduled feeds"}
 {"at":"2026-12-02T02:00:20Z","by":"grenudi","id":"173e571","project":"linux-phone-oco/docs","says":"docs: osfact-root-deb's proof names the parts model, not the layer package (#1175)"}
 {"at":"2026-11-23T04:53:03Z","by":"grenudi","id":"17627dd","project":"linux-phone-oco/docs","says":"chore(backlog): host installs rhizoid's release binary at its pin; no cargo form (#764)"}
 {"at":"2026-11-18T02:59:57Z","by":"grenudi","id":"17f427d","project":"linux-phone-oco/docs","says":"docs: session log for the suspend-irq-quiet build (#413)"}
@@ -6473,6 +6474,7 @@
 {"at":"2026-11-16T18:03:20Z","by":"oco observe","id":"d7c7b96","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
 {"at":"2026-11-14T15:50:20Z","by":"oco observe","id":"d868a1a","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
 {"at":"2026-11-13T08:22:54Z","by":"oco observe","id":"d8bf618","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
+{"at":"2026-12-15T14:14:15Z","by":"oco observe","id":"d9370dc","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
 {"at":"2026-11-17T19:54:47Z","by":"oco observe","id":"d96df99","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
 {"at":"2026-11-16T00:27:22Z","by":"grenudi","id":"d985ae0","project":"marshall-oco/marshall-oco.github.io","record":"g-20261116-002706","says":"feat: the lens behind the sheet goes by what a line is about, not by its words (#26)"}
 {"at":"2026-11-14T17:01:29Z","by":"oco observe","id":"da0a68c","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
@@ -8277,6 +8279,7 @@
 {"at":"2026-11-16T16:06:29Z","by":"grenudi","id":"f51e85c","project":"open-commons-observatory/open-commons-observatory.github.io","record":"g-20261116-160611","says":"chore: a mark: what the gatherer writes is said where it writes it - no longer named here (#105)"}
 {"at":"2026-11-15T05:03:47Z","by":"oco harvest","id":"f5691b3","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
 {"at":"2026-11-16T20:04:08Z","by":"oco harvest","id":"f579d12","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
+{"at":"2026-12-15T13:59:39Z","by":"oco harvest","id":"f58c0db","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
 {"at":"2026-11-14T22:05:45Z","by":"oco harvest","id":"f5ece4c","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
 {"at":"2026-11-13T08:23:43Z","by":"oco harvest","id":"f5f0a50","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
 {"at":"2026-11-15T18:53:56Z","by":"oco harvest","id":"f62c2a1","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
