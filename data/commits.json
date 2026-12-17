@@ -1991,6 +1991,7 @@
 {"at":"2026-12-03T02:40:22Z","by":"grenudi","id":"87e7e60","project":"linux-phone-oco/docs","says":"docs(lab-tools): rank osfact-pack-pins-package-versions at 12, needs build (walleye #1818's gap) (#1222)"}
 {"at":"2026-11-23T09:42:55Z","by":"grenudi","id":"87f0c65","project":"linux-phone-oco/docs","says":"chore(backlog): follow installing moved tool pins first, the rhizoid flow waits on it (#806)"}
 {"at":"2026-11-17T10:26:27Z","by":"grenudi","id":"87f9eb4","project":"linux-phone-oco/docs","says":"feat: the phone's queue in the author's order: deep sleep first (#168)"}
+{"at":"2026-12-17T04:47:04Z","by":"grenudi","id":"881e6e0","project":"linux-phone-oco/docs","says":"docs(upstream): lore watch 2026-12-17 (#1366)"}
 {"at":"2026-11-29T17:14:30Z","by":"grenudi","id":"8844a29","project":"linux-phone-oco/docs","says":"docs(backlog): switch-root waits on proofs to close; the root's services are built next (#1031)"}
 {"at":"2026-11-17T01:26:55Z","by":"grenudi","id":"88476da","project":"linux-phone-oco/docs","says":"docs: ArtCraft's organisation, read: what fits ours and what we lack (#94)"}
 {"at":"2026-12-03T20:53:56Z","by":"grenudi","id":"8874f3b","project":"linux-phone-oco/docs","says":"docs: framebuffer snapshot of the phone's screen - research, decision, the author's turn, row (21) (#1259)"}
@@ -6308,6 +6309,7 @@
 {"at":"2026-11-14T20:00:24Z","by":"oco observe","id":"a3a33ae","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
 {"at":"2026-11-16T14:50:30Z","by":"oco observe","id":"a3f2d48","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
 {"at":"2026-11-15T12:49:00Z","by":"oco observe","id":"a3feb2c","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
+{"at":"2026-12-16T21:16:58Z","by":"oco observe","id":"a459e2d","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
 {"at":"2026-12-13T04:44:23Z","by":"oco observe","id":"a4abc92","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
 {"at":"2026-11-29T07:45:02Z","by":"oco observe","id":"a4b6e43","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
 {"at":"2026-11-15T21:19:45Z","by":"oco observe","id":"a4c8790","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
@@ -7415,6 +7417,7 @@
 {"at":"2026-11-14T19:53:52Z","by":"oco harvest","id":"1bfdb5f","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
 {"at":"2026-11-17T17:49:50Z","by":"oco harvest","id":"1c88c44","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
 {"at":"2026-11-29T07:30:15Z","by":"oco harvest","id":"1c97956","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
+{"at":"2026-12-16T21:07:06Z","by":"oco harvest","id":"1d4cf66","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
 {"at":"2026-11-11T16:41:00Z","by":"oco harvest","id":"1dbfd88","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
 {"at":"2026-11-13T23:03:17Z","by":"oco harvest","id":"1de3480","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
 {"at":"2026-11-17T09:56:36Z","by":"oco harvest","id":"1e73aca","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
