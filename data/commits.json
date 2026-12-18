@@ -1485,6 +1485,7 @@
 {"at":"2026-11-17T12:25:20Z","by":"grenudi","id":"2975287","project":"linux-phone-oco/docs","says":"docs: first measured s2idle cycles: the suspend ends at once on the serial's IRQ 157; hand-over (#192)"}
 {"at":"2026-11-17T02:00:51Z","by":"grenudi","id":"2991279","project":"linux-phone-oco/docs","says":"docs: 1 runs of xiaomi-surya filed by devlab, from the phone's own reports (#110)"}
 {"at":"2026-11-29T19:09:28Z","by":"grenudi","id":"29e1ae5","project":"linux-phone-oco/docs","says":"docs(lab-tools): kernel-proven-list-gate done, session log (#1037)"}
+{"at":"2026-12-18T10:30:48Z","by":"feeds","id":"2a1ab24","project":"linux-phone-oco/docs","says":"chore(feed): data from the scheduled feeds"}
 {"at":"2026-11-17T17:40:12Z","by":"grenudi","id":"2a43416","project":"linux-phone-oco/docs","says":"docs: research question on the SH0 sleep vote and AOP QMP (needs research) (#280)"}
 {"at":"2026-12-13T18:25:53Z","by":"grenudi","id":"2a83f4d","project":"linux-phone-oco/docs","says":"docs: osfact-a-failing-switch-root-says-nothing ranked 2 (#1352)"}
 {"at":"2026-12-01T04:25:40Z","by":"grenudi","id":"2a948c0","project":"linux-phone-oco/docs","says":"docs: osfact-distro-profile was already built; done from its proof (#1116)"}
@@ -5957,6 +5958,7 @@
 {"at":"2026-11-13T23:22:56Z","by":"oco observe","id":"1b90e97","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
 {"at":"2026-11-15T11:47:41Z","by":"oco observe","id":"1bf9520","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
 {"at":"2026-11-18T08:48:15Z","by":"oco observe","id":"1cf006c","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
+{"at":"2026-12-18T05:41:11Z","by":"oco observe","id":"1d0926c","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
 {"at":"2026-11-14T22:01:44Z","by":"oco observe","id":"1d261d2","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
 {"at":"2026-11-13T12:03:32Z","by":"oco observe","id":"1e0f523","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
 {"at":"2026-11-16T14:36:44Z","by":"oco observe","id":"1e757bf","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
@@ -8329,6 +8331,7 @@
 {"at":"2026-11-15T09:14:23Z","by":"oco harvest","id":"facc6cb","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
 {"at":"2026-11-18T20:34:38Z","by":"oco harvest","id":"fb0bfbd","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
 {"at":"2026-11-14T17:05:27Z","by":"oco harvest","id":"fb0c5c1","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
+{"at":"2026-12-18T05:26:23Z","by":"oco harvest","id":"fb1600d","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
 {"at":"2026-11-13T19:03:32Z","by":"oco harvest","id":"fb1e911","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
 {"at":"2026-11-17T17:06:19Z","by":"oco harvest","id":"fb3d756","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
 {"at":"2026-11-11T15:07:08Z","by":"oco harvest","id":"fbbda5a","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
