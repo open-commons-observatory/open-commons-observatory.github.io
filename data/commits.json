@@ -755,6 +755,7 @@
 {"at":"2026-12-02T12:32:44Z","by":"grenudi","id":"16fba36","project":"grenudi/ideal-agent","says":"docs(decision): the composition lives in grenudi/rust-ide-one; Zed forked; user build allowed (#145)"}
 {"at":"2026-12-02T12:17:34Z","by":"grenudi","id":"177add6","project":"grenudi/ideal-agent","says":"docs(research): one composed Rust IDE on Zed, agents through rust-analyzer; the rename measured (#142)"}
 {"at":"2026-11-23T08:14:16Z","by":"grenudi","id":"187fcc8","project":"grenudi/ideal-agent","says":"feat(agents): the steward reads a branch and tag scheme from rhizoid status (plugin 0.3.69) (#122)"}
+{"at":"2026-12-19T10:11:59Z","by":"b-vt-mc--builder--video-text--mfbd-crate.bae50d","id":"18b5706","project":"grenudi/ideal-agent","says":"docs(land): backlog local-only-repo-landing, a change in a repository with no remote (#235)"}
 {"at":"2026-12-08T18:01:45Z","by":"grenudi","id":"19595c9","project":"grenudi/ideal-agent","says":"feat(ide-hint): the IDE named at the moment a session searches Rust past it (0.3.99) (#185)"}
 {"at":"2026-12-07T14:16:11Z","by":"grenudi","id":"1a5dd1b","project":"grenudi/ideal-agent","says":"feat(practices): one name per purpose - its record's id, carried whole wherever it goes (#176)"}
 {"at":"2026-12-09T10:00:18Z","by":"agent.d2219f","id":"1bc0f24","project":"grenudi/ideal-agent","says":"feat(guard): a session starts only under the agreed name; practice 31 links it (0.3.113) (#214)"}
@@ -2250,6 +2251,7 @@
 {"at":"2026-11-27T13:49:15Z","by":"feeds","id":"b6ccbba","project":"linux-phone-oco/docs","says":"chore(feed): data from the scheduled feeds"}
 {"at":"2026-11-18T19:24:34Z","by":"grenudi","id":"b6e0ef4","project":"linux-phone-oco/docs","says":"feat(queries): milestones name goal steps - step:daily-usable-phone@DEVICE (#540)"}
 {"at":"2026-11-17T01:38:21Z","by":"grenudi","id":"b6f5db4","project":"linux-phone-oco/docs","says":"feat: Tests: a known gap counted apart from a failure, in every run (#98)"}
+{"at":"2026-12-19T10:00:17Z","by":"feeds","id":"b724b23","project":"linux-phone-oco/docs","says":"chore(feed): data from the scheduled feeds"}
 {"at":"2026-12-02T10:40:20Z","by":"grenudi","id":"b793676","project":"linux-phone-oco/docs","says":"docs(backlog): the lanes' logic-in-shell scripts refactored whole, after typed relations (#1199)"}
 {"at":"2026-12-12T17:50:13Z","by":"grenudi","id":"b798ec0","project":"linux-phone-oco/docs","says":"docs: the author's resume turn; orchestration-how-it-stands for the renewal (#1326)"}
 {"at":"2026-11-17T16:43:25Z","by":"grenudi","id":"b7c01a1","project":"linux-phone-oco/docs","says":"walleye first boot tries (#247)"}
@@ -6150,6 +6152,7 @@
 {"at":"2026-11-15T14:33:16Z","by":"oco observe","id":"5e02ac7","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
 {"at":"2026-11-15T20:03:42Z","by":"oco observe","id":"5efaf13","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
 {"at":"2026-11-14T16:18:07Z","by":"oco observe","id":"5f108d3","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
+{"at":"2026-12-19T05:31:04Z","by":"oco observe","id":"5fcf1f2","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
 {"at":"2026-11-16T14:48:41Z","by":"oco observe","id":"60a25d6","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
 {"at":"2026-11-14T23:24:04Z","by":"oco observe","id":"60d3b32","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
 {"at":"2026-11-13T17:31:49Z","by":"oco observe","id":"6133420","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
@@ -8055,6 +8058,7 @@
 {"at":"2026-11-17T18:53:22Z","by":"oco harvest","id":"b67e3d7","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
 {"at":"2026-11-16T13:41:32Z","by":"oco harvest","id":"b6bf56f","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
 {"at":"2026-11-12T21:57:38Z","by":"oco harvest","id":"b6c670d","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
+{"at":"2026-12-19T05:15:31Z","by":"oco harvest","id":"b74d551","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
 {"at":"2026-11-13T01:32:22Z","by":"oco harvest","id":"b7b6e69","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
 {"at":"2026-11-17T05:16:58Z","by":"oco harvest","id":"b7bfe33","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
 {"at":"2026-11-11T11:59:26Z","by":"oco harvest","id":"b95d9bc","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
