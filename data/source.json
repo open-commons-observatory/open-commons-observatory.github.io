@@ -612,7 +612,7 @@
 {"bytes":1626,"id":"lpoco/tests/readme_names.rs","lines":49,"path":"lpoco/tests/readme_names.rs","project":"linux-phone-oco/lab-tools"}
 {"bytes":28203,"id":"lpoco/tests/release_family.rs","lines":722,"path":"lpoco/tests/release_family.rs","project":"linux-phone-oco/lab-tools"}
 {"bytes":2827,"id":"lpoco/tests/release_osfact.rs","lines":94,"path":"lpoco/tests/release_osfact.rs","project":"linux-phone-oco/lab-tools"}
-{"bytes":10328,"id":"manifest/src/images.rs","lines":238,"path":"manifest/src/images.rs","project":"linux-phone-oco/lab-tools"}
+{"bytes":11018,"id":"manifest/src/images.rs","lines":245,"path":"manifest/src/images.rs","project":"linux-phone-oco/lab-tools"}
 {"bytes":5595,"id":"manifest/src/kernel_build.rs","lines":148,"path":"manifest/src/kernel_build.rs","project":"linux-phone-oco/lab-tools"}
 {"bytes":39864,"id":"manifest/src/lib.rs","lines":971,"path":"manifest/src/lib.rs","project":"linux-phone-oco/lab-tools"}
 {"bytes":1268,"id":"manifest/src/main.rs","lines":41,"path":"manifest/src/main.rs","project":"linux-phone-oco/lab-tools"}
@@ -620,6 +620,7 @@
 {"bytes":3685,"id":"manifest/tests/attended_keys.rs","lines":121,"path":"manifest/tests/attended_keys.rs","project":"linux-phone-oco/lab-tools"}
 {"bytes":2253,"id":"manifest/tests/connections.rs","lines":63,"path":"manifest/tests/connections.rs","project":"linux-phone-oco/lab-tools"}
 {"bytes":2764,"id":"manifest/tests/image_lease.rs","lines":71,"path":"manifest/tests/image_lease.rs","project":"linux-phone-oco/lab-tools"}
+{"bytes":2919,"id":"manifest/tests/image_root_sum.rs","lines":82,"path":"manifest/tests/image_root_sum.rs","project":"linux-phone-oco/lab-tools"}
 {"bytes":3508,"id":"manifest/tests/image_unproven_part.rs","lines":98,"path":"manifest/tests/image_unproven_part.rs","project":"linux-phone-oco/lab-tools"}
 {"bytes":4038,"id":"manifest/tests/install_tables.rs","lines":110,"path":"manifest/tests/install_tables.rs","project":"linux-phone-oco/lab-tools"}
 {"bytes":3462,"id":"manifest/tests/kernels.rs","lines":91,"path":"manifest/tests/kernels.rs","project":"linux-phone-oco/lab-tools"}
@@ -638,7 +639,7 @@
 {"bytes":26300,"id":"osfact/src/compose.rs","lines":692,"path":"osfact/src/compose.rs","project":"linux-phone-oco/lab-tools"}
 {"bytes":7973,"id":"osfact/src/composition.rs","lines":203,"path":"osfact/src/composition.rs","project":"linux-phone-oco/lab-tools"}
 {"bytes":10555,"id":"osfact/src/deb.rs","lines":251,"path":"osfact/src/deb.rs","project":"linux-phone-oco/lab-tools"}
-{"bytes":21520,"id":"osfact/src/declaration.rs","lines":453,"path":"osfact/src/declaration.rs","project":"linux-phone-oco/lab-tools"}
+{"bytes":24807,"id":"osfact/src/declaration.rs","lines":528,"path":"osfact/src/declaration.rs","project":"linux-phone-oco/lab-tools"}
 {"bytes":16910,"id":"osfact/src/device.rs","lines":465,"path":"osfact/src/device.rs","project":"linux-phone-oco/lab-tools"}
 {"bytes":28397,"id":"osfact/src/distro.rs","lines":647,"path":"osfact/src/distro.rs","project":"linux-phone-oco/lab-tools"}
 {"bytes":2668,"id":"osfact/src/fdt.rs","lines":70,"path":"osfact/src/fdt.rs","project":"linux-phone-oco/lab-tools"}
@@ -653,7 +654,7 @@
 {"bytes":7980,"id":"osfact/src/mechanism.rs","lines":138,"path":"osfact/src/mechanism.rs","project":"linux-phone-oco/lab-tools"}
 {"bytes":4126,"id":"osfact/src/namespace.rs","lines":97,"path":"osfact/src/namespace.rs","project":"linux-phone-oco/lab-tools"}
 {"bytes":23278,"id":"osfact/src/nfpm.rs","lines":599,"path":"osfact/src/nfpm.rs","project":"linux-phone-oco/lab-tools"}
-{"bytes":38362,"id":"osfact/src/pack.rs","lines":919,"path":"osfact/src/pack.rs","project":"linux-phone-oco/lab-tools"}
+{"bytes":42578,"id":"osfact/src/pack.rs","lines":1012,"path":"osfact/src/pack.rs","project":"linux-phone-oco/lab-tools"}
 {"bytes":3868,"id":"osfact/src/part.rs","lines":105,"path":"osfact/src/part.rs","project":"linux-phone-oco/lab-tools"}
 {"bytes":3505,"id":"osfact/src/pinned.rs","lines":83,"path":"osfact/src/pinned.rs","project":"linux-phone-oco/lab-tools"}
 {"bytes":6799,"id":"osfact/src/pkgformat.rs","lines":160,"path":"osfact/src/pkgformat.rs","project":"linux-phone-oco/lab-tools"}
@@ -702,6 +703,7 @@
 {"bytes":2687,"id":"osfact/tests/no_names_in_source.rs","lines":85,"path":"osfact/tests/no_names_in_source.rs","project":"linux-phone-oco/lab-tools"}
 {"bytes":6860,"id":"osfact/tests/own_repository.rs","lines":184,"path":"osfact/tests/own_repository.rs","project":"linux-phone-oco/lab-tools"}
 {"bytes":16041,"id":"osfact/tests/pack_pins_versions.rs","lines":414,"path":"osfact/tests/pack_pins_versions.rs","project":"linux-phone-oco/lab-tools"}
+{"bytes":9872,"id":"osfact/tests/pack_root_sum.rs","lines":254,"path":"osfact/tests/pack_root_sum.rs","project":"linux-phone-oco/lab-tools"}
 {"bytes":10743,"id":"osfact/tests/pack_start_left_to_itself.rs","lines":298,"path":"osfact/tests/pack_start_left_to_itself.rs","project":"linux-phone-oco/lab-tools"}
 {"bytes":29453,"id":"osfact/tests/pack_walleye.rs","lines":756,"path":"osfact/tests/pack_walleye.rs","project":"linux-phone-oco/lab-tools"}
 {"bytes":4692,"id":"osfact/tests/package_file_name.rs","lines":138,"path":"osfact/tests/package_file_name.rs","project":"linux-phone-oco/lab-tools"}
