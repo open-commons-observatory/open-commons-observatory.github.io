@@ -44,6 +44,7 @@
 {"at":"2026-09-24T20:31:33Z","by":"grenudi","id":"4ca6f84","project":"argenv-opencommons/argenv","says":"refactor!: split into argenv (data) and argenv-resolve (parsing)"}
 {"at":"2026-09-24T01:28:26Z","by":"grenudi","id":"4cab965","project":"argenv-opencommons/argenv","says":"style: apply rustfmt (long assertion lines in positional.rs)"}
 {"at":"2026-12-20T10:05:39Z","by":"grenudi","id":"4fcb0a2","project":"argenv-opencommons/argenv","record":"g-20261220-100239","says":"docs: argenv's remark map to the software canon, 13 remarks ranked (#82)"}
+{"at":"2026-12-20T13:45:10Z","by":"grenudi","id":"4fed843","project":"argenv-opencommons/argenv","record":"g-20261220-134144","says":"refactor: the argenv command is declared with argenv: help generated, main two calls (#86)"}
 {"at":"2026-12-09T12:48:52Z","by":"grenudi","id":"5378c7b","project":"argenv-opencommons/argenv","record":"g-20261209-124610","says":"docs: releases-made-locally waits on the crates.io token and the next crate change (#73)"}
 {"at":"2026-11-11T01:13:43Z","by":"grenudi","id":"5391b2c","project":"argenv-opencommons/argenv","says":"docs: argenv tells its essence - its idea for anyone and its workings (#42)"}
 {"at":"2026-09-24T20:52:41Z","by":"grenudi","id":"54805da","project":"argenv-opencommons/argenv","says":"Merge pull request #14 from argenv-opencommons/feat/mock-integration-tests-and-examples"}
@@ -54,6 +55,7 @@
 {"at":"2026-12-09T13:57:55Z","by":"grenudi","id":"6488925","project":"argenv-opencommons/argenv","says":"chore: tidy records and changelogs (#80)"}
 {"at":"2026-12-08T17:37:44Z","by":"github-actions[bot]","id":"658e756","project":"argenv-opencommons/argenv","says":"chore: release v0.5.0 (#57)"}
 {"at":"2026-11-16T14:41:26Z","by":"grenudi","id":"67b24a7","project":"argenv-opencommons/argenv","record":"g-20261116-144004","says":"chore: a mark: the latest runs are observed, as runs - no longer gathered here (#52)"}
+{"at":"2026-12-20T13:13:35Z","by":"grenudi","id":"6a433e0","project":"argenv-opencommons/argenv","record":"g-20261220-131054","says":"docs: seven gaps tad's command line works around, as argenv backlog items (#85)"}
 {"at":"2026-11-13T20:05:13Z","by":"grenudi","id":"7e7465a","project":"argenv-opencommons/argenv","record":"g-20261113-200341","says":"docs: the held step says it waits, not that it is next (#50)"}
 {"at":"2026-07-23T10:58:10Z","by":"grenudi","id":"7f4bb7b","project":"argenv-opencommons/argenv","says":"fix: direnv reload added"}
 {"at":"2026-09-25T08:19:38Z","by":"dependabot[bot]","id":"8680ed5","project":"argenv-opencommons/argenv","says":"build(deps): bump actions/deploy-pages from 4 to 5 (#5)"}
@@ -72,6 +74,7 @@
 {"at":"2026-10-23T19:18:26Z","by":"grenudi","id":"9ba7dc8","project":"argenv-opencommons/argenv","says":"feat(lint)!: a flag given to a subcommand it does not belong to is an error; Finding is non_exhaustive (#31)"}
 {"at":"2026-11-10T19:46:26Z","by":"grenudi","id":"9c08b1d","project":"argenv-opencommons/argenv","says":"chore: gathered data lives on the oco-data branch - main is the history of the work (#41)"}
 {"at":"2026-12-08T17:59:24Z","by":"grenudi","id":"9e66ad8","project":"argenv-opencommons/argenv","says":"docs: the changelog's template is the lane's, after the output contract (#60)"}
+{"at":"2026-12-20T13:49:31Z","by":"grenudi","id":"9f3dcd4","project":"argenv-opencommons/argenv","says":"fix!: an argenv command given more than it takes exits 2 (#87)"}
 {"at":"2026-09-24T19:58:17Z","by":"grenudi","id":"a000fd1","project":"argenv-opencommons/argenv","says":"feat(contract!): accept an optional subcommand-enum type; docs(example): subcommand_rich"}
 {"at":"2026-09-24T21:12:15Z","by":"grenudi","id":"a160b9d","project":"argenv-opencommons/argenv","says":"fix(check): a standalone --no-X flag is not automatically invalid; docs(examples): minimal + git"}
 {"at":"2026-09-18T13:46:22Z","by":"dependabot[bot]","id":"a4adfc8","project":"argenv-opencommons/argenv","says":"build(deps): bump actions/checkout from 5 to 7"}
@@ -502,7 +505,9 @@
 {"at":"2026-11-12T00:31:03Z","by":"grenudi","id":"1cd6373","project":"creation-guidelines/tad-engine","record":"g-20261112-002954","says":"docs: tad's SQL: DuckDB as an adapter, measured; the repository becomes tad (#67)"}
 {"at":"2026-09-22T08:04:16Z","by":"github-actions[bot]","id":"1ce9f2e","project":"creation-guidelines/tad-engine","says":"chore(main): release 1.1.0"}
 {"at":"2026-12-09T13:26:09Z","by":"grenudi","id":"1e0d2d0","project":"creation-guidelines/tad-engine","says":"fix: a release's SHA256SUMS lists plain NAME lines, not ./NAME (#125)"}
+{"at":"2026-12-20T15:13:19Z","by":"grenudi","id":"2053d71","project":"creation-guidelines/tad-engine","says":"refactor: the rows of a table have one reader and one writer; files are written whole (#177)"}
 {"at":"2026-12-09T11:59:56Z","by":"github-actions[bot]","id":"20e83f3","project":"creation-guidelines/tad-engine","says":"chore(main): release tad 0.10.1 (#105)"}
+{"at":"2026-12-20T15:05:44Z","by":"grenudi","id":"22034d1","project":"creation-guidelines/tad-engine","record":"g-20261220-150159","says":"fix: a table tad cannot read is an error, never read as empty (#176)"}
 {"at":"2026-12-09T00:39:18Z","by":"builder--ideal-agent--checks-declared-once.85799d","id":"2232815","project":"creation-guidelines/tad-engine","says":"ci: the checks declared once, in make land-check; the workflow only calls it (#102)"}
 {"at":"2026-11-10T15:18:07Z","by":"grenudi","id":"2269abe","project":"creation-guidelines/tad-engine","says":"chore(mark): tad is text as data (#23)"}
 {"at":"2026-11-17T10:58:18Z","by":"github-actions[bot]","id":"22a8f81","project":"creation-guidelines/tad-engine","says":"chore(main): release tad 0.7.0 (#86)"}
@@ -628,9 +633,11 @@
 {"at":"2026-11-11T15:53:29Z","by":"grenudi","id":"f56a0e8","project":"creation-guidelines/tad-engine","says":"docs: the wrap-up pass - parked with a reason (#29)"}
 {"at":"2026-11-11T23:43:08Z","by":"grenudi","id":"f695bdc","project":"creation-guidelines/tad-engine","record":"g-20261111-234218","says":"docs: why tad exists, restored: files, text and SQL; SQL is DuckDB's, as researched (#64)"}
 {"at":"2026-11-10T15:54:04Z","by":"grenudi","id":"f7bc2b7","project":"creation-guidelines/tad-engine","says":"feat(oco): tad's own backlog, milestones and session log - its path in the observatory (#24)"}
+{"at":"2026-12-20T13:16:47Z","by":"grenudi","id":"f82dc28","project":"creation-guidelines/tad-engine","record":"g-20261220-131401","says":"refactor: tad's main is the procedure: parse, one module per command, say the reply (#173)"}
 {"at":"2026-11-12T00:55:59Z","by":"grenudi","id":"f928832","project":"creation-guidelines/tad-engine","record":"g-20261112-005510","says":"fix: tad sql proven equal to the Python engine; takes comments and --file (#71)"}
 {"at":"2026-11-11T22:49:40Z","by":"grenudi","id":"fa54852","project":"creation-guidelines/tad-engine","record":"g-20261111-224821","says":"docs: tad's command line moves to argenv (#61)"}
 {"at":"2026-12-09T11:41:51Z","by":"grenudi","id":"fab36cd","project":"creation-guidelines/tad-engine","says":"docs: backlog update-pins-in-its-own-worktree, never a shared clone (#103)"}
+{"at":"2026-12-20T14:17:40Z","by":"grenudi","id":"fd6db66","project":"creation-guidelines/tad-engine","record":"g-20261220-141407","says":"refactor!: a base's layout has one owner, base.rs; every module asks it (#174)"}
 {"at":"2026-09-22T06:29:44Z","by":"grenudi","id":"fd734ac","project":"creation-guidelines/tad-engine","says":"Merge pull request #2 from creation-guidelines/release-please--branches--main"}
 {"at":"2026-09-23T06:52:13Z","by":"grenudi","id":"002e22b","project":"git-rhizoid/git-rhizoid.github.io","says":"feat(data): decide the manifest format (TOML) and auth (gh, for now)"}
 {"at":"2026-12-01T21:49:06Z","by":"grenudi","id":"00a9b82","project":"git-rhizoid/git-rhizoid.github.io","record":"g-20261201-214833","says":"docs: Backlog bump-moves-layer-pins, rank 1: bump never moves a [[layer]] pin (#59)"}
@@ -1433,6 +1440,7 @@
 {"at":"2026-11-23T18:27:23Z","by":"grenudi","id":"1e6401b","project":"linux-phone-oco/docs","says":"docs(lab-tools): kernel-try-heartbeat host side landed, session log (#834)"}
 {"at":"2026-11-17T17:17:06Z","by":"github-actions[bot]","id":"1e80ae5","project":"linux-phone-oco/docs","says":"chore(main): release 0.11.0 (#261)"}
 {"at":"2026-11-23T15:01:24Z","by":"grenudi","id":"1e96fcf","project":"linux-phone-oco/docs","says":"chore(backlog): linux-to-bootloader-by-restart2 waits on the labs; lab-tools' part landed (#826)"}
+{"at":"2026-12-20T15:01:40Z","by":"grenudi","id":"1ea2a8d","project":"linux-phone-oco/docs","says":"docs(lab-tools): file the attended lib refactor, ready to land, and its state follow-up (#1387)"}
 {"at":"2026-11-23T08:17:20Z","by":"grenudi","id":"1ea801c","project":"linux-phone-oco/docs","says":"docs(lab-tools): follow rate limit of every landed (#783)"}
 {"at":"2026-11-23T14:58:26Z","by":"grenudi","id":"1f0fcf3","project":"linux-phone-oco/docs","says":"docs(briefs): one report per piece, no acks; a stop is read before the fix; checks name sources (#824)"}
 {"at":"2026-12-01T02:00:44Z","by":"grenudi","id":"1f1c873","project":"linux-phone-oco/docs","says":"docs(lab-tools): osfact-file-paths-checked done, session log (#1110)"}
@@ -1480,6 +1488,7 @@
 {"at":"2026-11-17T20:19:49Z","by":"grenudi","id":"2742783","project":"linux-phone-oco/docs","says":"feat: docs: backlog takes blocked_by (a wait that clears itself); waits not empty (#365)"}
 {"at":"2026-12-13T18:10:39Z","by":"grenudi","id":"2748660","project":"linux-phone-oco/docs","says":"docs: the author's turn - surya's lane stays paused; its item queued (#1349)"}
 {"at":"2026-11-23T09:07:59Z","by":"grenudi","id":"2780488","project":"linux-phone-oco/docs","says":"chore(backlog): lpoco host prepares a declared tool's timers; rhizoid-bump installed by hand (#796)"}
+{"at":"2026-12-20T14:25:20Z","by":"grenudi","id":"27880c2","project":"linux-phone-oco/docs","says":"docs: lab-tools ranks the devlab refactor 10th and its split follow-up 13th (#1385)"}
 {"at":"2026-11-16T13:37:56Z","by":"feeds","id":"279ca53","project":"linux-phone-oco/docs","says":"chore(feed): data from the scheduled feeds"}
 {"at":"2026-11-18T09:01:24Z","by":"dependabot[bot]","id":"27dd39f","project":"linux-phone-oco/docs","says":"build(deps): bump actions/upload-pages-artifact from 4 to 5 (#65)"}
 {"at":"2026-11-23T03:16:45Z","by":"grenudi","id":"27e9894","project":"linux-phone-oco/docs","says":"docs: the structure decisions amended by the roles' objections (#751)"}
@@ -1840,6 +1849,7 @@
 {"at":"2026-12-02T08:53:03Z","by":"grenudi","id":"67bc377","project":"linux-phone-oco/docs","says":"docs: a queued slot pass is checked against what runs; walleye's awake OpenRC row (#1189)"}
 {"at":"2026-11-19T13:25:01Z","by":"grenudi","id":"68cab2c","project":"linux-phone-oco/docs","says":"docs: attended-step-library, read_dmesg and wait_for_usb landed (#650)"}
 {"at":"2026-11-17T21:49:07Z","by":"grenudi","id":"69060cb","project":"linux-phone-oco/docs","says":"docs: lab-tools devlab-tone-on-argenv (practice 43) (#377)"}
+{"at":"2026-12-20T14:47:09Z","by":"grenudi","id":"691b5ec","project":"linux-phone-oco/docs","says":"docs(lab-tools): osfact-way-back-from-the-image-shell done (osfact 0.44.0), decision, session log (#1386)"}
 {"at":"2026-11-23T08:14:01Z","by":"grenudi","id":"694dc9c","project":"linux-phone-oco/docs","says":"docs(briefs): rhizoid.md - ideal-agent's skills name rhizoid since 0.3.66 (#778)"}
 {"at":"2026-11-23T09:40:35Z","by":"grenudi","id":"69519b7","project":"linux-phone-oco/docs","says":"chore: host-follows-releases done, cargo fallback pinned (lab-tools #346) (#805)"}
 {"at":"2026-11-27T00:10:37Z","by":"grenudi","id":"6983e14","project":"linux-phone-oco/docs","says":"docs(lab-tools): recipe-static-binary-part done (#466), decision, log (#941)"}
@@ -1916,6 +1926,7 @@
 {"at":"2026-11-17T04:40:08Z","by":"grenudi","id":"78455d1","project":"linux-phone-oco/docs","says":"docs: lab-tools: asked - make a proven test kernel the phone's default (#125)"}
 {"at":"2026-11-30T10:18:12Z","by":"grenudi","id":"784f46f","project":"linux-phone-oco/docs","says":"docs: osfact runs install scripts under qemu-user in a user namespace (research, decision) (#1071)"}
 {"at":"2026-11-18T09:02:36Z","by":"github-actions[bot]","id":"7870b19","project":"linux-phone-oco/docs","says":"chore(main): release 0.14.0 (#366)"}
+{"at":"2026-12-20T15:34:37Z","by":"grenudi","id":"787d171","project":"linux-phone-oco/docs","says":"docs(lab-tools): host main and devlab command tree refactors done (lab-tools #827, #830) (#1388)"}
 {"at":"2026-11-19T05:00:44Z","by":"grenudi","id":"7891942","project":"linux-phone-oco/docs","says":"chore(backlog): stop publishing our sxmo apk first - surya-sxmo-from-nura unblocked, both rank 1 (#611)"}
 {"at":"2026-11-18T00:22:07Z","by":"grenudi","id":"789e348","project":"linux-phone-oco/docs","says":"docs: lpoco-lab on argenv done (lab-tools #98), decision and log (#397)"}
 {"at":"2026-11-19T00:55:55Z","by":"grenudi","id":"78afb9b","project":"linux-phone-oco/docs","says":"fix(data): Nura's AI policy was adopted on 2026-02-18, proposed on 02-16 (#583)"}
@@ -2068,6 +2079,7 @@
 {"at":"2026-12-03T19:49:35Z","by":"grenudi","id":"91ce3d4","project":"linux-phone-oco/docs","says":"docs(lab-tools): rank lpoco-health-service-reads-crashed-in-rc-status at 13, needs build (#1254)"}
 {"at":"2026-11-18T20:17:52Z","by":"grenudi","id":"91e9a34","project":"linux-phone-oco/docs","says":"fix(ci): the feeds job commits a table it fills for the first time (#547)"}
 {"at":"2026-11-18T14:07:45Z","by":"grenudi","id":"920af11","project":"linux-phone-oco/docs","says":"chore(backlog): lpoco host plan names an unreadable file as such, not new (#492)"}
+{"at":"2026-12-20T14:23:57Z","by":"grenudi","id":"9227180","project":"linux-phone-oco/docs","says":"docs(lab-tools): file the devlab command-tree refactor, ready to land, and its cli split (#1384)"}
 {"at":"2026-11-17T15:40:29Z","by":"grenudi","id":"92999d5","project":"linux-phone-oco/docs","says":"docs: orchestration hand-over, 2026-11-17 evening (#231)"}
 {"at":"2026-11-17T17:58:58Z","by":"grenudi","id":"937a549","project":"linux-phone-oco/docs","says":"docs: floor-sh0-owner first on surya's phone queue (#289)"}
 {"at":"2026-12-02T10:07:03Z","by":"grenudi","id":"938860b","project":"linux-phone-oco/docs","says":"docs: Debian beside Alpine for walleye, first when it reports no worse (#1196)"}
@@ -2125,6 +2137,7 @@
 {"at":"2026-11-10T03:00:36Z","by":"grenudi","id":"9ca3b14","project":"linux-phone-oco/docs","says":"feat(data): upstream-sxmo-profile - the Sxmo device profile for surya, ready to send (#26)"}
 {"at":"2026-11-23T05:50:57Z","by":"grenudi","id":"9cc02dd","project":"linux-phone-oco/docs","says":"docs(lab-tools): follow holds every phone's lease while it installs (backlog note, session log) (#769)"}
 {"at":"2026-11-17T20:35:05Z","by":"grenudi","id":"9ccdcc8","project":"linux-phone-oco/docs","says":"docs: lpoco-rename-lab-tone done, session log (#370)"}
+{"at":"2026-12-20T13:55:41Z","by":"grenudi","id":"9ce2960","project":"linux-phone-oco/docs","says":"docs: lab-tools ranks refactor-host-main-is-an-amalgam 7th (#1383)"}
 {"at":"2026-12-03T17:42:10Z","by":"grenudi","id":"9d10c14","project":"linux-phone-oco/docs","says":"docs(backlog): kernel-assemble-record-check-reads-every-base done (lab-tools #759) (#1250)"}
 {"at":"2026-11-18T19:15:05Z","by":"grenudi","id":"9d12b02","project":"linux-phone-oco/docs","says":"feat(queries): prior-art gives a subject's research and each cited source with what we take (#534)"}
 {"at":"2026-11-30T17:53:19Z","by":"grenudi","id":"9d2c4c6","project":"linux-phone-oco/docs","says":"docs(lab-tools): osfact-profile-is-only-the-distro done, session log (#1091)"}
@@ -2282,6 +2295,7 @@
 {"at":"2026-11-19T20:40:50Z","by":"grenudi","id":"b89cd91","project":"linux-phone-oco/docs","says":"feat(decisions): procedures chain by named step groups with their own way back (#694)"}
 {"at":"2026-11-19T22:56:54Z","by":"grenudi","id":"b8d9b78","project":"linux-phone-oco/docs","says":"feat(decisions): phone reached by its declared transport; no-password is no blocker (#715)"}
 {"at":"2026-11-24T08:05:26Z","by":"grenudi","id":"b8dfc32","project":"linux-phone-oco/docs","says":"docs(backlog): lab-tools - lpoco layer export done (#419) (#882)"}
+{"at":"2026-12-20T13:53:55Z","by":"grenudi","id":"b90062e","project":"linux-phone-oco/docs","says":"docs(lab-tools): file refactor-host-main-is-an-amalgam, ready to land (#1382)"}
 {"at":"2026-11-17T17:38:04Z","by":"grenudi","id":"b93cdcd","project":"linux-phone-oco/docs","says":"docs: walleye Load Error: control image first, then variants (research, decision, backlog) (#277)"}
 {"at":"2026-12-01T12:52:48Z","by":"grenudi","id":"b95a151","project":"linux-phone-oco/docs","says":"docs: record the author's ask for bring-up on the composed base (#1133)"}
 {"at":"2026-11-18T14:22:23Z","by":"github-actions[bot]","id":"b970937","project":"linux-phone-oco/docs","says":"chore(main): release 0.16.0 (#482)"}
@@ -2292,6 +2306,7 @@
 {"at":"2026-11-26T06:33:50Z","by":"grenudi","id":"ba31d1d","project":"linux-phone-oco/docs","says":"docs(lab-tools): adb-connection-user-root done, session log (#932)"}
 {"at":"2026-11-23T06:08:48Z","by":"grenudi","id":"ba4154b","project":"linux-phone-oco/docs","says":"docs: bootimg-trigger-per-base landed in lab-tools (#335) (#771)"}
 {"at":"2026-12-02T01:26:11Z","by":"grenudi","id":"ba4530b","project":"linux-phone-oco/docs","says":"docs: close osfact-boot-and-pack, its proof holds on lab-tools main (#1173)"}
+{"at":"2026-12-20T13:03:51Z","by":"grenudi","id":"ba8e79a","project":"linux-phone-oco/docs","says":"docs: lab-tools ranks refactor-host-lib-is-a-catch-all 6th (#1380)"}
 {"at":"2026-11-23T09:35:37Z","by":"grenudi","id":"baa5639","project":"linux-phone-oco/docs","says":"feat: make land-check, the graph read by this host's rhizoid; the decision to check at land (#804)"}
 {"at":"2026-12-02T03:15:17Z","by":"grenudi","id":"bae8505","project":"linux-phone-oco/docs","says":"docs: osfact-root-deb's real build runs in CI, not on the lab host (#1179)"}
 {"at":"2026-11-23T05:10:17Z","by":"grenudi","id":"bb814d1","project":"linux-phone-oco/docs","says":"docs(lab-tools): host-installs-cargo-tool-at-pin done, with its log and decision (#766)"}
@@ -2452,6 +2467,7 @@
 {"at":"2026-12-01T20:55:53Z","by":"grenudi","id":"d89e808","project":"linux-phone-oco/docs","says":"docs: queue docs' release PRs landing by the release timer (#1159)"}
 {"at":"2026-11-17T17:48:43Z","by":"grenudi","id":"d8a7578","project":"linux-phone-oco/docs","says":"docs: docs: idealkb and device-template are upstreams; the chain follows by slice (#284)"}
 {"at":"2026-11-17T17:18:54Z","by":"grenudi","id":"d8deea6","project":"linux-phone-oco/docs","says":"docs: walleye's first fastboot boot heads its queue (#264)"}
+{"at":"2026-12-20T13:25:29Z","by":"grenudi","id":"d8f48bf","project":"linux-phone-oco/docs","says":"docs(lab-tools): two host refactors done (lab-tools #819, #822), session log (#1381)"}
 {"at":"2026-11-29T21:17:18Z","by":"grenudi","id":"d969412","project":"linux-phone-oco/docs","says":"docs(backlog): the self-reboot window closes on walleye's proof; bounds enforced at run time next (#1044)"}
 {"at":"2026-11-09T16:52:15Z","by":"grenudi","id":"d971a63","project":"linux-phone-oco/docs","says":"docs: state the project's goal, not only what this repo holds (#9)"}
 {"at":"2026-11-29T22:56:35Z","by":"grenudi","id":"d9b30af","project":"linux-phone-oco/docs","says":"docs(lab-tools): attended bounds enforced at run time, done (#1051)"}
@@ -2836,6 +2852,7 @@
 {"at":"2026-11-18T19:00:42Z","by":"grenudi","id":"154c6d0","project":"linux-phone-oco/google-walleye-lab","says":"walleye builder z12 (#277)"}
 {"at":"2026-11-24T14:48:06Z","by":"grenudi","id":"156b475","project":"linux-phone-oco/google-walleye-lab","says":"walleye: pmic-dmesg selftest on the z7 read a phone printed; typed faults split out (#1023)"}
 {"at":"2026-11-24T17:56:07Z","by":"grenudi","id":"1575a47","project":"linux-phone-oco/google-walleye-lab","says":"go: walleye-rw-write-run run 5 until 22:30, image 07df9842 named in full (#1045)"}
+{"at":"2026-12-20T15:06:24Z","by":"grenudi","id":"1581a5c","project":"linux-phone-oco/google-walleye-lab","says":"chore(deps): lpoco-lab 0.61.0 -> 0.61.2 (#2002)"}
 {"at":"2026-12-02T14:40:18Z","by":"grenudi","id":"15b9273","project":"linux-phone-oco/google-walleye-lab","says":"chore(deps): lpoco-attended 0.47.23 -> 0.47.24 (#1800)"}
 {"at":"2026-11-19T21:58:41Z","by":"grenudi","id":"15c54ff","project":"linux-phone-oco/google-walleye-lab","says":"walleye: the two new bring-up steps, display any order and storage full speed, with where they stand (#608)"}
 {"at":"2026-11-30T14:07:45Z","by":"grenudi","id":"15fb5c8","project":"linux-phone-oco/google-walleye-lab","says":"chore(deps): lpoco-bringup 0.55.15 -> 0.55.16 (#1593)"}
@@ -2980,6 +2997,7 @@
 {"at":"2026-11-27T12:08:59Z","by":"grenudi","id":"2935526","project":"linux-phone-oco/google-walleye-lab","says":"walleye: the ModemManager rootfs is built by nix, Alpine as the fallback (#1280)"}
 {"at":"2026-12-04T02:40:37Z","by":"grenudi","id":"2963cef","project":"linux-phone-oco/google-walleye-lab","says":"docs(walleye): the lease run's go with its outcomes; install-from-android test follows the pin (#1880)"}
 {"at":"2026-11-17T21:20:40Z","by":"grenudi","id":"2983098","project":"linux-phone-oco/google-walleye-lab","says":"walleye: both host-bound tries re-queued after the lab reboot (#50)"}
+{"at":"2026-12-20T14:37:57Z","by":"grenudi","id":"29844cb","project":"linux-phone-oco/google-walleye-lab","says":"docs(backlog): walleye-proven-image may ask osfact's library, once its API is stable (#1997)"}
 {"at":"2026-11-19T12:41:24Z","by":"grenudi","id":"29b323e","project":"linux-phone-oco/google-walleye-lab","says":"walleye: the late-probe try waits for the f3 split result (#436)"}
 {"at":"2026-11-23T20:49:49Z","by":"grenudi","id":"29d9eb0","project":"linux-phone-oco/google-walleye-lab","says":"walleye: the stage 2 production image from int/walleye/ufs-on/v7.3/1, petters first, no gadget (#937)"}
 {"at":"2026-11-23T19:51:42Z","by":"grenudi","id":"29f7846","project":"linux-phone-oco/google-walleye-lab","says":"walleye: check 22 pairs A/B entries by name across the disks (xbl_a on sdb, xbl_b on sdc) (#930)"}
@@ -3031,6 +3049,7 @@
 {"at":"2026-12-04T05:03:41Z","by":"grenudi","id":"2f35e24","project":"linux-phone-oco/google-walleye-lab","says":"walleye: run 36 - the RAM boot is held by the host's lease and falls back when it lapses (#1890)"}
 {"at":"2026-11-24T15:57:32Z","by":"grenudi","id":"2f3d9b6","project":"linux-phone-oco/google-walleye-lab","says":"walleye: close the run 3 go; research item for the rw root's clean end (#1028)"}
 {"at":"2026-11-18T03:02:50Z","by":"grenudi","id":"2f4da01","project":"linux-phone-oco/google-walleye-lab","says":"walleye: T3 back on the keeper's phone queue, rank 1 (#121)"}
+{"at":"2026-12-20T13:14:12Z","by":"grenudi","id":"2fc4950","project":"linux-phone-oco/google-walleye-lab","says":"feat(modem): diag-router in the modem image, started by modem-up before rmtfs (#1991)"}
 {"at":"2026-11-28T15:43:56Z","by":"grenudi","id":"3000ad6","project":"linux-phone-oco/google-walleye-lab","says":"walleye: the SMMU-on try is measured (dies at the display's iommu group); the fallback research next (#1426)"}
 {"at":"2026-11-22T18:14:54Z","by":"grenudi","id":"300b9cb","project":"linux-phone-oco/google-walleye-lab","says":"walleye: install stage 1 written to system_a, recorded (the keeper's records, replayed) (#700)"}
 {"at":"2026-11-30T18:07:12Z","by":"grenudi","id":"300dac6","project":"linux-phone-oco/google-walleye-lab","says":"chore(deps): lpoco-bringup 0.55.18 -> 0.56.1 (#1616)"}
@@ -3147,7 +3166,9 @@
 {"at":"2026-11-28T08:48:42Z","by":"grenudi","id":"4162aec","project":"linux-phone-oco/google-walleye-lab","says":"walleye: run 4 of osfact install - install passes, health partial (#1392)"}
 {"at":"2026-11-23T05:00:00Z","by":"grenudi","id":"416ba67","project":"linux-phone-oco/google-walleye-lab","says":"walleye: any-order display images B-r2 and B-rp2, the mdss reset in the kernel's dts (#742)"}
 {"at":"2026-12-01T00:30:47Z","by":"grenudi","id":"417cd48","project":"linux-phone-oco/google-walleye-lab","says":"walleye: queue the nfc part on osfact 0.18.1; neard's phone run follows it (#1643)"}
+{"at":"2026-12-20T13:38:36Z","by":"grenudi","id":"41ceba9","project":"linux-phone-oco/google-walleye-lab","says":"docs(modem): the diag-router modem run - DOG_HB stays, QRTR 4097 served (outcome 2) (#1993)"}
 {"at":"2026-11-19T16:50:48Z","by":"grenudi","id":"41f2512","project":"linux-phone-oco/google-walleye-lab","says":"feat(walleye): the battery floor and the tools come from device.toml (#525)"}
+{"at":"2026-12-20T14:54:24Z","by":"grenudi","id":"420195f","project":"linux-phone-oco/google-walleye-lab","says":"chore(deps): osfact 0.43.0 -> 0.44.0 (#1998)"}
 {"at":"2026-11-19T13:33:22Z","by":"grenudi","id":"421eb6c","project":"linux-phone-oco/google-walleye-lab","says":"walleye: the try settings move into device.toml with the procedures move (#458)"}
 {"at":"2026-12-03T16:06:16Z","by":"grenudi","id":"4232258","project":"linux-phone-oco/google-walleye-lab","says":"docs(walleye): old board file ranked 12; Debian check can read package indexes (#1848)"}
 {"at":"2026-11-17T21:21:24Z","by":"grenudi","id":"424931e","project":"linux-phone-oco/google-walleye-lab","says":"walleye: both host-bound tries re-queued after the lab reboot (#51)"}
@@ -3384,6 +3405,7 @@
 {"at":"2026-11-28T16:31:57Z","by":"grenudi","id":"5cfb83b","project":"linux-phone-oco/google-walleye-lab","says":"walleye: attended asks now reach the author's phone; the next attended run is its live test (#1430)"}
 {"at":"2026-11-30T10:46:36Z","by":"grenudi","id":"5d4f317","project":"linux-phone-oco/google-walleye-lab","says":"walleye: reverse the DSI bisect from the working dtb, the exempted properties included (#1575)"}
 {"at":"2026-11-27T13:12:47Z","by":"grenudi","id":"5dbc538","project":"linux-phone-oco/google-walleye-lab","says":"walleye: the modem image rebuilt with rootfs-recv and mm-up (e6e846bd) (#1286)"}
+{"at":"2026-12-20T13:22:25Z","by":"grenudi","id":"5dbfbd3","project":"linux-phone-oco/google-walleye-lab","says":"docs(backlog): the diag-router modem run's go, with its image and outcomes (#1992)"}
 {"at":"2026-11-19T01:19:17Z","by":"grenudi","id":"5e0bfa4","project":"linux-phone-oco/google-walleye-lab","says":"build: ideal-knowledge-base 0.23.0 (#345)"}
 {"at":"2026-11-24T23:41:02Z","by":"grenudi","id":"5e2d582","project":"linux-phone-oco/google-walleye-lab","says":"builder/wdt0 try procedure (#1064)"}
 {"at":"2026-11-30T18:03:31Z","by":"grenudi","id":"5e3ba6e","project":"linux-phone-oco/google-walleye-lab","says":"walleye: display defconfig image run 1 stops on module count 15 vs 12 (#1615)"}
@@ -3554,6 +3576,7 @@
 {"at":"2026-12-03T10:06:28Z","by":"grenudi","id":"7577216","project":"linux-phone-oco/google-walleye-lab","says":"docs(walleye): notes of lab-tools #748 and the drift round as rows; AGENTS drops landit (#1834)"}
 {"at":"2026-12-02T08:50:48Z","by":"grenudi","id":"7586438","project":"linux-phone-oco/google-walleye-lab","says":"walleye: the proven-tag repack goes alone; lpoco-awake waits on lab-tools (#1769)"}
 {"at":"2026-11-19T18:01:12Z","by":"grenudi","id":"75d1df6","project":"linux-phone-oco/google-walleye-lab","says":"docs: walleye display stripes try ran, no witness answer; how the phone stands (#544)"}
+{"at":"2026-12-20T14:01:01Z","by":"grenudi","id":"762ab6e","project":"linux-phone-oco/google-walleye-lab","says":"docs(modem): run 40 diag logs read - packet 28 not the cause; next: tqftpserv bump, whole logs (#1995)"}
 {"at":"2026-11-19T03:33:03Z","by":"grenudi","id":"7645b17","project":"linux-phone-oco/google-walleye-lab","says":"walleye: touch try record corrected (the author swiped; window missed) and the retry recipe (#357)"}
 {"at":"2026-12-12T18:19:10Z","by":"grenudi","id":"7663096","project":"linux-phone-oco/google-walleye-lab","says":"chore(queue): rank walleye-health-selftests-in-rust 10 (#1920)"}
 {"at":"2026-11-25T13:07:54Z","by":"grenudi","id":"7684b44","project":"linux-phone-oco/google-walleye-lab","says":"walleye: the ufs-on kernel build declared, two Nix builds equal (declares-ufs-on-kernel-build) (#1115)"}
@@ -3615,6 +3638,7 @@
 {"at":"2026-11-18T13:24:40Z","by":"grenudi","id":"81cc2f5","project":"linux-phone-oco/google-walleye-lab","says":"walleye: charger supplier, permissive devlink then a modelled regulator (#228)"}
 {"at":"2026-11-26T01:43:36Z","by":"grenudi","id":"821465f","project":"linux-phone-oco/google-walleye-lab","says":"walleye: install steps from the library built and parked, the item's note says why (#1145)"}
 {"at":"2026-11-19T01:16:27Z","by":"grenudi","id":"82383aa","project":"linux-phone-oco/google-walleye-lab","says":"walleye: touch events on z21 with a person at the phone (attended item) (#344)"}
+{"at":"2026-12-20T14:57:26Z","by":"grenudi","id":"824f38b","project":"linux-phone-oco/google-walleye-lab","says":"feat(modem): tqftpserv at eb4b9a0, the daemons' logs whole, diag-router prints a failed aio (#1999)"}
 {"at":"2026-11-19T06:44:24Z","by":"grenudi","id":"825c029","project":"linux-phone-oco/google-walleye-lab","says":"walleye: init adoption waits on orchestration (four points), ranked after the open build items (#374)"}
 {"at":"2026-11-18T13:23:31Z","by":"grenudi","id":"826e5b2","project":"linux-phone-oco/google-walleye-lab","says":"walleye: c2 tried once - charger defers on tps61099 supplier (#227)"}
 {"at":"2026-12-01T12:11:05Z","by":"grenudi","id":"82a73a1","project":"linux-phone-oco/google-walleye-lab","says":"chore(deps): lpoco-attended 0.47.14 -> 0.47.15 (#1681)"}
@@ -3780,6 +3804,7 @@
 {"at":"2026-11-23T14:06:15Z","by":"grenudi","id":"95aba16","project":"linux-phone-oco/google-walleye-lab","says":"docs(walleye): stage 2 run 6 stops at check 16, adb read-back stalled (#868)"}
 {"at":"2026-11-18T06:47:18Z","by":"grenudi","id":"95b2eaf","project":"linux-phone-oco/google-walleye-lab","says":"walleye: the cause found - our dts lacks gpio-reserved-ranges (build item) (#150)"}
 {"at":"2026-11-29T20:04:13Z","by":"grenudi","id":"95d77cc","project":"linux-phone-oco/google-walleye-lab","says":"walleye: lore's tries carried by message-id; the DSI graph endpoint first (#1490)"}
+{"at":"2026-12-20T13:45:21Z","by":"grenudi","id":"9605417","project":"linux-phone-oco/google-walleye-lab","says":"docs(backlog): read run 40's diag logs before another modem run (#1994)"}
 {"at":"2026-12-01T19:02:49Z","by":"grenudi","id":"9617309","project":"linux-phone-oco/google-walleye-lab","says":"walleye: run 21, the unattended rehearsal passes 17/17 with the font unread (partial) (#1714)"}
 {"at":"2026-11-29T23:09:27Z","by":"grenudi","id":"961a69c","project":"linux-phone-oco/google-walleye-lab","says":"chore(deps): lpoco-attended 0.46.22 -> 0.46.24 (#1512)"}
 {"at":"2026-12-04T04:56:29Z","by":"grenudi","id":"963a482","project":"linux-phone-oco/google-walleye-lab","says":"feat(walleye)!: the boot lease is proven-4-lease's; lpoco-lab 0.60.0 and osfact 0.39.0 (#1892)"}
@@ -3986,6 +4011,7 @@
 {"at":"2026-11-30T15:33:40Z","by":"grenudi","id":"b24bd91","project":"linux-phone-oco/google-walleye-lab","says":"builder/upstream tries image (#1599)"}
 {"at":"2026-11-25T06:59:04Z","by":"grenudi","id":"b2b040c","project":"linux-phone-oco/google-walleye-lab","says":"docs: C1 waits on a recipe for the stage 2 debug image (a0a55cd0 is on no disk) (#1089)"}
 {"at":"2026-11-18T08:51:29Z","by":"grenudi","id":"b2ef585","project":"linux-phone-oco/google-walleye-lab","says":"fix: device base: re-ranking keeps what an item needs; no-op updates are refused (#172)"}
+{"at":"2026-12-20T12:21:01Z","by":"grenudi","id":"b2fd4ba","project":"linux-phone-oco/google-walleye-lab","says":"chore(deps): lpoco-lab 0.60.10 -> 0.61.0 (#1989)"}
 {"at":"2026-11-30T11:50:53Z","by":"grenudi","id":"b2fd70a","project":"linux-phone-oco/google-walleye-lab","says":"docs(walleye): keeper run 8, xstub binds the DSI host (the dtb symbol is the cause) (#1581)"}
 {"at":"2026-11-19T12:51:12Z","by":"grenudi","id":"b353eba","project":"linux-phone-oco/google-walleye-lab","says":"walleye: the mdss iommus property is the cause; late-probe images L1 and L2 queued (#443)"}
 {"at":"2026-11-30T06:34:57Z","by":"grenudi","id":"b38c95b","project":"linux-phone-oco/google-walleye-lab","says":"builder/display image from tag (#1547)"}
@@ -4008,6 +4034,7 @@
 {"at":"2026-11-18T14:46:32Z","by":"grenudi","id":"b601d30","project":"linux-phone-oco/google-walleye-lab","says":"walleye: why c3 hangs - SoC never reset; restart gate, c5/c6 before c4 (#250)"}
 {"at":"2026-11-23T18:53:00Z","by":"grenudi","id":"b636710","project":"linux-phone-oco/google-walleye-lab","says":"walleye: the production init's petter no longer waits for the WDT0 read (#919)"}
 {"at":"2026-11-28T19:06:43Z","by":"grenudi","id":"b6b0c50","project":"linux-phone-oco/google-walleye-lab","says":"chore(deps): lpoco-bringup 0.54.12 -> 0.54.13 (#1443)"}
+{"at":"2026-12-20T15:05:34Z","by":"grenudi","id":"b704929","project":"linux-phone-oco/google-walleye-lab","says":"docs(backlog): go 2 for the modem run - image cf372406, first boot only, five outcomes (#2001)"}
 {"at":"2026-11-18T21:16:35Z","by":"grenudi","id":"b716b6e","project":"linux-phone-oco/google-walleye-lab","says":"feat: backlog may name a witness and the go until when it is open (#302)"}
 {"at":"2026-11-30T09:31:39Z","by":"grenudi","id":"b72a820","project":"linux-phone-oco/google-walleye-lab","says":"walleye: whole-tree dtb diff for the DSI defer - chain equal, five groups differ, bisect item queued (#1568)"}
 {"at":"2026-11-19T01:21:48Z","by":"grenudi","id":"b7542dc","project":"linux-phone-oco/google-walleye-lab","says":"walleye: z21 touch part-compare captured and diffed (#347)"}
@@ -4175,6 +4202,7 @@
 {"at":"2026-11-24T00:12:25Z","by":"grenudi","id":"cd92bfe","project":"linux-phone-oco/google-walleye-lab","says":"walleye: UFS try 2 run 8 recorded - pin passes step 16, shell silent at the 256 MiB step; go ended (#977)"}
 {"at":"2026-11-24T11:49:05Z","by":"grenudi","id":"cdc63ed","project":"linux-phone-oco/google-walleye-lab","says":"backlog: walleye-kernel-pd-mapper (plain Alpine has no userspace pd-mapper) (#1007)"}
 {"at":"2026-11-18T22:34:50Z","by":"grenudi","id":"cdce075","project":"linux-phone-oco/google-walleye-lab","says":"docs(walleye): UFS host regs read on live Android; HW_VERSION and PHY not readable (#309)"}
+{"at":"2026-12-20T15:19:53Z","by":"grenudi","id":"ce20633","project":"linux-phone-oco/google-walleye-lab","says":"docs(modem): run 41, image cf372406 - outcome 2: DOG_HB stays, the mcfg.tmp loop is gone (#2003)"}
 {"at":"2026-12-02T03:42:52Z","by":"grenudi","id":"ce32a36","project":"linux-phone-oco/google-walleye-lab","says":"builder/touch axes health (#1753)"}
 {"at":"2026-11-23T17:17:39Z","by":"grenudi","id":"ce3dbb0","project":"linux-phone-oco/google-walleye-lab","says":"walleye: the Top's additions to the cmdline fix: read the limit, fs_mgr order, no hardcoded slot (#906)"}
 {"at":"2026-11-17T23:25:23Z","by":"grenudi","id":"ce4ef64","project":"linux-phone-oco/google-walleye-lab","says":"walleye: pk1/pk2 try - no init, 75 s x4 (#86)"}
@@ -4350,6 +4378,7 @@
 {"at":"2026-11-18T10:34:50Z","by":"grenudi","id":"e013b75","project":"linux-phone-oco/google-walleye-lab","says":"walleye: the coordinator runs the tty reader in the background for the z3 try (#187)"}
 {"at":"2026-11-19T13:28:36Z","by":"grenudi","id":"e0414a7","project":"linux-phone-oco/google-walleye-lab","says":"walleye: the attended programs use the library steps of lpoco-attended v0.29.2 (#456)"}
 {"at":"2026-12-02T04:50:43Z","by":"grenudi","id":"e06744e","project":"linux-phone-oco/google-walleye-lab","says":"walleye: run 25 research and proven-list note (#1756)"}
+{"at":"2026-12-20T14:29:47Z","by":"grenudi","id":"e06ad73","project":"linux-phone-oco/google-walleye-lab","says":"feat(slot-fallback): take the plan osfact packs for a start left to itself, tries read from osfact (#1996)"}
 {"at":"2026-11-17T21:47:09Z","by":"grenudi","id":"e0732fd","project":"linux-phone-oco/google-walleye-lab","says":"walleye: s4 overlay-symbols try, result recorded (#60)"}
 {"at":"2026-11-23T04:39:47Z","by":"grenudi","id":"e075ae6","project":"linux-phone-oco/google-walleye-lab","says":"walleye: the rootfs boot reads its evidence on a failed check (run-2-diagnose) (#740)"}
 {"at":"2026-11-23T09:31:55Z","by":"grenudi","id":"e079677","project":"linux-phone-oco/google-walleye-lab","says":"walleye: UFS try 2 run 3 queued after rerun 7, the silent shell fixed, a fresh go (#813)"}
@@ -4404,7 +4433,9 @@
 {"at":"2026-12-12T22:48:02Z","by":"grenudi","id":"e7eccf2","project":"linux-phone-oco/google-walleye-lab","says":"docs(research): the install steps plan osfact 0.40.0 packs with [install.android] (#1933)"}
 {"at":"2026-12-02T14:33:43Z","by":"grenudi","id":"e840c66","project":"linux-phone-oco/google-walleye-lab","says":"chore(deps): lpoco-bringup 0.59.27 -> 0.59.28 (#1799)"}
 {"at":"2026-11-24T01:53:34Z","by":"grenudi","id":"e861a58","project":"linux-phone-oco/google-walleye-lab","says":"walleye: the go gate names the sha field it wants and what it found (#989)"}
+{"at":"2026-12-20T15:00:44Z","by":"grenudi","id":"e8a6e2b","project":"linux-phone-oco/google-walleye-lab","says":"chore(deps): lpoco-bringup 0.61.0 -> 0.61.2 (#2000)"}
 {"at":"2026-12-01T16:36:34Z","by":"grenudi","id":"e8afa3a","project":"linux-phone-oco/google-walleye-lab","says":"walleye: root health takes lpoco-health's OpenRC after-boot service (#1699)"}
+{"at":"2026-12-20T13:09:09Z","by":"grenudi","id":"e8ccca9","project":"linux-phone-oco/google-walleye-lab","says":"docs(backlog): how the slot fall-back takes osfact 0.43.0's start left to itself (#1990)"}
 {"at":"2026-11-23T19:19:43Z","by":"grenudi","id":"e8d0a02","project":"linux-phone-oco/google-walleye-lab","says":"docs: stage 2 run 10, step 21 passes and check 22 stops on the cross-disk xbl pair (#924)"}
 {"at":"2026-11-24T15:10:41Z","by":"grenudi","id":"e92e152","project":"linux-phone-oco/google-walleye-lab","says":"go: walleye-rw-write-run reopened for run 3 until 20:00, image 1bfb3667 named in full (#1026)"}
 {"at":"2026-11-18T17:33:33Z","by":"grenudi","id":"e93f630","project":"linux-phone-oco/google-walleye-lab","says":"walleye: the charger init bisect waits on the c6 result (#266)"}
@@ -4619,6 +4650,7 @@
 {"at":"2026-12-01T01:19:40Z","by":"github-actions[bot]","id":"09ec746","project":"linux-phone-oco/lab-tools","says":"chore(lpoco-attended): release v0.47.7 (#627)"}
 {"at":"2026-11-28T09:47:22Z","by":"grenudi","id":"0a0d66e","project":"linux-phone-oco/lab-tools","says":"chore(deps): lpoco-manifest 0.56.6 -> 0.56.7 (#516)"}
 {"at":"2026-11-30T00:01:02Z","by":"grenudi","id":"0a88778","project":"linux-phone-oco/lab-tools","says":"feat(packaging): neard 0.20 packaged with its OpenRC script, delivered beside lpoco-health (#561)"}
+{"at":"2026-12-20T15:52:17Z","by":"grenudi","id":"0b330e7","project":"linux-phone-oco/lab-tools","says":"feat(osfact): the started image proves the slot it started from before the root is entered (#832)"}
 {"at":"2026-11-18T11:32:24Z","by":"github-actions[bot]","id":"0b4ce8e","project":"linux-phone-oco/lab-tools","says":"chore: release v0.8.0 (#139)"}
 {"at":"2026-11-18T05:43:54Z","by":"grenudi","id":"0bb6fdf","project":"linux-phone-oco/lab-tools","says":"feat(bringup): image bisect SERIES, a declared series of swaps counted against the control (#123)"}
 {"at":"2026-12-01T05:09:34Z","by":"github-actions[bot]","id":"0c4cb10","project":"linux-phone-oco/lab-tools","says":"chore: release v0.57.1 (#640)"}
@@ -4769,6 +4801,7 @@
 {"at":"2026-12-03T16:51:41Z","by":"grenudi","id":"3d97f9a","project":"linux-phone-oco/lab-tools","says":"feat(osfact): a systemd root's composed units are switched on at build (#757)"}
 {"at":"2026-11-18T02:57:06Z","by":"grenudi","id":"3e1b60b","project":"linux-phone-oco/lab-tools","says":"feat: suite check suspend-irq-quiet, interrupts across one suspended cycle (#106)"}
 {"at":"2026-11-29T17:10:45Z","by":"grenudi","id":"3e1ea9b","project":"linux-phone-oco/lab-tools","says":"feat(osfact): install enters a pushed root by switch-root, checked over ssh (#543)"}
+{"at":"2026-12-20T13:22:17Z","by":"grenudi","id":"3e778b8","project":"linux-phone-oco/lab-tools","says":"refactor(host): lpoco-host's lib.rs is its surface only: thirteen purpose modules (#822)"}
 {"at":"2026-11-23T10:49:02Z","by":"github-actions[bot]","id":"3e885ed","project":"linux-phone-oco/lab-tools","says":"chore: release v0.45.0 (#352)"}
 {"at":"2026-11-21T00:29:16Z","by":"github-actions[bot]","id":"3edb88d","project":"linux-phone-oco/lab-tools","says":"chore: release v0.42.0 (#322)"}
 {"at":"2026-12-20T10:30:42Z","by":"github-actions[bot]","id":"3f26e27","project":"linux-phone-oco/lab-tools","says":"chore: release (#818)"}
@@ -4796,6 +4829,7 @@
 {"at":"2026-11-18T02:13:49Z","by":"grenudi","id":"44a3948","project":"linux-phone-oco/lab-tools","says":"docs: messages tell the reader to type lpoco-lab, kept so by a test (names-sweep) (#104)"}
 {"at":"2026-12-01T08:46:52Z","by":"github-actions[bot]","id":"44d2e79","project":"linux-phone-oco/lab-tools","says":"chore: release (#651)"}
 {"at":"2026-11-19T04:26:35Z","by":"grenudi","id":"451e1fe","project":"linux-phone-oco/lab-tools","says":"feat(health): test-layer-quiet base check, and each report says which layer the phone booted (#207)"}
+{"at":"2026-12-20T14:42:39Z","by":"github-actions[bot]","id":"45587fa","project":"linux-phone-oco/lab-tools","says":"chore: release (#826)"}
 {"at":"2026-11-21T00:12:44Z","by":"grenudi","id":"4572c0c","project":"linux-phone-oco/lab-tools","says":"fix(host): follow judges only FAIL lines of a check (#319)"}
 {"at":"2026-11-19T13:15:29Z","by":"grenudi","id":"45d4803","project":"linux-phone-oco/lab-tools","says":"feat(attended): library steps dmesg_clean, check_probe, wait_for_phone, tested on a stand-in (#250)"}
 {"at":"2026-11-29T20:34:10Z","by":"grenudi","id":"463b137","project":"linux-phone-oco/lab-tools","says":"feat(attended): boot_once waits the image's own boot_wait; check_from_within bounds a check (#551)"}
@@ -4837,6 +4871,7 @@
 {"at":"2026-11-28T02:33:43Z","by":"github-actions[bot]","id":"502f632","project":"linux-phone-oco/lab-tools","says":"chore: release (#485)"}
 {"at":"2026-11-20T23:45:54Z","by":"github-actions[bot]","id":"505fede","project":"linux-phone-oco/lab-tools","says":"chore: release v0.41.0 (#318)"}
 {"at":"2026-11-28T23:22:50Z","by":"github-actions[bot]","id":"50a4e63","project":"linux-phone-oco/lab-tools","says":"chore: release (#538)"}
+{"at":"2026-12-20T14:13:54Z","by":"grenudi","id":"50cc380","project":"linux-phone-oco/lab-tools","says":"fix(ci): e2fsprogs comes from the first of two sources that gives the pinned file (#825)"}
 {"at":"2026-11-19T05:28:00Z","by":"grenudi","id":"515c90e","project":"linux-phone-oco/lab-tools","says":"chore(packaging): retire sxmo-utils from the Pages repository (conveyor v1.2.2) (#215)"}
 {"at":"2026-11-19T05:38:23Z","by":"grenudi","id":"51e5e87","project":"linux-phone-oco/lab-tools","says":"chore(packaging): a manual packages run can retire packages (conveyor v1.2.3 retire input) (#216)"}
 {"at":"2026-11-19T08:22:22Z","by":"grenudi","id":"5225163","project":"linux-phone-oco/lab-tools","says":"feat(layer): [layer.names.FORMAT] names a dependency token per package format (#225)"}
@@ -4844,6 +4879,7 @@
 {"at":"2026-11-25T13:45:35Z","by":"github-actions[bot]","id":"52ce67a","project":"linux-phone-oco/lab-tools","says":"chore: release v0.53.1 (#440)"}
 {"at":"2026-11-19T10:32:41Z","by":"github-actions[bot]","id":"53cddc8","project":"linux-phone-oco/lab-tools","says":"chore: release v0.28.0 (#238)"}
 {"at":"2026-11-17T05:16:59Z","by":"grenudi","id":"545ea91","project":"linux-phone-oco/lab-tools","says":"feat: kernel try --dtb: a device-tree change is one boot, on any installed kernel (#55)"}
+{"at":"2026-12-20T15:11:11Z","by":"grenudi","id":"54df8b9","project":"linux-phone-oco/lab-tools","says":"refactor(host): lpoco-host's main.rs is the dispatcher: one module per verb (#827)"}
 {"at":"2026-12-01T19:38:53Z","by":"github-actions[bot]","id":"552602f","project":"linux-phone-oco/lab-tools","says":"chore: release (#688)"}
 {"at":"2026-11-20T23:27:25Z","by":"grenudi","id":"5554844","project":"linux-phone-oco/lab-tools","says":"feat(devlab): [connection] login = key reaches the phone by ssh -i its declared identity (#316)"}
 {"at":"2026-11-18T14:09:42Z","by":"grenudi","id":"5562981","project":"linux-phone-oco/lab-tools","says":"fix(packaging): sxmo-utils compiles in build(), in the conveyor's build container (#169)"}
@@ -5018,6 +5054,7 @@
 {"at":"2026-12-01T21:24:58Z","by":"github-actions[bot]","id":"886ad33","project":"linux-phone-oco/lab-tools","says":"chore: release (#694)"}
 {"at":"2026-12-01T15:28:54Z","by":"github-actions[bot]","id":"8899e8f","project":"linux-phone-oco/lab-tools","says":"chore: release (#674)"}
 {"at":"2026-11-29T17:16:00Z","by":"github-actions[bot]","id":"89daf0b","project":"linux-phone-oco/lab-tools","says":"chore: release (#544)"}
+{"at":"2026-12-20T16:07:49Z","by":"github-actions[bot]","id":"89e395f","project":"linux-phone-oco/lab-tools","says":"chore: release (#833)"}
 {"at":"2026-12-12T23:26:58Z","by":"github-actions[bot]","id":"8a3b6ab","project":"linux-phone-oco/lab-tools","says":"chore(lpoco-attended): release v0.47.36 (#802)"}
 {"at":"2026-11-29T17:41:52Z","by":"github-actions[bot]","id":"8a71f92","project":"linux-phone-oco/lab-tools","says":"chore(lpoco-attended): release v0.46.21 (#546)"}
 {"at":"2026-11-25T21:40:32Z","by":"github-actions[bot]","id":"8a935d6","project":"linux-phone-oco/lab-tools","says":"chore(lpoco-attended): release v0.45.8 (#447)"}
@@ -5041,6 +5078,7 @@
 {"at":"2026-12-13T18:36:43Z","by":"github-actions[bot]","id":"907fc42","project":"linux-phone-oco/lab-tools","says":"chore: release (#804)"}
 {"at":"2026-12-03T03:21:58Z","by":"grenudi","id":"90bf820","project":"linux-phone-oco/lab-tools","says":"feat(osfact)!: compose --format json prints the resolved composition as data (#743)"}
 {"at":"2026-11-19T05:02:43Z","by":"grenudi","id":"90c3615","project":"linux-phone-oco/lab-tools","says":"feat(manifest): [layer] table - files, dependency tokens, kernel, boot, firmware, early modules (#212)"}
+{"at":"2026-12-20T14:30:33Z","by":"grenudi","id":"9171897","project":"linux-phone-oco/lab-tools","says":"feat(osfact): the way back reaches the bootloader through the started image's own shell (#824)"}
 {"at":"2026-11-30T19:53:08Z","by":"grenudi","id":"91d2553","project":"linux-phone-oco/lab-tools","says":"feat(osfact): the ramdisk generated from the parts' early modules (#609)"}
 {"at":"2026-12-02T08:52:24Z","by":"grenudi","id":"91d93df","project":"linux-phone-oco/lab-tools","says":"feat(osfact): deb roots: a kept pin copy, the keyring by package, our repository (#713)"}
 {"at":"2026-11-21T00:45:49Z","by":"github-actions[bot]","id":"9249e2c","project":"linux-phone-oco/lab-tools","says":"chore: release v0.42.1 (#325)"}
@@ -5051,6 +5089,7 @@
 {"at":"2026-11-17T03:42:39Z","by":"grenudi","id":"936d267","project":"linux-phone-oco/lab-tools","says":"chore: the records are kept in docs; devlab lands with a plain commit (#47)"}
 {"at":"2026-11-30T13:29:44Z","by":"grenudi","id":"939adce","project":"linux-phone-oco/lab-tools","says":"feat(osfact): install brings a phone in Android to fastboot first (#587)"}
 {"at":"2026-12-01T04:15:52Z","by":"github-actions[bot]","id":"93ce501","project":"linux-phone-oco/lab-tools","says":"chore(lpoco-attended): release v0.47.10 (#638)"}
+{"at":"2026-12-20T15:31:04Z","by":"grenudi","id":"93d3788","project":"linux-phone-oco/lab-tools","says":"refactor(devlab): every lpoco-lab command is declared once; a missing mapping fails the tests (#830)"}
 {"at":"2026-11-18T14:28:49Z","by":"grenudi","id":"9458bfa","project":"linux-phone-oco/lab-tools","says":"feat(host): a passing share check records the rule it proved, so the first plan asks no sudo (#175)"}
 {"at":"2026-11-30T02:13:05Z","by":"github-actions[bot]","id":"94a59f3","project":"linux-phone-oco/lab-tools","says":"chore: release (#567)"}
 {"at":"2026-12-12T21:01:47Z","by":"github-actions[bot]","id":"94ee4e1","project":"linux-phone-oco/lab-tools","says":"chore: release (#797)"}
@@ -5098,6 +5137,7 @@
 {"at":"2026-11-30T22:48:33Z","by":"grenudi","id":"9fcd97b","project":"linux-phone-oco/lab-tools","says":"feat(osfact): a profile names one more apk repository with its key; the test root enables neard (#619)"}
 {"at":"2026-11-24T07:42:22Z","by":"grenudi","id":"a018b81","project":"linux-phone-oco/lab-tools","says":"feat(bringup): init scripts pass shellcheck, selftest checks the console, ffs-acm builds in CI (#415)"}
 {"at":"2026-12-03T20:13:29Z","by":"grenudi","id":"a0e6826","project":"linux-phone-oco/lab-tools","says":"fix(health): the OpenRC after-boot service is a oneshot, never read as crashed (#763)"}
+{"at":"2026-12-20T15:16:48Z","by":"grenudi","id":"a143486","project":"linux-phone-oco/lab-tools","says":"chore(deps): lpoco-manifest 0.65.8 -> 0.65.9 (#828)"}
 {"at":"2026-11-17T09:11:31Z","by":"grenudi","id":"a298768","project":"linux-phone-oco/lab-tools","says":"feat: devlab-health tone make|find: the tone crate on the phone, for checks that listen (#57)"}
 {"at":"2026-11-28T08:17:31Z","by":"grenudi","id":"a29f1fe","project":"linux-phone-oco/lab-tools","says":"feat(osfact): the root gets the links the packages' install scripts would make (#511)"}
 {"at":"2026-12-01T02:22:52Z","by":"github-actions[bot]","id":"a2a54d4","project":"linux-phone-oco/lab-tools","says":"chore(lpoco-attended): release v0.47.8 (#632)"}
@@ -5160,6 +5200,7 @@
 {"at":"2026-11-25T21:37:57Z","by":"grenudi","id":"b417b55","project":"linux-phone-oco/lab-tools","says":"feat(attended): lift walleye's install steps: read_slot, mount_is_readonly, adb_write_partition (#446)"}
 {"at":"2026-12-02T20:30:34Z","by":"grenudi","id":"b4ecae8","project":"linux-phone-oco/lab-tools","says":"chore(deps): lpoco-manifest 0.62.0 -> 0.63.0 (#739)"}
 {"at":"2026-12-03T03:23:49Z","by":"github-actions[bot]","id":"b52a11a","project":"linux-phone-oco/lab-tools","says":"chore: release (#744)"}
+{"at":"2026-12-20T15:28:48Z","by":"github-actions[bot]","id":"b5615be","project":"linux-phone-oco/lab-tools","says":"chore: release (#829)"}
 {"at":"2026-11-17T01:57:27Z","by":"grenudi","id":"b67c2c1","project":"linux-phone-oco/lab-tools","says":"feat: Deep sleep's check: soc-sleeps reads the SoC's own counters after every boot (#39)"}
 {"at":"2026-11-19T14:43:24Z","by":"grenudi","id":"b6bdd5a","project":"linux-phone-oco/lab-tools","says":"feat(attended): the log files what the phone said to a passing step (#262)"}
 {"at":"2026-11-18T04:30:52Z","by":"grenudi","id":"b7e8025","project":"linux-phone-oco/lab-tools","says":"feat(bringup): initramfs build, a reproducible newc cpio byte for byte as gen_init_cpio (#114)"}
@@ -5288,6 +5329,7 @@
 {"at":"2026-12-01T23:15:08Z","by":"github-actions[bot]","id":"e16cc59","project":"linux-phone-oco/lab-tools","says":"chore: release v0.59.15 (#698)"}
 {"at":"2026-11-18T07:47:09Z","by":"github-actions[bot]","id":"e1a08d5","project":"linux-phone-oco/lab-tools","says":"chore: release v0.5.0 (#128)"}
 {"at":"2026-12-03T11:03:43Z","by":"grenudi","id":"e1b55e7","project":"linux-phone-oco/lab-tools","says":"fix(attended): a boot step keeps the bound it is given as its deadline; bounds tested at the binary (#751)"}
+{"at":"2026-12-20T15:46:29Z","by":"github-actions[bot]","id":"e1ef003","project":"linux-phone-oco/lab-tools","says":"chore: release v0.61.4 (#831)"}
 {"at":"2026-12-02T10:43:20Z","by":"grenudi","id":"e2e8866","project":"linux-phone-oco/lab-tools","says":"test(osfact): the Debian gap of an OpenRC-only file, failing until check knows what each init reads (#717)"}
 {"at":"2026-11-23T06:07:25Z","by":"grenudi","id":"e328e3c","project":"linux-phone-oco/lab-tools","says":"feat(layer): boot.img trigger per base for android-bootimg layers (#335)"}
 {"at":"2026-11-10T16:26:44Z","by":"grenudi","id":"e330899","project":"linux-phone-oco/lab-tools","says":"feat(oco): devlab's own backlog and path (#10)"}
@@ -5301,6 +5343,7 @@
 {"at":"2026-11-18T13:30:24Z","by":"grenudi","id":"e4a4c3e","project":"linux-phone-oco/lab-tools","says":"feat(packaging): sxmo-utils lab apk from our fork's lab tag (#157)"}
 {"at":"2026-11-16T23:37:27Z","by":"grenudi","id":"e5329bb","project":"linux-phone-oco/lab-tools","says":"feat: Gathering is one command: devlab gather now (#30)"}
 {"at":"2026-11-28T06:34:25Z","by":"github-actions[bot]","id":"e5e80f8","project":"linux-phone-oco/lab-tools","says":"chore: release (#505)"}
+{"at":"2026-12-20T14:28:44Z","by":"github-actions[bot]","id":"e61867e","project":"linux-phone-oco/lab-tools","says":"chore: release v0.61.1 (#823)"}
 {"at":"2026-12-01T22:16:16Z","by":"grenudi","id":"e651cdd","project":"linux-phone-oco/lab-tools","says":"fix(packaging): lpoco-console-scale deliverable - pkgver 0.59.13 and the tarball's sha512 (#695)"}
 {"at":"2026-12-01T02:38:36Z","by":"grenudi","id":"e65a2d4","project":"linux-phone-oco/lab-tools","says":"feat(attended): a bounded step's deadline also cuts host commands and waits (typed call error) (#633)"}
 {"at":"2026-11-23T11:50:48Z","by":"grenudi","id":"e686109","project":"linux-phone-oco/lab-tools","says":"feat(host): prepare writes the user timers a release-pinned tool ships (#353)"}
@@ -6627,6 +6670,7 @@
 {"at":"2026-11-13T12:21:15Z","by":"oco observe","id":"f1d4012","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
 {"at":"2026-11-17T12:48:10Z","by":"oco observe","id":"f24321e","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
 {"at":"2026-11-15T00:48:24Z","by":"oco observe","id":"f33b1a8","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
+{"at":"2026-12-20T12:41:55Z","by":"oco observe","id":"f408483","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
 {"at":"2026-11-18T01:48:01Z","by":"oco observe","id":"f41652e","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
 {"at":"2026-11-15T08:55:36Z","by":"oco observe","id":"f488088","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
 {"at":"2026-11-15T22:01:29Z","by":"oco observe","id":"f4aed04","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
@@ -7424,6 +7468,7 @@
 {"at":"2026-11-15T16:06:27Z","by":"oco harvest","id":"0f2736a","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
 {"at":"2026-11-17T19:49:14Z","by":"oco harvest","id":"0f51508","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
 {"at":"2026-11-11T16:17:11Z","by":"oco harvest","id":"0f56209","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
+{"at":"2026-12-20T12:19:17Z","by":"oco harvest","id":"0fad926","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
 {"at":"2026-11-17T09:44:39Z","by":"oco harvest","id":"0fda4f2","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
 {"at":"2026-11-17T21:28:48Z","by":"oco harvest","id":"100211c","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
 {"at":"2026-12-08T18:29:40Z","by":"oco harvest","id":"10139c0","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
