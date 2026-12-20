@@ -1920,6 +1920,7 @@
 {"at":"2026-12-03T22:22:49Z","by":"grenudi","id":"7a819ed","project":"linux-phone-oco/docs","says":"docs(lab-tools): the device manifest takes an image's unproven_part - done, its decision (#1268)"}
 {"at":"2026-11-18T04:31:38Z","by":"grenudi","id":"7adb4ab","project":"linux-phone-oco/docs","says":"docs: bringup-initramfs done (#114); release-plz-one-version reopened (#420)"}
 {"at":"2026-11-18T23:41:07Z","by":"grenudi","id":"7ae41b3","project":"linux-phone-oco/docs","says":"chore(backlog): lpoco-bringup reference capture and diff, Android compared per part (rank 7) (#563)"}
+{"at":"2026-12-20T04:45:01Z","by":"grenudi","id":"7b21fc9","project":"linux-phone-oco/docs","says":"docs(patrol): daily drift round 2026-12-20, no drift (#1368)"}
 {"at":"2026-11-17T17:14:48Z","by":"grenudi","id":"7c0f6ba","project":"linux-phone-oco/docs","says":"feat: walleye boot image variants c and d recorded, with what public sources say of the v0 header (#254)"}
 {"at":"2026-11-18T21:03:31Z","by":"grenudi","id":"7c381ef","project":"linux-phone-oco/docs","says":"feat(face): the bring-up steps against each phone, a view of the face like the devices' (#551)"}
 {"at":"2026-12-03T10:07:36Z","by":"grenudi","id":"7c704c0","project":"linux-phone-oco/docs","says":"docs: record the author's design reply on kmscon #650 (#1235)"}
@@ -6390,6 +6391,7 @@
 {"at":"2026-11-18T02:18:02Z","by":"oco observe","id":"b92f090","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
 {"at":"2026-11-15T10:30:11Z","by":"oco observe","id":"b9c4651","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
 {"at":"2026-11-13T06:41:04Z","by":"oco observe","id":"b9f4aa7","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
+{"at":"2026-12-19T21:31:40Z","by":"oco observe","id":"bacabc7","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
 {"at":"2026-11-16T16:11:30Z","by":"grenudi","id":"bae5417","project":"marshall-oco/marshall-oco.github.io","record":"g-20261116-161113","says":"chore: a caller: what the gatherer writes is said where it writes it, not here (#30)"}
 {"at":"2026-11-14T19:42:42Z","by":"oco observe","id":"baeb8e0","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
 {"at":"2026-11-17T03:05:52Z","by":"oco observe","id":"bb196b8","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
@@ -8247,6 +8249,7 @@
 {"at":"2026-11-16T16:20:41Z","by":"oco harvest","id":"e6a65a6","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
 {"at":"2026-11-15T16:37:09Z","by":"oco harvest","id":"e6dfe0e","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
 {"at":"2026-11-11T00:37:18Z","by":"oco harvest","id":"e7015c5","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
+{"at":"2026-12-19T21:21:10Z","by":"oco harvest","id":"e76208c","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
 {"at":"2026-11-16T16:09:37Z","by":"oco harvest","id":"e782a57","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
 {"at":"2026-11-15T18:26:06Z","by":"oco harvest","id":"e783258","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
 {"at":"2026-11-17T21:54:40Z","by":"oco harvest","id":"e78c896","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
