@@ -1325,6 +1325,7 @@
 {"at":"2026-11-23T18:30:59Z","by":"grenudi","id":"077bc96","project":"linux-phone-oco/docs","says":"chore(backlog): image slices by weakest link: int/ tag kernel, then ensure in attended (#836)"}
 {"at":"2026-11-18T23:03:15Z","by":"grenudi","id":"07a2168","project":"linux-phone-oco/docs","says":"docs: bringup-generic-init fourth slice (log window), session log (#560)"}
 {"at":"2026-11-18T00:33:49Z","by":"grenudi","id":"07cc1c1","project":"linux-phone-oco/docs","says":"docs: the briefs use the lpoco names (names-sweep, docs slice) (#400)"}
+{"at":"2026-12-21T12:49:33Z","by":"grenudi","id":"07faca2","project":"linux-phone-oco/docs","says":"docs: osctrl's own Arch packages (#1319) checked, reply drafted (osctrl-upstream-packaging) (#1399)"}
 {"at":"2026-11-19T06:49:35Z","by":"grenudi","id":"0800a8f","project":"linux-phone-oco/docs","says":"docs(lab-tools): lpoco-layer-pack slice 2 landed, session log (#619)"}
 {"at":"2026-11-17T16:52:55Z","by":"github-actions[bot]","id":"082b4a9","project":"linux-phone-oco/docs","says":"chore(main): release 0.10.0 (#246)"}
 {"at":"2026-12-01T14:23:03Z","by":"grenudi","id":"0895e96","project":"linux-phone-oco/docs","says":"docs: rank the composed-base check's lift into lpoco-health second (#1141)"}
@@ -1522,6 +1523,7 @@
 {"at":"2026-11-28T02:35:41Z","by":"grenudi","id":"2b8c175","project":"linux-phone-oco/docs","says":"docs(lab-tools): manifest-device-arch done, released in lpoco-lab 0.54.2 (#977)"}
 {"at":"2026-11-19T05:50:53Z","by":"grenudi","id":"2be5ae7","project":"linux-phone-oco/docs","says":"docs: apk page names each package's origin, licence and source; sxmo-utils retired from the Pages (#616)"}
 {"at":"2026-11-19T21:31:52Z","by":"grenudi","id":"2bf4340","project":"linux-phone-oco/docs","says":"feat(bringup): display-any-order and storage-full-speed; briefs claim the step a proof shows (#702)"}
+{"at":"2026-12-21T13:04:59Z","by":"grenudi","id":"2c502f0","project":"linux-phone-oco/docs","says":"docs: the author's turn on the osctrl reply: a note on how it was done (#1401)"}
 {"at":"2026-12-20T09:53:28Z","by":"grenudi","id":"2c81839","project":"linux-phone-oco/docs","says":"docs(lab-tools): lab-tools' remark map to the software canon, 67 remarks ranked (#1374)"}
 {"at":"2026-12-13T17:29:24Z","by":"grenudi","id":"2ca0988","project":"linux-phone-oco/docs","says":"docs: orchestration-how-it-stands renewed 2026-12-13 (#1340)"}
 {"at":"2026-11-23T09:00:18Z","by":"grenudi","id":"2cbd310","project":"linux-phone-oco/docs","says":"docs(map): each pin's mover is named on its graph edge (moved_by), never a hand (#793)"}
@@ -1713,6 +1715,7 @@
 {"at":"2026-11-10T04:27:13Z","by":"grenudi","id":"4ec2109","project":"linux-phone-oco/docs","says":"feat(data): the device template - the conveyor for any phone, designed (#32)"}
 {"at":"2026-11-09T21:33:54Z","by":"grenudi","id":"4eca37d","project":"linux-phone-oco/docs","says":"feat(data): stereo speakers on surya, and the two upstream items they need (#12)"}
 {"at":"2026-11-19T22:26:12Z","by":"grenudi","id":"4ed1440","project":"linux-phone-oco/docs","says":"docs(decisions): the bring-up graph decision revised from the 1500-step measurements (#709)"}
+{"at":"2026-12-21T13:08:11Z","by":"grenudi","id":"4eeeb71","project":"linux-phone-oco/docs","says":"docs: the author's turn on the osctrl reply: sources linked in place (#1402)"}
 {"at":"2026-11-05T07:46:02Z","by":"grenudi","id":"4f4ba71","project":"linux-phone-oco/docs","says":"fix: _config.yml is actually valid YAML (#3)"}
 {"at":"2026-12-02T10:34:58Z","by":"grenudi","id":"4f77bb0","project":"linux-phone-oco/docs","says":"docs: research item typed-system-relations and the author's question (#1197)"}
 {"at":"2026-12-09T05:11:58Z","by":"grenudi","id":"4f8586e","project":"linux-phone-oco/docs","says":"docs(upstream): lore watch 2026-12-09, PMI8998 fuel gauge v1 (Heidelberg) (#1302)"}
@@ -1921,6 +1924,7 @@
 {"at":"2026-11-29T21:46:23Z","by":"grenudi","id":"74cfa8e","project":"linux-phone-oco/docs","says":"docs(decisions): kernel send identity - real name not hidden, brain-key signing (#1048)"}
 {"at":"2026-11-17T19:13:17Z","by":"grenudi","id":"7581b17","project":"linux-phone-oco/docs","says":"docs: walleye vendor-gadget2 built, try queued, v1 panic cause (no RD_GZIP) (#338)"}
 {"at":"2026-11-28T00:17:24Z","by":"grenudi","id":"759f9ee","project":"linux-phone-oco/docs","says":"docs(backlog): the skeleton's three slices rank right after it, before the rest of the chain (#961)"}
+{"at":"2026-12-21T13:02:33Z","by":"grenudi","id":"75c2b07","project":"linux-phone-oco/docs","says":"docs: the author's turn on the osctrl reply: verdicts said as our own view (#1400)"}
 {"at":"2026-11-17T17:10:37Z","by":"grenudi","id":"75dd496","project":"linux-phone-oco/docs","says":"docs: two signs from the patrol - agent folder over 3 KB, first reads of whole records (#256)"}
 {"at":"2026-11-18T14:11:11Z","by":"grenudi","id":"75f41fe","project":"linux-phone-oco/docs","says":"chore(backlog): upstreams lane - walleye's PMIC bite powered off, kernel series held (#495)"}
 {"at":"2026-12-02T16:20:57Z","by":"grenudi","id":"76145a3","project":"linux-phone-oco/docs","says":"docs(lab-tools): console-readable-on-debian done (lab-tools #734) (#1217)"}
@@ -2074,6 +2078,7 @@
 {"at":"2026-11-18T02:59:14Z","by":"grenudi","id":"90c2bae","project":"linux-phone-oco/docs","says":"docs: suspend-irq-quiet check built, its test row, backlog done (#412)"}
 {"at":"2026-11-17T22:00:28Z","by":"grenudi","id":"90dfaf8","project":"linux-phone-oco/docs","says":"docs(lab-tools): lpoco-host built and landed (#91), acceptance still to run (#380)"}
 {"at":"2026-11-18T14:19:08Z","by":"grenudi","id":"90e923d","project":"linux-phone-oco/docs","says":"docs(bringup-steps): research, decision and queue for bring-up steps as data (#497)"}
+{"at":"2026-12-21T11:45:31Z","by":"feeds","id":"9130404","project":"linux-phone-oco/docs","says":"chore(feed): data from the scheduled feeds"}
 {"at":"2026-12-02T07:54:13Z","by":"grenudi","id":"9133705","project":"linux-phone-oco/docs","says":"docs: split osfact's Debian pieces from osfact-root-deb (#1187)"}
 {"at":"2026-12-02T01:58:55Z","by":"grenudi","id":"9135d21","project":"linux-phone-oco/docs","says":"docs: osfact-root-apk done - the Alpine half was already built and passes (#1174)"}
 {"at":"2026-11-18T18:56:29Z","by":"grenudi","id":"9153da7","project":"linux-phone-oco/docs","says":"docs: the author's yes on the bring-up steps; steps-contract ships in docs' device layer (#527)"}
@@ -2162,6 +2167,7 @@
 {"at":"2026-11-30T18:38:54Z","by":"grenudi","id":"9f60e97","project":"linux-phone-oco/docs","says":"docs: record osfact scripts measured on CI and the call-limit test fix (#1092)"}
 {"at":"2026-11-10T01:02:21Z","by":"grenudi","id":"9f876a6","project":"linux-phone-oco/docs","says":"feat: the engine's matrix rule - the support page becomes a device-by-component grid (#18)"}
 {"at":"2026-11-17T18:30:27Z","by":"grenudi","id":"9f93158","project":"linux-phone-oco/docs","says":"docs: walleye: bisect from the accepted control (decision, build item) (#306)"}
+{"at":"2026-12-21T13:23:15Z","by":"grenudi","id":"9f9bf9b","project":"linux-phone-oco/docs","says":"docs: the osctrl certificate catch is general; tested on a provision-like environment (#1403)"}
 {"at":"2026-11-17T13:29:34Z","by":"grenudi","id":"9fc014b","project":"linux-phone-oco/docs","says":"docs: deep sleep's way back, decided and recorded before the next suspend (#206)"}
 {"at":"2026-11-26T02:39:53Z","by":"grenudi","id":"a021588","project":"linux-phone-oco/docs","says":"docs(backlog): an adb connection with user = root runs adb root itself (#925)"}
 {"at":"2026-11-11T17:32:51Z","by":"grenudi","id":"a028cc0","project":"linux-phone-oco/docs","says":"refactor: tad in Rust replaces the vendored Python engine (#61)"}
@@ -6353,6 +6359,7 @@
 {"at":"2026-11-14T15:33:06Z","by":"oco observe","id":"7f87d2c","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
 {"at":"2026-11-15T21:10:38Z","by":"oco observe","id":"7fe0fec","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
 {"at":"2026-11-15T09:34:47Z","by":"oco observe","id":"7fffaa3","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
+{"at":"2026-12-21T05:57:31Z","by":"oco observe","id":"809fc6f","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
 {"at":"2026-11-16T02:33:25Z","by":"oco observe","id":"80e6a04","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
 {"at":"2026-11-15T17:48:24Z","by":"oco observe","id":"82ceef9","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
 {"at":"2026-11-28T08:09:09Z","by":"oco observe","id":"830235a","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
@@ -8292,6 +8299,7 @@
 {"at":"2026-11-17T03:47:01Z","by":"oco harvest","id":"d34a062","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
 {"at":"2026-11-15T12:46:47Z","by":"oco harvest","id":"d35c827","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
 {"at":"2026-11-16T13:45:35Z","by":"oco harvest","id":"d3ae004","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
+{"at":"2026-12-21T05:43:22Z","by":"oco harvest","id":"d3ed19b","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
 {"at":"2026-11-15T10:35:39Z","by":"oco harvest","id":"d449141","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
 {"at":"2026-11-17T00:42:02Z","by":"oco harvest","id":"d46a400","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
 {"at":"2026-11-14T01:06:47Z","by":"oco harvest","id":"d46eebb","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
