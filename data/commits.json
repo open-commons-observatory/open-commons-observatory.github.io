@@ -1112,6 +1112,7 @@
 {"at":"2026-11-17T17:34:08Z","by":"grenudi","id":"b29fe99","project":"grenudi/ideal-knowledge-base","says":"fix: ikb: the installer pins ikb 0.5.0 (#46)"}
 {"at":"2026-12-03T14:24:40Z","by":"grenudi","id":"b2eb0ae","project":"grenudi/ideal-knowledge-base","says":"docs: backlog things-and-answers and the author's turn that opened it (#132)"}
 {"at":"2026-11-17T17:53:43Z","by":"github-actions[bot]","id":"b2fe7db","project":"grenudi/ideal-knowledge-base","says":"chore: release main (#55)"}
+{"at":"2026-12-21T05:30:40Z","by":"grenudi","id":"b446386","project":"grenudi/ideal-knowledge-base","says":"build: tad 0.19.1 (#182)"}
 {"at":"2026-11-17T14:50:06Z","by":"grenudi","id":"b9e6a12","project":"grenudi/ideal-knowledge-base","says":"fix: ikb: the release carries a .deb and an .rpm, as the conveyor needs (#22)"}
 {"at":"2026-11-17T17:58:06Z","by":"github-actions[bot]","id":"bbd2582","project":"grenudi/ideal-knowledge-base","says":"chore: release main (#57)"}
 {"at":"2026-11-17T12:12:51Z","by":"grenudi","id":"bdafc93","project":"grenudi/ideal-knowledge-base","says":"feat: a release waits until every follower answers the five queries with it laid (#15)"}
@@ -1839,6 +1840,7 @@
 {"at":"2026-11-18T13:35:40Z","by":"grenudi","id":"6436d5a","project":"linux-phone-oco/docs","says":"chore(backlog): the sxmo apk delivery waits on two conveyor fixes (#480)"}
 {"at":"2026-11-19T08:23:59Z","by":"grenudi","id":"64483b2","project":"linux-phone-oco/docs","says":"docs: lpoco-layer-pack slice 5 (token map, lab-tools #225) (#622)"}
 {"at":"2026-11-19T01:14:09Z","by":"grenudi","id":"6448bff","project":"linux-phone-oco/docs","says":"docs(research): a hardware-test layer with no phone shell; sxmo's cost measured, for the author (#586)"}
+{"at":"2026-12-21T05:11:37Z","by":"grenudi","id":"644cfce","project":"linux-phone-oco/docs","says":"docs(upstream): lore watch 2026-12-21 (#1398)"}
 {"at":"2026-11-18T14:46:47Z","by":"grenudi","id":"648fd3e","project":"linux-phone-oco/docs","says":"docs(base-graph): the repository graph measured; the device layer comes from docs (#509)"}
 {"at":"2026-11-18T09:33:30Z","by":"grenudi","id":"64d4e3f","project":"linux-phone-oco/docs","says":"chore(backlog): lpoco host, the rest: watcher units next (#440)"}
 {"at":"2026-11-16T23:40:58Z","by":"github-actions[bot]","id":"652ae0b","project":"linux-phone-oco/docs","says":"chore(main): release 0.1.0 (#72)"}
@@ -2475,6 +2477,7 @@
 {"at":"2026-11-17T17:48:43Z","by":"grenudi","id":"d8a7578","project":"linux-phone-oco/docs","says":"docs: docs: idealkb and device-template are upstreams; the chain follows by slice (#284)"}
 {"at":"2026-11-17T17:18:54Z","by":"grenudi","id":"d8deea6","project":"linux-phone-oco/docs","says":"docs: walleye's first fastboot boot heads its queue (#264)"}
 {"at":"2026-12-20T13:25:29Z","by":"grenudi","id":"d8f48bf","project":"linux-phone-oco/docs","says":"docs(lab-tools): two host refactors done (lab-tools #819, #822), session log (#1381)"}
+{"at":"2026-12-21T04:48:53Z","by":"grenudi","id":"d95e0a9","project":"linux-phone-oco/docs","says":"docs(patrol): drift round 2026-12-21, five signs and the round's entry (#1397)"}
 {"at":"2026-11-29T21:17:18Z","by":"grenudi","id":"d969412","project":"linux-phone-oco/docs","says":"docs(backlog): the self-reboot window closes on walleye's proof; bounds enforced at run time next (#1044)"}
 {"at":"2026-11-09T16:52:15Z","by":"grenudi","id":"d971a63","project":"linux-phone-oco/docs","says":"docs: state the project's goal, not only what this repo holds (#9)"}
 {"at":"2026-11-29T22:56:35Z","by":"grenudi","id":"d9b30af","project":"linux-phone-oco/docs","says":"docs(lab-tools): attended bounds enforced at run time, done (#1051)"}
@@ -2950,6 +2953,7 @@
 {"at":"2026-11-23T19:07:05Z","by":"grenudi","id":"2156ed7","project":"linux-phone-oco/google-walleye-lab","says":"test(walleye-tries): the four-state walk reaches step 21 and the way back on run 9's captured text (#921)"}
 {"at":"2026-11-19T14:40:34Z","by":"grenudi","id":"2167cdd","project":"linux-phone-oco/google-walleye-lab","says":"docs: walleye touch try on z21 passed, 3593 EV_ABS events; how the phone stands (#485)"}
 {"at":"2026-11-18T20:07:33Z","by":"grenudi","id":"21bd32f","project":"linux-phone-oco/google-walleye-lab","says":"walleye: the EDL way back researched - none known; the UFS wait holds; boot-chain read-back queued (#290)"}
+{"at":"2026-12-21T04:55:50Z","by":"grenudi","id":"21c1c26","project":"linux-phone-oco/google-walleye-lab","says":"docs(patrol): six signs from the drift round 2026-12-21 (#2013)"}
 {"at":"2026-11-30T21:22:34Z","by":"grenudi","id":"21c627d","project":"linux-phone-oco/google-walleye-lab","says":"walleye: the messagebus run is ready with its outcomes; queue osfact 0.16.1 (#1630)"}
 {"at":"2026-11-28T08:27:25Z","by":"grenudi","id":"21d8c8d","project":"linux-phone-oco/google-walleye-lab","says":"walleye: osfact run 4 on 0.3.0 with lab-tools' Alpine profile at that tag (#1390)"}
 {"at":"2026-11-27T09:27:20Z","by":"grenudi","id":"21eabad","project":"linux-phone-oco/google-walleye-lab","says":"feat(walleye): the modem boot procedure, firmware pushed in Rust (#1262)"}
@@ -6172,6 +6176,7 @@
 {"at":"2026-11-17T06:33:18Z","by":"oco observe","id":"4175a0f","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
 {"at":"2026-11-15T08:44:32Z","by":"oco observe","id":"420942d","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
 {"at":"2026-11-17T03:15:38Z","by":"oco observe","id":"42107a9","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
+{"at":"2026-12-20T21:48:45Z","by":"oco observe","id":"422e56c","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
 {"at":"2026-11-14T12:33:17Z","by":"oco observe","id":"424d87f","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
 {"at":"2026-11-15T10:33:15Z","by":"oco observe","id":"4260846","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
 {"at":"2026-11-14T19:54:55Z","by":"oco observe","id":"428f154","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
@@ -8291,6 +8296,7 @@
 {"at":"2026-11-17T00:42:02Z","by":"oco harvest","id":"d46a400","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
 {"at":"2026-11-14T01:06:47Z","by":"oco harvest","id":"d46eebb","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
 {"at":"2026-11-17T09:28:54Z","by":"oco harvest","id":"d4b1714","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
+{"at":"2026-12-20T21:39:42Z","by":"oco harvest","id":"d5c1739","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
 {"at":"2026-12-02T02:32:47Z","by":"oco harvest","id":"d68b09b","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
 {"at":"2026-11-15T11:41:19Z","by":"oco harvest","id":"d6a9fc8","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
 {"at":"2026-11-11T15:52:16Z","by":"oco harvest","id":"d6d3be8","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
