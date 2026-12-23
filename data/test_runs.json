@@ -234,3 +234,13 @@
 {"device_id":"xiaomi-surya","failed":0,"gaps":3,"id":"20261119-174249","kernel":"7.1.0-sm7150-calls+","passed":89,"project":"linux-phone-oco/surya-lab","run_at":"2026-11-19 17:42:49","shell":"swmo","skipped":8}
 {"device_id":"xiaomi-surya","failed":0,"gaps":3,"id":"20261119-174310","kernel":"7.1.0-sm7150-calls+","passed":89,"project":"linux-phone-oco/surya-lab","run_at":"2026-11-19 17:43:10","shell":"swmo","skipped":8}
 {"device_id":"xiaomi-surya","failed":1,"gaps":3,"id":"20261223-002438","kernel":"7.1.0-sm7150-calls+","passed":88,"project":"linux-phone-oco/surya-lab","run_at":"2026-12-23 00:24:38","shell":"swmo","skipped":8}
+{"device_id":"xiaomi-surya","failed":2,"gaps":3,"id":"20261223-020657","kernel":"7.1.0-sm7150-calls+","passed":87,"project":"linux-phone-oco/surya-lab","run_at":"2026-12-23 02:06:57","shell":"swmo","skipped":8}
+{"device_id":"xiaomi-surya","failed":0,"gaps":3,"id":"20261223-135552","kernel":"7.1.0-sm7150-calls+","passed":89,"project":"linux-phone-oco/surya-lab","run_at":"2026-12-23 13:55:52","shell":"swmo","skipped":8}
+{"device_id":"xiaomi-surya","failed":1,"gaps":0,"id":"20261223-145219","kernel":"7.1.0-sm7150-calls+","passed":1,"project":"linux-phone-oco/surya-lab","run_at":"2026-12-23 14:52:19","shell":"none","skipped":1}
+{"device_id":"xiaomi-surya","failed":0,"gaps":0,"id":"20261223-145653","kernel":"7.1.0-sm7150-calls+","passed":3,"project":"linux-phone-oco/surya-lab","run_at":"2026-12-23 14:56:53","shell":"none","skipped":0}
+{"device_id":"xiaomi-surya","failed":0,"gaps":3,"id":"20261223-150520","kernel":"7.1.0-sm7150-calls+","passed":89,"project":"linux-phone-oco/surya-lab","run_at":"2026-12-23 15:05:20","shell":"swmo","skipped":8}
+{"device_id":"xiaomi-surya","failed":0,"gaps":3,"id":"20261223-195612","kernel":"7.1.0-sm7150-calls+","passed":36,"project":"linux-phone-oco/surya-lab","run_at":"2026-12-23 19:56:12","shell":"none","skipped":18}
+{"device_id":"xiaomi-surya","failed":0,"gaps":3,"id":"20261223-195943","kernel":"7.1.0-sm7150-calls+","passed":89,"project":"linux-phone-oco/surya-lab","run_at":"2026-12-23 19:59:43","shell":"swmo","skipped":8}
+{"device_id":"xiaomi-surya","failed":0,"gaps":3,"id":"20261223-202146","kernel":"7.1.0-sm7150-calls+","passed":89,"project":"linux-phone-oco/surya-lab","run_at":"2026-12-23 20:21:46","shell":"swmo","skipped":8}
+{"device_id":"xiaomi-surya","failed":0,"gaps":3,"id":"20261223-210618","kernel":"7.1.0-sm7150-calls+","passed":37,"project":"linux-phone-oco/surya-lab","run_at":"2026-12-23 21:06:18","shell":"none","skipped":18}
+{"device_id":"xiaomi-surya","failed":0,"gaps":3,"id":"20261223-210839","kernel":"7.1.0-sm7150-calls+","passed":89,"project":"linux-phone-oco/surya-lab","run_at":"2026-12-23 21:08:39","shell":"swmo","skipped":8}
