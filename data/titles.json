@@ -42,6 +42,7 @@
 {"id":"AGENTS.md:AGENTS.md - working in ideal-agent","line":1,"name":"AGENTS.md - working in ideal-agent","path":"AGENTS.md","project":"grenudi/ideal-agent"}
 {"id":"bin/README.md:bin/ - idealkb's generic tools","line":1,"name":"bin/ - idealkb's generic tools","path":"bin/README.md","project":"grenudi/ideal-agent"}
 {"id":"crates/README.md:Crates","line":1,"name":"Crates","path":"crates/README.md","project":"grenudi/ideal-agent"}
+{"id":"crates/land/tests/README.md:tests/ - land's tests","line":1,"name":"tests/ - land's tests","path":"crates/land/tests/README.md","project":"grenudi/ideal-agent"}
 {"id":"data/README.md:data/ - the base","line":1,"name":"data/ - the base","path":"data/README.md","project":"grenudi/ideal-agent"}
 {"id":"docs/README.md:docs/ - the pages for people","line":1,"name":"docs/ - the pages for people","path":"docs/README.md","project":"grenudi/ideal-agent"}
 {"id":"hooks/README.md:hooks/ - which command each Claude Code hook runs","line":1,"name":"hooks/ - which command each Claude Code hook runs","path":"hooks/README.md","project":"grenudi/ideal-agent"}
@@ -233,7 +234,7 @@
 {"id":"build/initramfs-osfact-nfc/README.md:The osfact NFC image's ramdisk (item walleye-osfact-image-nfc)","line":1,"name":"The osfact NFC image's ramdisk (item walleye-osfact-image-nfc)","path":"build/initramfs-osfact-nfc/README.md","project":"linux-phone-oco/google-walleye-lab"}
 {"id":"build/initramfs-slpi/README.md:initramfs-slpi - the ramdisk of the SLPI image","line":1,"name":"initramfs-slpi - the ramdisk of the SLPI image","path":"build/initramfs-slpi/README.md","project":"linux-phone-oco/google-walleye-lab"}
 {"id":"data/README.md:data - this base's database (tad)","line":1,"name":"data - this base's database (tad)","path":"data/README.md","project":"linux-phone-oco/google-walleye-lab"}
-{"id":"docs/README.md:docs - pages rendered from data/","line":1,"name":"docs - pages rendered from data/","path":"docs/README.md","project":"linux-phone-oco/google-walleye-lab"}
+{"id":"docs/README.md:docs - pages for people","line":1,"name":"docs - pages for people","path":"docs/README.md","project":"linux-phone-oco/google-walleye-lab"}
 {"id":"dt/README.md:dt - device-tree sources for the Pixel 2, built into the kernel by build/","line":1,"name":"dt - device-tree sources for the Pixel 2, built into the kernel by build/","path":"dt/README.md","project":"linux-phone-oco/google-walleye-lab"}
 {"id":"kernel/README.md:kernel - what the Pixel 2's kernel is made of","line":1,"name":"kernel - what the Pixel 2's kernel is made of","path":"kernel/README.md","project":"linux-phone-oco/google-walleye-lab"}
 {"id":"kernel/audio-adsp-q6/README.md:ADSP, q6 and Quaternary MI2S: the series and the part's record","line":1,"name":"ADSP, q6 and Quaternary MI2S: the series and the part's record","path":"kernel/audio-adsp-q6/README.md","project":"linux-phone-oco/google-walleye-lab"}
@@ -394,6 +395,11 @@
 {"id":"osfact/docs/design.md:osfact's design: device, distribution, parts, image - the words, the files, and why they are data","line":1,"name":"osfact's design: device, distribution, parts, image - the words, the files, and why they are data","path":"osfact/docs/design.md","project":"linux-phone-oco/lab-tools"}
 {"id":"packaging/README.md:packaging - how the lpoco family is packaged","line":1,"name":"packaging - how the lpoco family is packaged","path":"packaging/README.md","project":"linux-phone-oco/lab-tools"}
 {"id":"parts/README.md:parts: osfact parts shared by many phones","line":1,"name":"parts: osfact parts shared by many phones","path":"parts/README.md","project":"linux-phone-oco/lab-tools"}
+{"id":"root-finder/CHANGELOG.md:Changelog","line":1,"name":"Changelog","path":"root-finder/CHANGELOG.md","project":"linux-phone-oco/lab-tools"}
+{"id":"root-finder/README.md:root-finder - lpoco-root-finder: is there a root of ours on the partition of this name?","line":1,"name":"root-finder - lpoco-root-finder: is there a root of ours on the partition of this name?","path":"root-finder/README.md","project":"linux-phone-oco/lab-tools"}
+{"id":"root-finder/tests/fixtures/SOURCES.md:Where these bytes come from","line":1,"name":"Where these bytes come from","path":"root-finder/tests/fixtures/SOURCES.md","project":"linux-phone-oco/lab-tools"}
+{"id":"text-tidy/CHANGELOG.md:Changelog","line":1,"name":"Changelog","path":"text-tidy/CHANGELOG.md","project":"linux-phone-oco/lab-tools"}
+{"id":"text-tidy/README.md:text-tidy","line":1,"name":"text-tidy","path":"text-tidy/README.md","project":"linux-phone-oco/lab-tools"}
 {"id":"tone/CHANGELOG.md:Changelog","line":1,"name":"Changelog","path":"tone/CHANGELOG.md","project":"linux-phone-oco/lab-tools"}
 {"id":"tone/README.md:tone - Make a test tone, and find it in a recording - so a device's speaker can test its microphone","line":1,"name":"tone - Make a test tone, and find it in a recording - so a device's speaker can test its microphone","path":"tone/README.md","project":"linux-phone-oco/lab-tools"}
 {"id":"AGENTS.md:surya-lab - notes for agents","line":1,"name":"surya-lab - notes for agents","path":"AGENTS.md","project":"linux-phone-oco/surya-lab"}
@@ -453,9 +459,6 @@
 {"id":"research/surya-root-hour/2026-12-24/README.md:The root from memory: two starts, then the hour, which ended (n)","line":1,"name":"The root from memory: two starts, then the hour, which ended (n)","path":"research/surya-root-hour/2026-12-24/README.md","project":"linux-phone-oco/surya-lab"}
 {"id":"research/surya-starts-from-boot/2026-12-24-way-to-fastboot/README.md:The image that shows the way to fastboot, rehearsed in a virtual machine (2026-12-24)","line":1,"name":"The image that shows the way to fastboot, rehearsed in a virtual machine (2026-12-24)","path":"research/surya-starts-from-boot/2026-12-24-way-to-fastboot/README.md","project":"linux-phone-oco/surya-lab"}
 {"id":"research/surya-starts-from-boot/2026-12-24-way/README.md:Our image finds no root of ours and reaches the bootloader by itself, from memory","line":1,"name":"Our image finds no root of ours and reaches the bootloader by itself, from memory","path":"research/surya-starts-from-boot/2026-12-24-way/README.md","project":"linux-phone-oco/surya-lab"}
-{"id":"root-finder/CHANGELOG.md:Changelog","line":1,"name":"Changelog","path":"root-finder/CHANGELOG.md","project":"linux-phone-oco/surya-lab"}
-{"id":"root-finder/README.md:root-finder - lpoco-root-finder: is there a root of ours on the partition of this name?","line":1,"name":"root-finder - lpoco-root-finder: is there a root of ours on the partition of this name?","path":"root-finder/README.md","project":"linux-phone-oco/surya-lab"}
-{"id":"root-finder/tests/fixtures/SOURCES.md:Where these bytes come from","line":1,"name":"Where these bytes come from","path":"root-finder/tests/fixtures/SOURCES.md","project":"linux-phone-oco/surya-lab"}
 {"id":"rootfs/README.md:rootfs - surya's files of the parts not yet osfact parts, each at the path it has on the phone","line":1,"name":"rootfs - surya's files of the parts not yet osfact parts, each at the path it has on the phone","path":"rootfs/README.md","project":"linux-phone-oco/surya-lab"}
 {"id":"tests/README.md:tests - checks of this lab, by where they run","line":1,"name":"tests - checks of this lab, by where they run","path":"tests/README.md","project":"linux-phone-oco/surya-lab"}
 {"id":"CONTRIBUTING.md:Adding a phone","line":1,"name":"Adding a phone","path":"CONTRIBUTING.md","project":"linux-phone-oco/sxmo-deviceprofiles"}
