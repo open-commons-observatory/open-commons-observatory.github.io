@@ -331,6 +331,7 @@
 {"bytes":3014,"id":"procedures/transport-on-the-pixel-2.rs","lines":39,"path":"procedures/transport-on-the-pixel-2.rs","project":"linux-phone-oco/google-walleye-lab"}
 {"bytes":6499,"id":"procedures/ufs-matched-image-on-the-pixel-2.rs","lines":66,"path":"procedures/ufs-matched-image-on-the-pixel-2.rs","project":"linux-phone-oco/google-walleye-lab"}
 {"bytes":1595,"id":"procedures/way-back-on-the-pixel-2.rs","lines":33,"path":"procedures/way-back-on-the-pixel-2.rs","project":"linux-phone-oco/google-walleye-lab"}
+{"bytes":3843,"id":"research/walleye-bootimage/2026-12-25-debian-4n/held-write-test.rs","lines":119,"path":"research/walleye-bootimage/2026-12-25-debian-4n/held-write-test.rs","project":"linux-phone-oco/google-walleye-lab"}
 {"bytes":2092,"id":"tools/walleye-cmdline-budget/src/cli.rs","lines":58,"path":"tools/walleye-cmdline-budget/src/cli.rs","project":"linux-phone-oco/google-walleye-lab"}
 {"bytes":4501,"id":"tools/walleye-cmdline-budget/src/lib.rs","lines":111,"path":"tools/walleye-cmdline-budget/src/lib.rs","project":"linux-phone-oco/google-walleye-lab"}
 {"bytes":1093,"id":"tools/walleye-cmdline-budget/src/main.rs","lines":36,"path":"tools/walleye-cmdline-budget/src/main.rs","project":"linux-phone-oco/google-walleye-lab"}
@@ -405,14 +406,14 @@
 {"bytes":14049,"id":"tools/walleye-petter/tests/handover.rs","lines":419,"path":"tools/walleye-petter/tests/handover.rs","project":"linux-phone-oco/google-walleye-lab"}
 {"bytes":1555,"id":"tools/walleye-petter/tests/line.rs","lines":52,"path":"tools/walleye-petter/tests/line.rs","project":"linux-phone-oco/google-walleye-lab"}
 {"bytes":3506,"id":"tools/walleye-proven-image/src/cli.rs","lines":75,"path":"tools/walleye-proven-image/src/cli.rs","project":"linux-phone-oco/google-walleye-lab"}
-{"bytes":43850,"id":"tools/walleye-proven-image/src/lib.rs","lines":1002,"path":"tools/walleye-proven-image/src/lib.rs","project":"linux-phone-oco/google-walleye-lab"}
+{"bytes":45355,"id":"tools/walleye-proven-image/src/lib.rs","lines":1034,"path":"tools/walleye-proven-image/src/lib.rs","project":"linux-phone-oco/google-walleye-lab"}
 {"bytes":3850,"id":"tools/walleye-proven-image/src/main.rs","lines":118,"path":"tools/walleye-proven-image/src/main.rs","project":"linux-phone-oco/google-walleye-lab"}
 {"bytes":2494,"id":"tools/walleye-proven-image/src/packs.rs","lines":57,"path":"tools/walleye-proven-image/src/packs.rs","project":"linux-phone-oco/google-walleye-lab"}
 {"bytes":34144,"id":"tools/walleye-proven-image/src/read.rs","lines":876,"path":"tools/walleye-proven-image/src/read.rs","project":"linux-phone-oco/google-walleye-lab"}
 {"bytes":13431,"id":"tools/walleye-proven-image/src/steps.rs","lines":276,"path":"tools/walleye-proven-image/src/steps.rs","project":"linux-phone-oco/google-walleye-lab"}
 {"bytes":8582,"id":"tools/walleye-proven-image/tests/kept_kernel.rs","lines":221,"path":"tools/walleye-proven-image/tests/kept_kernel.rs","project":"linux-phone-oco/google-walleye-lab"}
 {"bytes":11668,"id":"tools/walleye-proven-image/tests/pack_by_content.rs","lines":287,"path":"tools/walleye-proven-image/tests/pack_by_content.rs","project":"linux-phone-oco/google-walleye-lab"}
-{"bytes":37676,"id":"tools/walleye-proven-image/tests/proven.rs","lines":943,"path":"tools/walleye-proven-image/tests/proven.rs","project":"linux-phone-oco/google-walleye-lab"}
+{"bytes":40655,"id":"tools/walleye-proven-image/tests/proven.rs","lines":1007,"path":"tools/walleye-proven-image/tests/proven.rs","project":"linux-phone-oco/google-walleye-lab"}
 {"bytes":22840,"id":"tools/walleye-proven-image/tests/steps.rs","lines":556,"path":"tools/walleye-proven-image/tests/steps.rs","project":"linux-phone-oco/google-walleye-lab"}
 {"bytes":8937,"id":"tools/walleye-proven-image/tests/steps_check.rs","lines":225,"path":"tools/walleye-proven-image/tests/steps_check.rs","project":"linux-phone-oco/google-walleye-lab"}
 {"bytes":8860,"id":"tools/walleye-proven-image/tests/ufs_check.rs","lines":234,"path":"tools/walleye-proven-image/tests/ufs_check.rs","project":"linux-phone-oco/google-walleye-lab"}
@@ -594,7 +595,7 @@
 {"bytes":1324,"id":"devlab/tests/env_read_once.rs","lines":40,"path":"devlab/tests/env_read_once.rs","project":"linux-phone-oco/lab-tools"}
 {"bytes":10809,"id":"devlab/tests/gather_state.rs","lines":299,"path":"devlab/tests/gather_state.rs","project":"linux-phone-oco/lab-tools"}
 {"bytes":10861,"id":"devlab/tests/help.rs","lines":320,"path":"devlab/tests/help.rs","project":"linux-phone-oco/lab-tools"}
-{"bytes":44951,"id":"devlab/tests/judge.rs","lines":1214,"path":"devlab/tests/judge.rs","project":"linux-phone-oco/lab-tools"}
+{"bytes":45051,"id":"devlab/tests/judge.rs","lines":1215,"path":"devlab/tests/judge.rs","project":"linux-phone-oco/lab-tools"}
 {"bytes":7158,"id":"devlab/tests/keeper_release.rs","lines":197,"path":"devlab/tests/keeper_release.rs","project":"linux-phone-oco/lab-tools"}
 {"bytes":7146,"id":"devlab/tests/manifest_check.rs","lines":201,"path":"devlab/tests/manifest_check.rs","project":"linux-phone-oco/lab-tools"}
 {"bytes":1702,"id":"devlab/tests/names_in_messages.rs","lines":52,"path":"devlab/tests/names_in_messages.rs","project":"linux-phone-oco/lab-tools"}
@@ -634,6 +635,7 @@
 {"bytes":11094,"id":"health/tests/composed_base.rs","lines":306,"path":"health/tests/composed_base.rs","project":"linux-phone-oco/lab-tools"}
 {"bytes":5912,"id":"health/tests/console_readable.rs","lines":153,"path":"health/tests/console_readable.rs","project":"linux-phone-oco/lab-tools"}
 {"bytes":841,"id":"health/tests/help.rs","lines":26,"path":"health/tests/help.rs","project":"linux-phone-oco/lab-tools"}
+{"bytes":10275,"id":"health/tests/modem_answer.rs","lines":262,"path":"health/tests/modem_answer.rs","project":"linux-phone-oco/lab-tools"}
 {"bytes":8964,"id":"health/tests/no_declaration.rs","lines":233,"path":"health/tests/no_declaration.rs","project":"linux-phone-oco/lab-tools"}
 {"bytes":7945,"id":"health/tests/openrc_after_boot_state.rs","lines":179,"path":"health/tests/openrc_after_boot_state.rs","project":"linux-phone-oco/lab-tools"}
 {"bytes":11211,"id":"health/tests/pieces_report.rs","lines":303,"path":"health/tests/pieces_report.rs","project":"linux-phone-oco/lab-tools"}
