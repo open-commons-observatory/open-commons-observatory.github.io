@@ -581,7 +581,7 @@
 {"bytes":7317,"id":"debian/first-start.md","lines":104,"path":"debian/first-start.md","project":"linux-phone-oco/surya-lab"}
 {"bytes":223,"id":"docs/README.md","lines":4,"path":"docs/README.md","project":"linux-phone-oco/surya-lab"}
 {"bytes":8274,"id":"docs/composed/decisions.md","lines":46,"path":"docs/composed/decisions.md","project":"linux-phone-oco/surya-lab"}
-{"bytes":6746,"id":"docs/composed/next.md","lines":56,"path":"docs/composed/next.md","project":"linux-phone-oco/surya-lab"}
+{"bytes":6884,"id":"docs/composed/next.md","lines":57,"path":"docs/composed/next.md","project":"linux-phone-oco/surya-lab"}
 {"bytes":2458,"id":"docs/composed/stands.md","lines":28,"path":"docs/composed/stands.md","project":"linux-phone-oco/surya-lab"}
 {"bytes":3121,"id":"kernel/README.md","lines":37,"path":"kernel/README.md","project":"linux-phone-oco/surya-lab"}
 {"bytes":4616,"id":"procedures/README.md","lines":52,"path":"procedures/README.md","project":"linux-phone-oco/surya-lab"}
@@ -591,7 +591,7 @@
 {"bytes":7989,"id":"procedures/road-to-the-wipe.md","lines":84,"path":"procedures/road-to-the-wipe.md","project":"linux-phone-oco/surya-lab"}
 {"bytes":7390,"id":"procedures/small-image.md","lines":95,"path":"procedures/small-image.md","project":"linux-phone-oco/surya-lab"}
 {"bytes":6847,"id":"procedures/way-back-to-the-kept-image.md","lines":89,"path":"procedures/way-back-to-the-kept-image.md","project":"linux-phone-oco/surya-lab"}
-{"bytes":4767,"id":"procedures/way-to-fastboot.md","lines":65,"path":"procedures/way-to-fastboot.md","project":"linux-phone-oco/surya-lab"}
+{"bytes":4935,"id":"procedures/way-to-fastboot.md","lines":67,"path":"procedures/way-to-fastboot.md","project":"linux-phone-oco/surya-lab"}
 {"bytes":150,"id":"queries/README.md","lines":3,"path":"queries/README.md","project":"linux-phone-oco/surya-lab"}
 {"bytes":122,"id":"records/README.md","lines":3,"path":"records/README.md","project":"linux-phone-oco/surya-lab"}
 {"bytes":279,"id":"research/README.md","lines":4,"path":"research/README.md","project":"linux-phone-oco/surya-lab"}
@@ -638,7 +638,8 @@
 {"bytes":1113,"id":"research/surya-starts-from-boot/2026-12-24-default-boot/README.md","lines":13,"path":"research/surya-starts-from-boot/2026-12-24-default-boot/README.md","project":"linux-phone-oco/surya-lab"}
 {"bytes":1304,"id":"research/surya-starts-from-boot/2026-12-24-way-to-fastboot/README.md","lines":17,"path":"research/surya-starts-from-boot/2026-12-24-way-to-fastboot/README.md","project":"linux-phone-oco/surya-lab"}
 {"bytes":422,"id":"research/surya-starts-from-boot/2026-12-24-way/README.md","lines":5,"path":"research/surya-starts-from-boot/2026-12-24-way/README.md","project":"linux-phone-oco/surya-lab"}
-{"bytes":1832,"id":"research/surya-starts-from-boot/2026-12-26-default-boot/README.md","lines":27,"path":"research/surya-starts-from-boot/2026-12-26-default-boot/README.md","project":"linux-phone-oco/surya-lab"}
+{"bytes":1992,"id":"research/surya-starts-from-boot/2026-12-26-default-boot/README.md","lines":28,"path":"research/surya-starts-from-boot/2026-12-26-default-boot/README.md","project":"linux-phone-oco/surya-lab"}
+{"bytes":2366,"id":"research/surya-up-part/2026-12-24-vm/README.md","lines":38,"path":"research/surya-up-part/2026-12-24-vm/README.md","project":"linux-phone-oco/surya-lab"}
 {"bytes":612,"id":"research/surya-way-back/2026-12-24/README.md","lines":8,"path":"research/surya-way-back/2026-12-24/README.md","project":"linux-phone-oco/surya-lab"}
 {"bytes":2826,"id":"rootfs/README.md","lines":34,"path":"rootfs/README.md","project":"linux-phone-oco/surya-lab"}
 {"bytes":511,"id":"tests/README.md","lines":6,"path":"tests/README.md","project":"linux-phone-oco/surya-lab"}

@@ -2520,6 +2520,7 @@
 {"at":"2026-11-18T15:12:25Z","by":"grenudi","id":"a1c60a5","project":"linux-phone-oco/docs","says":"feat: the device layer in device-layer/, served to the device bases by docs (#514)"}
 {"at":"2026-11-19T13:51:33Z","by":"grenudi","id":"a2017be","project":"linux-phone-oco/docs","says":"feat(decisions): attended steps name the physical act; a bench backend does it (#655)"}
 {"at":"2026-11-29T18:28:07Z","by":"grenudi","id":"a20fbe1","project":"linux-phone-oco/docs","says":"docs(backlog): lab-tools' order after the kernel research - the proven-list gate first (#1035)"}
+{"at":"2026-12-26T10:57:43Z","by":"feeds","id":"a257954","project":"linux-phone-oco/docs","says":"chore(feed): data from the scheduled feeds"}
 {"at":"2026-12-03T07:55:12Z","by":"grenudi","id":"a281b7c","project":"linux-phone-oco/docs","says":"docs(lab-tools): device.toml schema line moved by rhizoid (from walleye #1830) (#1230)"}
 {"at":"2026-11-19T13:32:14Z","by":"grenudi","id":"a29ed59","project":"linux-phone-oco/docs","says":"feat(decisions): procedures read their values from the named device's device.toml (#651)"}
 {"at":"2026-11-18T17:55:33Z","by":"grenudi","id":"a2a92bc","project":"linux-phone-oco/docs","says":"docs(lab-tools): manifest-one-schema done, session log (#523)"}
@@ -6254,6 +6255,7 @@
 {"at":"2026-11-19T06:11:17Z","by":"grenudi","id":"2f39e87","project":"linux-phone-oco/surya-lab","says":"surya: device.toml [health] suspend_stop sensorspd; record and hand-over (#363)"}
 {"at":"2026-12-25T04:07:48Z","by":"grenudi","id":"2f4a40d","project":"linux-phone-oco/surya-lab","says":"feat(root): hung-restart-ends is proven, 2e16307be842 is the proven root (#696)"}
 {"at":"2026-12-14T21:54:44Z","by":"grenudi","id":"2f73568","project":"linux-phone-oco/surya-lab","says":"build: tad 0.19.1 (#497)"}
+{"at":"2026-12-26T06:13:03Z","by":"grenudi","id":"3029bc5","project":"linux-phone-oco/surya-lab","says":"feat(root): the part up as a candidate, so the root says it is well under D (#722)"}
 {"at":"2026-11-10T22:56:20Z","by":"grenudi","id":"30d4a21","project":"linux-phone-oco/surya-lab","says":"fix: what the ear heard is withdrawn - the microphone moved (#43)"}
 {"at":"2026-11-19T17:10:47Z","by":"grenudi","id":"30d62f0","project":"linux-phone-oco/surya-lab","says":"surya: the author is at the phone as witness for the attended session (#450)"}
 {"at":"2026-11-09T16:52:27Z","by":"grenudi","id":"30f139d","project":"linux-phone-oco/surya-lab","says":"docs: the lab is for the whole phone; audio is the current front (#1)"}
@@ -6763,6 +6765,7 @@
 {"at":"2026-12-23T20:32:10Z","by":"grenudi","id":"e4138cf","project":"linux-phone-oco/surya-lab","says":"docs(plan): nothing is kept across starts, and a composition is proven over three (#597)"}
 {"at":"2026-11-09T14:20:29Z","by":"grenudi","id":"e4c336d","project":"linux-phone-oco/surya-lab","says":"feat: flash/flash-dtb.sh - flash a stock image with one device tree swapped in"}
 {"at":"2026-12-23T21:11:45Z","by":"grenudi","id":"e60c650","project":"linux-phone-oco/surya-lab","says":"docs: surya's root ran its own health check from its timer, outcome (a) (#606)"}
+{"at":"2026-12-26T08:01:37Z","by":"grenudi","id":"e6b6d84","project":"linux-phone-oco/surya-lab","says":"docs(surya): D and the root with up shown on the phone, from memory (#723)"}
 {"at":"2026-11-18T20:43:59Z","by":"grenudi","id":"e6f254b","project":"linux-phone-oco/surya-lab","says":"docs: settle sxmo-migration-diff (package newer, ours equal) and how the phone stands (#302)"}
 {"at":"2026-12-03T01:05:17Z","by":"grenudi","id":"e78b5d9","project":"linux-phone-oco/surya-lab","says":"build: ideal-knowledge-base 0.32.0 (#482)"}
 {"at":"2026-11-19T15:20:44Z","by":"grenudi","id":"e7a5a9f","project":"linux-phone-oco/surya-lab","says":"surya: the procedures move waits for lpoco attended on the lab machine (#438)"}
@@ -7236,6 +7239,7 @@
 {"at":"2026-11-16T08:30:29Z","by":"oco observe","id":"8abde28","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
 {"at":"2026-12-04T08:05:19Z","by":"oco observe","id":"8acd6ae","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
 {"at":"2026-11-13T16:22:17Z","by":"oco observe","id":"8b4b9e3","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
+{"at":"2026-12-26T06:19:20Z","by":"oco observe","id":"8b7080a","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
 {"at":"2026-11-17T08:11:23Z","by":"oco observe","id":"8b90546","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
 {"at":"2026-11-14T12:48:10Z","by":"oco observe","id":"8bb3387","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
 {"at":"2026-11-14T20:17:56Z","by":"oco observe","id":"8be4114","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
@@ -8900,6 +8904,7 @@
 {"at":"2026-11-14T17:01:58Z","by":"oco harvest","id":"91bc2ca","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
 {"at":"2026-11-14T19:59:48Z","by":"grenudi","id":"922fb53","project":"open-commons-observatory/open-commons-observatory.github.io","record":"g-20261114-195930","says":"docs: the practice of the board says what is so of a next step (#81)"}
 {"at":"2026-11-14T14:58:57Z","by":"oco harvest","id":"924beee","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
+{"at":"2026-12-26T05:56:06Z","by":"oco harvest","id":"925c7b4","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
 {"at":"2026-11-17T09:18:31Z","by":"oco harvest","id":"92a726f","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
 {"at":"2026-11-10T18:13:01Z","by":"oco harvest","id":"92c9082","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
 {"at":"2026-11-12T13:50:08Z","by":"oco harvest","id":"92f5f14","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
