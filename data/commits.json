@@ -7341,6 +7341,7 @@
 {"at":"2026-11-17T15:33:44Z","by":"oco observe","id":"af25680","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
 {"at":"2026-12-23T06:19:41Z","by":"oco observe","id":"af31f46","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
 {"at":"2026-11-14T01:03:33Z","by":"oco observe","id":"af72fe5","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
+{"at":"2026-12-26T13:30:47Z","by":"oco observe","id":"aff0576","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
 {"at":"2026-12-17T22:18:29Z","by":"oco observe","id":"b01c372","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
 {"at":"2026-11-13T18:09:58Z","by":"oco observe","id":"b07a714","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
 {"at":"2026-11-26T08:40:24Z","by":"oco observe","id":"b09e7ec","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
@@ -8633,6 +8634,7 @@
 {"at":"2026-11-11T13:43:45Z","by":"grenudi","id":"4f46e86","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: patching source by text is automated by structural edits (#59)"}
 {"at":"2026-11-25T21:45:35Z","by":"oco harvest","id":"4fa1321","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
 {"at":"2026-11-15T05:00:10Z","by":"oco harvest","id":"4fa34e0","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
+{"at":"2026-12-26T13:05:48Z","by":"oco harvest","id":"5059d8e","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
 {"at":"2026-11-11T12:06:26Z","by":"oco harvest","id":"5092197","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
 {"at":"2026-12-13T21:38:39Z","by":"oco harvest","id":"50d4db9","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
 {"at":"2026-11-10T21:52:55Z","by":"grenudi","id":"50de271","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: Essence - the signature view, recorded; the -oco naming settled (#32)"}
