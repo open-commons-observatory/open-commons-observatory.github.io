@@ -360,6 +360,7 @@
 {"id":"tests/health/README.md:This phone's own health checks","line":1,"name":"This phone's own health checks","path":"tests/health/README.md","project":"linux-phone-oco/google-walleye-lab"}
 {"id":"tests/host/part-compare.d/README.md:part-compare lists","line":1,"name":"part-compare lists","path":"tests/host/part-compare.d/README.md","project":"linux-phone-oco/google-walleye-lab"}
 {"id":"tools/README.md:tools - this lab's own programs (Rust)","line":1,"name":"tools - this lab's own programs (Rust)","path":"tools/README.md","project":"linux-phone-oco/google-walleye-lab"}
+{"id":"tools/walleye-debian-root/tests/fixtures/SOURCES.md:Where each captured file comes from","line":1,"name":"Where each captured file comes from","path":"tools/walleye-debian-root/tests/fixtures/SOURCES.md","project":"linux-phone-oco/google-walleye-lab"}
 {"id":"AGENTS.md:AGENTS.md - linux-phone-oco/lab-tools","line":1,"name":"AGENTS.md - linux-phone-oco/lab-tools","path":"AGENTS.md","project":"linux-phone-oco/lab-tools"}
 {"id":"attended/CHANGELOG.md:Changelog","line":1,"name":"Changelog","path":"attended/CHANGELOG.md","project":"linux-phone-oco/lab-tools"}
 {"id":"attended/README.md:attended - lpoco attended: a lane's attended procedure as a plain list of named steps that each stop the run, with --dry-run and a log","line":1,"name":"attended - lpoco attended: a lane's attended procedure as a plain list of named steps that each stop the run, with --dry-run and a log","path":"attended/README.md","project":"linux-phone-oco/lab-tools"}
