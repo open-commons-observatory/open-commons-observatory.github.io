@@ -2646,6 +2646,7 @@
 {"at":"2026-11-18T19:24:34Z","by":"grenudi","id":"b6e0ef4","project":"linux-phone-oco/docs","says":"feat(queries): milestones name goal steps - step:daily-usable-phone@DEVICE (#540)"}
 {"at":"2026-11-17T01:38:21Z","by":"grenudi","id":"b6f5db4","project":"linux-phone-oco/docs","says":"feat: Tests: a known gap counted apart from a failure, in every run (#98)"}
 {"at":"2026-12-19T10:00:17Z","by":"feeds","id":"b724b23","project":"linux-phone-oco/docs","says":"chore(feed): data from the scheduled feeds"}
+{"at":"2026-12-27T11:09:05Z","by":"feeds","id":"b75a53b","project":"linux-phone-oco/docs","says":"chore(feed): data from the scheduled feeds"}
 {"at":"2026-12-02T10:40:20Z","by":"grenudi","id":"b793676","project":"linux-phone-oco/docs","says":"docs(backlog): the lanes' logic-in-shell scripts refactored whole, after typed relations (#1199)"}
 {"at":"2026-12-12T17:50:13Z","by":"grenudi","id":"b798ec0","project":"linux-phone-oco/docs","says":"docs: the author's resume turn; orchestration-how-it-stands for the renewal (#1326)"}
 {"at":"2026-11-17T16:43:25Z","by":"grenudi","id":"b7c01a1","project":"linux-phone-oco/docs","says":"walleye first boot tries (#247)"}
@@ -7260,6 +7261,7 @@
 {"at":"2026-11-14T21:35:37Z","by":"grenudi","id":"9106643","project":"marshall-oco/marshall-oco.github.io","record":"g-20261114-213521","says":"ci: the observatory observes by holding: what a route reads reaches the page (#10)"}
 {"at":"2026-11-15T10:01:41Z","by":"oco observe","id":"9149196","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
 {"at":"2026-11-16T06:18:23Z","by":"oco observe","id":"91d0688","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
+{"at":"2026-12-27T06:06:44Z","by":"oco observe","id":"91f902f","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
 {"at":"2026-11-24T00:07:57Z","by":"oco observe","id":"9227b80","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
 {"at":"2026-11-15T20:11:44Z","by":"oco observe","id":"928d97b","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
 {"at":"2026-12-24T19:00:29Z","by":"oco observe","id":"941e427","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
@@ -8378,6 +8380,7 @@
 {"at":"2026-11-12T21:26:22Z","by":"oco harvest","id":"109b1e2","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
 {"at":"2026-11-17T05:03:43Z","by":"grenudi","id":"114c2bc","project":"open-commons-observatory/open-commons-observatory.github.io","record":"g-20261117-050327","says":"docs: A practice for everyone: declare every program's surface once with argenv (#109)"}
 {"at":"2026-11-17T18:25:06Z","by":"oco harvest","id":"1159e93","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
+{"at":"2026-12-27T05:48:43Z","by":"oco harvest","id":"1180051","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
 {"at":"2026-11-14T09:43:38Z","by":"oco harvest","id":"11b626b","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
 {"at":"2026-11-17T20:32:00Z","by":"oco harvest","id":"122eba7","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
 {"at":"2026-11-13T00:36:04Z","by":"oco harvest","id":"123263d","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
