@@ -1797,6 +1797,7 @@
 {"at":"2026-11-17T20:19:49Z","by":"grenudi","id":"2742783","project":"linux-phone-oco/docs","says":"feat: docs: backlog takes blocked_by (a wait that clears itself); waits not empty (#365)"}
 {"at":"2026-12-13T18:10:39Z","by":"grenudi","id":"2748660","project":"linux-phone-oco/docs","says":"docs: the author's turn - surya's lane stays paused; its item queued (#1349)"}
 {"at":"2026-12-24T03:33:59Z","by":"grenudi","id":"27573b8","project":"linux-phone-oco/docs","says":"docs(backlog): the word over the port needs its own exit status (#1585)"}
+{"at":"2026-12-31T12:16:30Z","by":"feeds","id":"27659c0","project":"linux-phone-oco/docs","says":"chore(feed): data from the scheduled feeds"}
 {"at":"2026-11-23T09:07:59Z","by":"grenudi","id":"2780488","project":"linux-phone-oco/docs","says":"chore(backlog): lpoco host prepares a declared tool's timers; rhizoid-bump installed by hand (#796)"}
 {"at":"2026-12-20T14:25:20Z","by":"grenudi","id":"27880c2","project":"linux-phone-oco/docs","says":"docs: lab-tools ranks the devlab refactor 10th and its split follow-up 13th (#1385)"}
 {"at":"2026-11-16T13:37:56Z","by":"feeds","id":"279ca53","project":"linux-phone-oco/docs","says":"chore(feed): data from the scheduled feeds"}
@@ -7428,6 +7429,7 @@
 {"at":"2026-11-14T17:18:10Z","by":"oco observe","id":"3def3cf","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
 {"at":"2026-11-15T09:36:05Z","by":"oco observe","id":"3e4ca67","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
 {"at":"2026-11-17T14:36:37Z","by":"oco observe","id":"3eb8f1c","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
+{"at":"2026-12-31T06:57:01Z","by":"oco observe","id":"3efe371","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
 {"at":"2026-11-14T23:09:28Z","by":"oco observe","id":"404aac8","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
 {"at":"2026-11-16T23:30:28Z","by":"oco observe","id":"404bcb5","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
 {"at":"2026-11-15T16:40:39Z","by":"oco observe","id":"40c08a8","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
@@ -8843,6 +8845,7 @@
 {"at":"2026-11-16T15:04:39Z","by":"oco harvest","id":"1f5c558","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
 {"at":"2026-11-17T18:17:26Z","by":"oco harvest","id":"1f9bec5","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
 {"at":"2026-11-12T20:30:02Z","by":"oco harvest","id":"204e81c","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
+{"at":"2026-12-31T06:24:29Z","by":"oco harvest","id":"2086612","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
 {"at":"2026-11-17T11:50:55Z","by":"oco harvest","id":"214cff2","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
 {"at":"2026-11-14T08:25:00Z","by":"oco harvest","id":"21ddc25","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
 {"at":"2026-11-13T20:53:37Z","by":"oco harvest","id":"2285adb","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
