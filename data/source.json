@@ -253,7 +253,7 @@
 {"bytes":16230,"id":"tests/red_runs_cli.rs","lines":420,"path":"tests/red_runs_cli.rs","project":"grenudi/ideal-agent"}
 {"bytes":7576,"id":"tests/signing_cli.rs","lines":199,"path":"tests/signing_cli.rs","project":"grenudi/ideal-agent"}
 {"bytes":7137,"id":"ikb/src/complete.rs","lines":187,"path":"ikb/src/complete.rs","project":"grenudi/ideal-knowledge-base"}
-{"bytes":6569,"id":"ikb/src/compose.rs","lines":182,"path":"ikb/src/compose.rs","project":"grenudi/ideal-knowledge-base"}
+{"bytes":7881,"id":"ikb/src/compose.rs","lines":209,"path":"ikb/src/compose.rs","project":"grenudi/ideal-knowledge-base"}
 {"bytes":8853,"id":"ikb/src/edit.rs","lines":260,"path":"ikb/src/edit.rs","project":"grenudi/ideal-knowledge-base"}
 {"bytes":20513,"id":"ikb/src/main.rs","lines":535,"path":"ikb/src/main.rs","project":"grenudi/ideal-knowledge-base"}
 {"bytes":10480,"id":"ikb/src/model.rs","lines":283,"path":"ikb/src/model.rs","project":"grenudi/ideal-knowledge-base"}

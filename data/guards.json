@@ -962,8 +962,8 @@
 {"id":"tests/signing_cli.rs:the_purpose_a_session_wrote_is_still_its_own","line":175,"name":"the_purpose_a_session_wrote_is_still_its_own","path":"tests/signing_cli.rs","project":"grenudi/ideal-agent"}
 {"id":"ikb/src/complete.rs:every_shell_has_a_script","line":181,"name":"every_shell_has_a_script","path":"ikb/src/complete.rs","project":"grenudi/ideal-knowledge-base"}
 {"id":"ikb/src/complete.rs:names_options_and_values_come_from_the_records","line":165,"name":"names_options_and_values_come_from_the_records","path":"ikb/src/complete.rs","project":"grenudi/ideal-knowledge-base"}
-{"id":"ikb/src/compose.rs:a_page_is_each_md_row_and_a_newline","line":167,"name":"a_page_is_each_md_row_and_a_newline","path":"ikb/src/compose.rs","project":"grenudi/ideal-knowledge-base"}
-{"id":"ikb/src/compose.rs:the_rows_name_page_query_and_param","line":174,"name":"the_rows_name_page_query_and_param","path":"ikb/src/compose.rs","project":"grenudi/ideal-knowledge-base"}
+{"id":"ikb/src/compose.rs:a_page_is_each_md_row_and_a_newline","line":194,"name":"a_page_is_each_md_row_and_a_newline","path":"ikb/src/compose.rs","project":"grenudi/ideal-knowledge-base"}
+{"id":"ikb/src/compose.rs:the_rows_name_page_query_and_param","line":201,"name":"the_rows_name_page_query_and_param","path":"ikb/src/compose.rs","project":"grenudi/ideal-knowledge-base"}
 {"id":"ikb/src/main.rs:the_default_declaration_is_left_to_tad","line":530,"name":"the_default_declaration_is_left_to_tad","path":"ikb/src/main.rs","project":"grenudi/ideal-knowledge-base"}
 {"id":"ikb/src/model.rs:a_record_is_a_command_with_its_options","line":259,"name":"a_record_is_a_command_with_its_options","path":"ikb/src/model.rs","project":"grenudi/ideal-knowledge-base"}
 {"id":"ikb/src/model.rs:the_records_a_pin_keeps_for_machines","line":236,"name":"the_records_a_pin_keeps_for_machines","path":"ikb/src/model.rs","project":"grenudi/ideal-knowledge-base"}
