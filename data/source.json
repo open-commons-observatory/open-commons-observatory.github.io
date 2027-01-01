@@ -168,7 +168,7 @@
 {"bytes":5097,"id":"crates/flow/src/written.rs","lines":133,"path":"crates/flow/src/written.rs","project":"grenudi/ideal-agent"}
 {"bytes":6988,"id":"crates/flow/tests/flow_cli.rs","lines":207,"path":"crates/flow/tests/flow_cli.rs","project":"grenudi/ideal-agent"}
 {"bytes":9547,"id":"crates/flow/tests/ntfy_cli.rs","lines":255,"path":"crates/flow/tests/ntfy_cli.rs","project":"grenudi/ideal-agent"}
-{"bytes":75692,"id":"crates/idea-pins/src/ideas.rs","lines":1309,"path":"crates/idea-pins/src/ideas.rs","project":"grenudi/ideal-agent"}
+{"bytes":76014,"id":"crates/idea-pins/src/ideas.rs","lines":1316,"path":"crates/idea-pins/src/ideas.rs","project":"grenudi/ideal-agent"}
 {"bytes":1774,"id":"crates/idea-pins/src/lib.rs","lines":54,"path":"crates/idea-pins/src/lib.rs","project":"grenudi/ideal-agent"}
 {"bytes":6475,"id":"crates/land/src/builds.rs","lines":172,"path":"crates/land/src/builds.rs","project":"grenudi/ideal-agent"}
 {"bytes":23080,"id":"crates/land/src/cache.rs","lines":615,"path":"crates/land/src/cache.rs","project":"grenudi/ideal-agent"}

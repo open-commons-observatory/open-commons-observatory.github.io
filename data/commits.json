@@ -1008,6 +1008,7 @@
 {"at":"2026-11-18T21:21:28Z","by":"grenudi","id":"831930f","project":"grenudi/ideal-agent","says":"build: ideal-knowledge-base 0.21.0 (#96)"}
 {"at":"2026-12-07T15:03:05Z","by":"grenudi","id":"84162d9","project":"grenudi/ideal-agent","says":"build: ideal-knowledge-base 0.34.0 (#181)"}
 {"at":"2026-12-23T16:16:44Z","by":"agent.d2219f","id":"85b8a65","project":"grenudi/ideal-agent","says":"chore(backlog): land-merges-on-a-rerun and land-says-it-runs, from lab-tools (#253)"}
+{"at":"2027-01-01T08:21:53Z","by":"ideal-agent-builder.d2219f","id":"8636f8e","project":"grenudi/ideal-agent","says":"feat(cards): a report names the choices its brief left open (0.3.168) (#325)"}
 {"at":"2026-12-28T02:03:04Z","by":"ideal-agent-builder.d2219f","id":"86d63eb","project":"grenudi/ideal-agent","says":"docs(backlog): two small changes to land, and run logs the clean-up takes (#307)"}
 {"at":"2026-11-17T21:44:08Z","by":"grenudi","id":"870e881","project":"grenudi/ideal-agent","says":"feat: overlay-check takes a domain's own text to check against too (plugin 0.3.24) (#59)"}
 {"at":"2026-11-17T13:02:03Z","by":"grenudi","id":"87c2fcf","project":"grenudi/ideal-agent","says":"fix: scripts/read-weight lands: what a started session read, from its transcript (#22)"}
@@ -1107,6 +1108,7 @@
 {"at":"2026-11-19T00:07:34Z","by":"grenudi","id":"d98f747","project":"grenudi/ideal-agent","says":"feat: guard lets a required Python tool install by name in its own env (plugin 0.3.54) (#99)"}
 {"at":"2026-11-23T14:49:34Z","by":"grenudi","id":"d9cc0c5","project":"grenudi/ideal-agent","says":"feat(practices): a stop is read before its fix; checks expect sourced values (plugin 0.3.71) (#124)"}
 {"at":"2026-11-29T23:36:26Z","by":"grenudi","id":"db2be07","project":"grenudi/ideal-agent","says":"feat(guard): b4 and patatt run for agents; b4 that sends mail is refused (plugin 0.3.72) (#133)"}
+{"at":"2027-01-01T08:17:13Z","by":"ideal-agent-builder.d2219f","id":"db9afa9","project":"grenudi/ideal-agent","says":"docs: why three choices of the lanes have no decision row, and two lines proposed (#324)"}
 {"at":"2026-12-09T13:43:22Z","by":"b-ia-zbe--builder--ideal-agent--zero-bsd-everywhere.b396d9","id":"dbaebed","project":"grenudi/ideal-agent","says":"feat(land): refuse a licence mark; ideal-agent is 0BSD, said once (0.3.117) (#223)"}
 {"at":"2026-12-08T18:54:39Z","by":"grenudi","id":"dbaf254","project":"grenudi/ideal-agent","says":"feat(moment): the ways bound to their moments as data, said after the act (0.3.103) (#192)"}
 {"at":"2026-12-24T03:06:08Z","by":"grenudi","id":"dda6069","project":"grenudi/ideal-agent","says":"build: ideal-knowledge-base 0.45.4 (#257)"}
@@ -7637,6 +7639,7 @@
 {"at":"2026-11-14T15:33:06Z","by":"oco observe","id":"7f87d2c","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
 {"at":"2026-11-15T21:10:38Z","by":"oco observe","id":"7fe0fec","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
 {"at":"2026-11-15T09:34:47Z","by":"oco observe","id":"7fffaa3","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
+{"at":"2027-01-01T07:20:42Z","by":"oco observe","id":"801c296","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
 {"at":"2026-12-21T05:57:31Z","by":"oco observe","id":"809fc6f","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
 {"at":"2026-11-16T02:33:25Z","by":"oco observe","id":"80e6a04","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
 {"at":"2026-11-15T17:48:24Z","by":"oco observe","id":"82ceef9","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
@@ -9554,6 +9557,7 @@
 {"at":"2026-11-13T21:39:13Z","by":"oco harvest","id":"c5909ea","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
 {"at":"2026-11-11T11:54:38Z","by":"grenudi","id":"c5a4171","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the observatory's hand-work ledger, from this session's jobs (#51)"}
 {"at":"2026-11-11T17:44:49Z","by":"oco harvest","id":"c60df3f","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
+{"at":"2027-01-01T06:57:43Z","by":"oco harvest","id":"c61ee08","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
 {"at":"2026-11-15T23:10:39Z","by":"oco harvest","id":"c62639e","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
 {"at":"2026-11-11T13:03:30Z","by":"grenudi","id":"c678408","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: practice 23 - words are decisions (#57)"}
 {"at":"2026-11-16T10:13:38Z","by":"oco harvest","id":"c67ec70","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}

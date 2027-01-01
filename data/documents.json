@@ -74,13 +74,13 @@
 {"bytes":394,"id":"docs/index.md","lines":11,"path":"docs/index.md","project":"git-rhizoid/git-rhizoid.github.io"}
 {"bytes":10683,"id":"AGENTS.md","lines":63,"path":"AGENTS.md","project":"grenudi/ideal-agent"}
 {"bytes":9755,"id":"README.md","lines":112,"path":"README.md","project":"grenudi/ideal-agent"}
-{"bytes":5699,"id":"agents/builder.md","lines":59,"path":"agents/builder.md","project":"grenudi/ideal-agent"}
+{"bytes":5813,"id":"agents/builder.md","lines":60,"path":"agents/builder.md","project":"grenudi/ideal-agent"}
 {"bytes":3834,"id":"agents/coordinator.md","lines":45,"path":"agents/coordinator.md","project":"grenudi/ideal-agent"}
 {"bytes":3108,"id":"agents/keeper.md","lines":37,"path":"agents/keeper.md","project":"grenudi/ideal-agent"}
 {"bytes":4561,"id":"agents/lane-coordinator.md","lines":52,"path":"agents/lane-coordinator.md","project":"grenudi/ideal-agent"}
 {"bytes":2863,"id":"agents/orchestrator.md","lines":33,"path":"agents/orchestrator.md","project":"grenudi/ideal-agent"}
 {"bytes":7121,"id":"agents/patrol.md","lines":74,"path":"agents/patrol.md","project":"grenudi/ideal-agent"}
-{"bytes":3714,"id":"agents/programmer.md","lines":39,"path":"agents/programmer.md","project":"grenudi/ideal-agent"}
+{"bytes":3828,"id":"agents/programmer.md","lines":40,"path":"agents/programmer.md","project":"grenudi/ideal-agent"}
 {"bytes":3406,"id":"agents/research-lead.md","lines":38,"path":"agents/research-lead.md","project":"grenudi/ideal-agent"}
 {"bytes":2935,"id":"agents/researcher.md","lines":26,"path":"agents/researcher.md","project":"grenudi/ideal-agent"}
 {"bytes":3988,"id":"agents/steward.md","lines":50,"path":"agents/steward.md","project":"grenudi/ideal-agent"}
@@ -90,8 +90,8 @@
 {"bytes":212,"id":"data/README.md","lines":4,"path":"data/README.md","project":"grenudi/ideal-agent"}
 {"bytes":278,"id":"docs/README.md","lines":5,"path":"docs/README.md","project":"grenudi/ideal-agent"}
 {"bytes":473,"id":"docs/composed/README.md","lines":13,"path":"docs/composed/README.md","project":"grenudi/ideal-agent"}
-{"bytes":28148,"id":"docs/composed/decisions.md","lines":131,"path":"docs/composed/decisions.md","project":"grenudi/ideal-agent"}
-{"bytes":7894,"id":"docs/composed/next.md","lines":51,"path":"docs/composed/next.md","project":"grenudi/ideal-agent"}
+{"bytes":28370,"id":"docs/composed/decisions.md","lines":132,"path":"docs/composed/decisions.md","project":"grenudi/ideal-agent"}
+{"bytes":7901,"id":"docs/composed/next.md","lines":51,"path":"docs/composed/next.md","project":"grenudi/ideal-agent"}
 {"bytes":34934,"id":"docs/composed/practices.md","lines":382,"path":"docs/composed/practices.md","project":"grenudi/ideal-agent"}
 {"bytes":289,"id":"hooks/README.md","lines":5,"path":"hooks/README.md","project":"grenudi/ideal-agent"}
 {"bytes":174,"id":"queries/README.md","lines":4,"path":"queries/README.md","project":"grenudi/ideal-agent"}
@@ -141,7 +141,7 @@
 {"bytes":4343,"id":"skills/land-a-change/SKILL.md","lines":47,"path":"skills/land-a-change/SKILL.md","project":"grenudi/ideal-agent"}
 {"bytes":10019,"id":"skills/look-around-first/SKILL.md","lines":129,"path":"skills/look-around-first/SKILL.md","project":"grenudi/ideal-agent"}
 {"bytes":8858,"id":"skills/orchestrate-agents/SKILL.md","lines":114,"path":"skills/orchestrate-agents/SKILL.md","project":"grenudi/ideal-agent"}
-{"bytes":8236,"id":"skills/record-the-work/SKILL.md","lines":95,"path":"skills/record-the-work/SKILL.md","project":"grenudi/ideal-agent"}
+{"bytes":8414,"id":"skills/record-the-work/SKILL.md","lines":96,"path":"skills/record-the-work/SKILL.md","project":"grenudi/ideal-agent"}
 {"bytes":2732,"id":"skills/research-a-feature/SKILL.md","lines":34,"path":"skills/research-a-feature/SKILL.md","project":"grenudi/ideal-agent"}
 {"bytes":5195,"id":"skills/write-code-by-the-canon/SKILL.md","lines":61,"path":"skills/write-code-by-the-canon/SKILL.md","project":"grenudi/ideal-agent"}
 {"bytes":3126,"id":"skills/write-code-by-the-canon/schema.md","lines":54,"path":"skills/write-code-by-the-canon/schema.md","project":"grenudi/ideal-agent"}
