@@ -2566,6 +2566,7 @@
 {"at":"2026-11-18T07:55:51Z","by":"grenudi","id":"9809e88","project":"linux-phone-oco/docs","says":"docs(lab-tools): host-gadget-group done, session log (#435)"}
 {"at":"2026-11-18T11:55:19Z","by":"grenudi","id":"9845378","project":"linux-phone-oco/docs","says":"chore(backlog): rank the phone-side pieces' lab-tools items (#452)"}
 {"at":"2026-12-29T19:03:45Z","by":"grenudi","id":"985e4da","project":"linux-phone-oco/docs","says":"docs: row follow-tries-a-refused-release-once, from lab-tools owner (#1702)"}
+{"at":"2027-01-02T05:10:57Z","by":"grenudi","id":"989598f","project":"linux-phone-oco/docs","says":"docs: lore watch 2027-01-02 (rival S6E3FA5 panel binding answered) (#1715)"}
 {"at":"2026-11-30T13:37:00Z","by":"grenudi","id":"98a7158","project":"linux-phone-oco/docs","says":"docs: osfact-part-unit next for lab-tools, the \"part\" renames queued (#1082)"}
 {"at":"2026-11-11T00:45:43Z","by":"grenudi","id":"98c8c5c","project":"linux-phone-oco/docs","says":"feat(data): four of surya's parts no longer unknown - each follows its evidence (#51)"}
 {"at":"2026-12-01T06:12:01Z","by":"grenudi","id":"9958f0f","project":"linux-phone-oco/docs","says":"docs(lab-tools): osfact-layer-packing-seam stage 1 landed, stage 2 next (#1119)"}
@@ -2895,6 +2896,7 @@
 {"at":"2026-11-23T04:24:49Z","by":"grenudi","id":"c9b145d","project":"linux-phone-oco/docs","says":"docs: rhizoid v0.2.0 checked - the kernel flow is ready for the lanes' builders (#755)"}
 {"at":"2026-12-03T17:22:47Z","by":"grenudi","id":"c9c10ff","project":"linux-phone-oco/docs","says":"docs: carried rows stay where recorded; kernel record check reads every base, ranked 9 (#1249)"}
 {"at":"2026-11-18T15:13:53Z","by":"github-actions[bot]","id":"c9d0b02","project":"linux-phone-oco/docs","says":"chore(main): release 0.17.0 (#504)"}
+{"at":"2027-01-02T04:54:46Z","by":"grenudi","id":"c9ee638","project":"linux-phone-oco/docs","says":"docs(patrol): drift round 2027-01-02, the round's entry (#1714)"}
 {"at":"2026-11-18T12:14:04Z","by":"grenudi","id":"c9fba0e","project":"linux-phone-oco/docs","says":"chore(backlog): lpoco-host-rest after the phone-side pieces (#457)"}
 {"at":"2026-11-19T23:41:14Z","by":"grenudi","id":"ca00f5c","project":"linux-phone-oco/docs","says":"docs: PMIC watchdog v1: Pixel 2 test evidence, rebased onto next-20261119 (#723)"}
 {"at":"2027-01-01T04:52:30Z","by":"grenudi","id":"ca108d2","project":"linux-phone-oco/docs","says":"docs: row a-keeper-is-told-what-stands-on-the-phone (#1711)"}
@@ -7691,6 +7693,7 @@
 {"at":"2026-11-15T09:21:18Z","by":"oco observe","id":"95d9bca","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
 {"at":"2026-11-15T04:53:06Z","by":"oco observe","id":"962de52","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
 {"at":"2026-11-15T12:20:57Z","by":"oco observe","id":"96dadf9","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
+{"at":"2027-01-01T20:10:12Z","by":"oco observe","id":"9727132","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
 {"at":"2026-11-16T09:03:41Z","by":"oco observe","id":"9736196","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
 {"at":"2026-11-17T00:55:39Z","by":"oco observe","id":"988aea8","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
 {"at":"2026-11-16T04:18:19Z","by":"oco observe","id":"98a1c6c","project":"marshall-oco/marshall-oco.github.io","says":"data: observed"}
@@ -9377,6 +9380,7 @@
 {"at":"2026-11-17T16:17:36Z","by":"oco harvest","id":"9af33e0","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
 {"at":"2026-11-16T00:02:42Z","by":"oco harvest","id":"9b10c21","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
 {"at":"2026-11-12T22:23:23Z","by":"oco harvest","id":"9b2eb97","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
+{"at":"2027-01-01T19:55:59Z","by":"oco harvest","id":"9b3ef9c","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
 {"at":"2026-11-17T11:43:41Z","by":"oco harvest","id":"9bacd6c","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
 {"at":"2026-11-17T21:32:32Z","by":"oco harvest","id":"9bb38cc","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
 {"at":"2026-11-13T19:15:31Z","by":"oco harvest","id":"9bbf0d2","project":"open-commons-observatory/open-commons-observatory.github.io","says":"data: the harvest"}
